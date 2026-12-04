@@ -63,7 +63,6 @@ ${extraHead}<link rel="preload" href="/assets/fonts/onest-${l === 'ru' || l === 
 <link rel="stylesheet" href="/css/home.css">
 <link rel="alternate" type="application/rss+xml" title="Blog – Serge Zabolotny" href="${l === 'de' ? '/feed.xml' : `/${l}/feed.xml`}">
 ${ld({ '@context': 'https://schema.org', '@graph': graph })}
-<script defer src="/js/consent.js"></script>
 <script defer src="/_vercel/insights/script.js"></script>
 </head>
 <body>
@@ -75,8 +74,7 @@ ${ld({ '@context': 'https://schema.org', '@graph': graph })}
 <main id="main">
 ${body}
 </main>
-<footer><div class="w"><a href="/impressum.html">Impressum</a><a href="/datenschutz.html">Datenschutz</a><button type="button" onclick="window.reopenCookieBanner&&window.reopenCookieBanner()">${x(H.cookie.settings)}</button><span>© 2026 ${esc(LANG[l].name)}, Dresden</span></div></footer>
-<div id="cookieConsent" class="cookie-consent" role="dialog" aria-label="Cookies"><p>${x(H.cookie.text)} <a href="/datenschutz.html">${x(H.cookie.privacy)}</a></p><div class="btns"><button class="btn" type="button" id="cookieDecline">${x(H.cookie.no)}</button><button class="btn" type="button" id="cookieAccept">${x(H.cookie.yes)}</button></div></div>
+<footer><div class="w"><a href="/impressum.html">Impressum</a><a href="/datenschutz.html">Datenschutz</a><span>© 2026 ${esc(LANG[l].name)}, Dresden</span></div></footer>
 </body>
 </html>
 `;
@@ -137,7 +135,7 @@ ${profile}
 <section class="white"><div class="w two faq"><div><h2>${x(H.faqH)}</h2>${flow}<a class="btn" href="#check">${x(H.flow.cta)}</a></div><div>
 ${H.faq.map(([q, a], i) => `<details${i ? '' : ' open'}><summary>${x(q)}</summary><p>${x(a)}</p></details>`).join('\n')}</div></div></section>
 <section class="check" id="check"><span id="contact"></span><div class="w two"><div><h2>${x(H.checkH)}</h2><p>${x(H.checkText)}</p><p class="mail">${x(H.direct)} <a id="mail" href="/impressum.html">Impressum</a></p></div>
-<form id="checkForm" data-lang="${l}" data-sending="${escAttr(F.sending[l])}" data-ok="${escAttr(F.ok[l])}" data-fail="${escAttr(F.fail[l])}"><label>${x(F.site)}<input name="website" inputmode="url" placeholder="www.…" required></label><label>${x(F.name)}<input name="name" autocomplete="name" required></label><label>${x(F.email)}<input name="email" type="email" autocomplete="email" required></label><label>${x(F.msg)}<textarea name="message" rows="3"></textarea></label><button class="btn" type="submit">${x(F.send)}</button><small id="formStatus" role="status"></small><small>${x(F.note)} <a href="/datenschutz.html">${x(H.cookie.privacy)}</a></small></form></div></section>
+<form id="checkForm" data-lang="${l}" data-sending="${escAttr(F.sending[l])}" data-ok="${escAttr(F.ok[l])}" data-fail="${escAttr(F.fail[l])}"><label>${x(F.site)}<input name="website" inputmode="url" placeholder="www.…" required></label><label>${x(F.name)}<input name="name" autocomplete="name" required></label><label>${x(F.email)}<input name="email" type="email" autocomplete="email" required></label><label>${x(F.msg)}<textarea name="message" rows="3"></textarea></label><button class="btn" type="submit">${x(F.send)}</button><small id="formStatus" role="status"></small><small>${x(F.note)} <a href="/datenschutz.html">${x(F.privacy)}</a></small></form></div></section>
 <script defer src="/js/home.js"></script>`;
     const redirect = l === 'de' ? `<script>(function(){try{var s=localStorage.getItem('lang');if(['en','ru','ua'].indexOf(s)>-1)location.replace('/'+s+'/'+location.hash)}catch(e){}})();</script>\n` : '';
     return shell({ l, path, paths: all(homePath), title: H.title[l], description: H.description[l], graph, body, extraHead: redirect });
