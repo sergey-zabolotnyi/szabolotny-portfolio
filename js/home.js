@@ -78,7 +78,7 @@
   function at(x, y) {
     var best = null, d = Infinity;
     zones.forEach(function (z) {
-      var dx = Math.max(z.x - x, 0, x - z.x - z.w), dy = Math.max(z.y - y, 0, y - z.y - z.h), dist = dx * dx + dy * dy * 2.56;
+      var dx = Math.max(z.x - x, 0, x - z.x - z.w), dy = Math.max(z.y - y, 0, y - z.y - z.h), dist = dx * dx + dy * dy * 0.285;
       if (dist < d || (dist === d && best && z.w * z.h < best.w * best.h)) { d = dist; best = z; }
     });
     return best;
