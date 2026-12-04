@@ -20,6 +20,8 @@ import { SERIES } from '../content/series.mjs';
 import { DIAGRAMS, DIAGRAM_SIZE } from '../content/diagrams.mjs';
 import { SECTORS, SCENARIOS, CALC_UI } from '../content/calculator.mjs';
 import { SERVICES } from '../content/services.mjs';
+import { createHome, homePath, projectsPath, aboutPath } from './home.mjs';
+import { HOME } from '../content/home.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const SITE = 'https://zabolotny.de';
@@ -39,34 +41,34 @@ const LANG = {
 };
 const UI = {
   de: { services: 'Leistungen', start: 'Start', projects: 'Projekte', notes: 'Notizen', contact: 'Kontakt', all: 'Alle Notizen', homeBtn: 'Zur Startseite',
-        ctaH: 'Mehr aus meinem Homelab', ctaP: 'Die ganze Serie, weitere Notizen und Case Studies findest du hier.',
+        ctaH: 'Mehr aus meinem Homelab', ctaP: 'Hier finden Sie die ganze Serie, weitere Notizen und Case Studies.',
         seriesH: 'Serie: Raus aus der Cloud', moreH: 'Weitere Notizen', related: 'Weiterlesen', langLabel: 'Sprache',
-        practiceH: 'Mehr aus der Praxis', practiceP: 'Weitere Notizen, Case Studies und Projekte findest du auf der Startseite.',
-        caseH: 'Mehr sehen oder sprechen', caseP: 'Ich suche eine Festanstellung als Fullstack-/KI-Entwickler mit DevOps-Schwerpunkt und bin offen für passende Projekte.',
+        practiceH: 'Mehr aus der Praxis', practiceP: 'Weitere Notizen, Case Studies und Projekte finden Sie auf der Startseite.',
+        caseH: 'Etwas Ähnliches für Ihren Betrieb?', caseP: 'Schicken Sie mir Ihre Website für einen kostenlosen Kurz-Check.',
         caseBtn: 'Case Study', contactBtn: 'Kontakt aufnehmen' },
   en: { services: 'Services', start: 'Home', projects: 'Projects', notes: 'Notes', contact: 'Contact', all: 'All notes', homeBtn: 'Back to the homepage',
         ctaH: 'More from my homelab', ctaP: 'Find the whole series, more notes and case studies here.',
         seriesH: 'Series: leaving the cloud', moreH: 'More notes', related: 'Keep reading', langLabel: 'Language',
         practiceH: 'More from practice', practiceP: 'Find more notes, case studies and projects on the homepage.',
-        caseH: 'See more or talk', caseP: 'I am looking for a permanent position as a fullstack / AI developer with a DevOps focus and am open to suitable projects.',
+        caseH: 'Something similar for your business?', caseP: 'Send me your website for a free quick check.',
         caseBtn: 'Case study', contactBtn: 'Get in touch' },
   ru: { services: 'Услуги', start: 'Главная', projects: 'Проекты', notes: 'Заметки', contact: 'Контакты', all: 'Все заметки', homeBtn: 'На главную',
         ctaH: 'Ещё из моего homelab', ctaP: 'Вся серия, другие заметки и кейсы — здесь.',
         seriesH: 'Серия: уход из облака', moreH: 'Другие заметки', related: 'Читать дальше', langLabel: 'Язык',
         practiceH: 'Ещё из практики', practiceP: 'Другие заметки, кейсы и проекты — на главной странице.',
-        caseH: 'Посмотреть больше или поговорить', caseP: 'Ищу постоянную работу fullstack- и AI-разработчиком с упором на DevOps, открыт и для подходящих проектов.',
+        caseH: 'Нужно что-то похожее для вашей фирмы?', caseP: 'Пришлите адрес сайта для бесплатного экспресс-аудита.',
         caseBtn: 'Кейс', contactBtn: 'Связаться' },
   ua: { services: 'Послуги', start: 'Головна', projects: 'Проєкти', notes: 'Нотатки', contact: 'Контакти', all: 'Усі нотатки', homeBtn: 'На головну',
         ctaH: 'Ще з мого homelab', ctaP: 'Уся серія, інші нотатки та кейси — тут.',
         seriesH: 'Серія: вихід із хмари', moreH: 'Інші нотатки', related: 'Читати далі', langLabel: 'Мова',
         practiceH: 'Ще з практики', practiceP: 'Інші нотатки, кейси та проєкти — на головній сторінці.',
-        caseH: 'Побачити більше або поговорити', caseP: 'Шукаю постійну роботу fullstack- і AI-розробником з акцентом на DevOps, відкритий і до відповідних проєктів.',
+        caseH: 'Потрібне щось схоже для вашої фірми?', caseP: 'Надішліть адресу сайту для безкоштовного експрес-аудиту.',
         caseBtn: 'Кейс', contactBtn: 'Зв’язатися' },
 };
 // Comments: giscus (GitHub Discussions). Section is skipped while categoryId is empty.
 const GISCUS = { repo: 'sergey-zabolotnyi/szabolotny-portfolio', repoId: 'R_kgDORtInTg', category: 'Announcements', categoryId: 'DIC_kwDORtInTs4DJoqD' };
 const COMMENT_UI = {
-  de: { h: 'Kommentare', p: 'Diskutiere mit: Die Kommentare laufen über GitHub Discussions (Anmeldung mit GitHub-Konto). Erst mit Klick werden Inhalte von GitHub/giscus geladen.', btn: 'Kommentare laden', priv: 'Datenschutz' },
+  de: { h: 'Kommentare', p: 'Diskutieren Sie mit: Die Kommentare laufen über GitHub Discussions (Anmeldung mit GitHub-Konto). Erst mit Klick werden Inhalte von GitHub/giscus geladen.', btn: 'Kommentare laden', priv: 'Datenschutz' },
   en: { h: 'Comments', p: 'Join the discussion: comments run on GitHub Discussions (sign in with a GitHub account). Content from GitHub/giscus is only loaded after you click.', btn: 'Load comments', priv: 'Privacy' },
   ru: { h: 'Комментарии', p: 'Присоединяйтесь к обсуждению: комментарии работают через GitHub Discussions (вход через аккаунт GitHub). Контент GitHub/giscus загружается только после клика.', btn: 'Загрузить комментарии', priv: 'Конфиденциальность' },
   ua: { h: 'Коментарі', p: 'Долучайтеся до обговорення: коментарі працюють через GitHub Discussions (вхід через акаунт GitHub). Вміст GitHub/giscus завантажується лише після кліку.', btn: 'Завантажити коментарі', priv: 'Конфіденційність' },
@@ -179,9 +181,7 @@ ${alt}<link rel="icon" href="/favicon.ico" sizes="48x48">
 <meta name="twitter:description" content="${escAttr(description)}">
 <meta name="twitter:image" content="${OG}">
 <link rel="alternate" type="application/rss+xml" title="${escAttr(INDEX_TEXT[lang].h1)}" href="${feedPath(lang)}">
-<meta name="theme-color" content="#0047AB">
-<link rel="preload" href="/assets/fonts/syne-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/assets/fonts/dm-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<meta name="theme-color" content="#1646c0">
 <link rel="stylesheet" href="/css/fonts.css">
 <link rel="stylesheet" href="/css/page.css">
 ${extra}
@@ -191,10 +191,11 @@ ${extra}
 <header class="topbar">
   <a href="${L.home}">← zabolotny.de</a>
   <nav aria-label="Navigation">
-    <a href="${L.home}#featured-cases">${U.projects}</a>
+    <a href="${projectsPath(lang)}">${U.projects}</a>
     <a href="${servicesPath(lang)}">${U.services}</a>
     <a href="${indexPath(lang)}">${U.notes}</a>
-    <a href="${L.home}#contact">${U.contact}</a>
+    <a href="${aboutPath(lang)}">${HOME.nav.about[lang]}</a>
+    <a href="${L.home}#check">${U.contact}</a>
   </nav>
   ${langSwitch(lang, langPaths)}
 </header>
@@ -387,7 +388,7 @@ function casePage(c, lang) {
     author: authorLd(lang),
   };
   const name = j.name;
-  const crumbs = [[U.start, L.home], [U.projects, L.home + '#featured-cases'], [name, path]];
+  const crumbs = [[U.start, L.home], [U.projects, projectsPath(lang)], [name, path]];
   return (
     head({
       lang, title: tr(c.title, lang), description: tr(c.description, lang), path,
@@ -395,7 +396,7 @@ function casePage(c, lang) {
       extra: ld(app) + '\n' + ld(breadcrumbLd(crumbs)) + c.body.filter((b) => b.video).map((b) => '\n' + ld(videoLd(b.video, lang, name))).join(''),
     }) +
     `
-<p class="crumbs"><a href="${L.home}">${U.start}</a> / <a href="${L.home}#featured-cases">${U.projects}</a> / ${esc(name)}</p>
+<p class="crumbs"><a href="${L.home}">${U.start}</a> / <a href="${projectsPath(lang)}">${U.projects}</a> / ${esc(name)}</p>
 <p class="kicker">${esc(tr(c.kicker, lang))}</p>
 <h1>${esc(tr(c.h1, lang))}</h1>
 <p class="lead">${esc(tr(c.lead, lang))}</p>
@@ -409,7 +410,7 @@ ${relatedCards(autoRelated(c, 4), lang)}
   <h2>${U.caseH}</h2>
   <p>${U.caseP}</p>
   <a class="btn primary" href="${c.liveUrl}" target="_blank" rel="noopener noreferrer">${esc(tr(c.liveLabel, lang))} ↗</a>
-  <a class="btn" href="${L.home}#contact">${U.contactBtn}</a>
+  <a class="btn" href="${L.home}#check">${U.contactBtn}</a>
 </section>
 ` +
     foot(lang)
@@ -539,7 +540,7 @@ ${S.fit.map((p) => `  <li>${x(p)}</li>`).join('\n')}
 <section class="cta">
   <h2>${tr(S.ctaH, lang)}</h2>
   <p>${tr(S.ctaP, lang)}</p>
-  <a class="btn primary" href="${L.home}#contact">${tr(S.ctaBtn, lang)}</a>
+  <a class="btn primary" href="${L.home}#check">${tr(S.ctaBtn, lang)}</a>
   ${CASES.map((c) => `<a class="btn" href="${casePath(c.slug, lang)}">${U.caseBtn} ${esc(c.jsonld.name)}</a>`).join('\n  ')}
 </section>
 ` +
@@ -574,10 +575,14 @@ ${items.map((n) => `  <item>
   return xml;
 }
 
+const site = createHome({ ROOT, SITE, BANNER, LANGS, LANG, SERVICES, CASES, NOTES, SERIES, casePath, seriesPath, indexPath, esc, escAttr, ld, altList });
+
 // ---------- outputs ----------
 const outputs = [
   ...LANGS.map((l) => [feedPath(l).slice(1), feedFor(l)]),
   ...LANGS.map((l) => [`${servicesPath(l).slice(1)}index.html`, servicesPage(l)]),
+  ...LANGS.map((l) => [`${homePath(l).slice(1)}index.html`, site.homePage(l)]),
+  ...LANGS.map((l) => [`${projectsPath(l).slice(1)}index.html`, site.projectsPage(l)]),
   ...LANGS.map((l) => [`${indexPath(l).slice(1)}index.html`, indexPageFor(l)]),
   ...CASES.flatMap((c) => LANGS.map((l) => [`${casePath(c.slug, l).slice(1)}index.html`, casePage(c, l)])),
   ...NOTES.flatMap((n) => LANGS.map((l) => [`${seriesPath(n.slug, l).slice(1)}index.html`, articlePage(n, l, { series: false })])),
@@ -591,6 +596,7 @@ function sitemapBlock() {
     alts.map((a) => `    <xhtml:link rel="alternate" hreflang="${a.hreflang}" href="${SITE + a.path}"/>\n`).join('') +
     `  </url>\n`;
   let out = '';
+  for (const l of LANGS) out += entry(projectsPath(l), l === 'de' ? '0.8' : '0.7', HOME.date, altList(pathsByLang(projectsPath)));
   for (const l of LANGS) out += entry(servicesPath(l), l === 'de' ? '0.8' : '0.7', SERVICES.date, altList(pathsByLang(servicesPath)));
   for (const c of CASES) for (const l of LANGS) out += entry(casePath(c.slug, l), l === 'de' ? '0.8' : '0.7', '2026-10-25', altList(pathsByLang((x) => casePath(c.slug, x))));
   for (const l of LANGS) out += entry(indexPath(l), l === 'de' ? '0.7' : '0.6', '2026-10-25', altList(pathsByLang(indexPath)));

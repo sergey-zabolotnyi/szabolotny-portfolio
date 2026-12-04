@@ -1,0 +1,134 @@
+// Renders the home page and the project overview (used by build-pages.mjs).
+import { readFileSync } from 'node:fs';
+import vm from 'node:vm';
+import { HOME as H, PROJECTS_PAGE as P } from '../content/home.mjs';
+
+export const homePath = (l) => (l === 'de' ? '/' : `/${l}/`);
+export const projectsPath = (l) => (l === 'de' ? '/projekte/' : `/${l}/projects/`);
+export const aboutPath = (l) => (l === 'de' ? '/ueber-mich/' : `/${l}/about/`);
+
+export function createHome({ ROOT, SITE, BANNER, LANGS, LANG, SERVICES, CASES, NOTES, SERIES, casePath, seriesPath, indexPath, esc, escAttr, ld, altList }) {
+  const src = readFileSync(`${ROOT}/js/i18n.js`, 'utf8');
+  const start = src.indexOf('const translations');
+  const ctx = {};
+  vm.runInNewContext(src.slice(start, src.indexOf('\n};', start) + 3).replace('const translations', 'globalThis.tr'), ctx);
+
+  const all = (fn) => Object.fromEntries(LANGS.map((l) => [l, fn(l)]));
+  const caseOf = (slug) => CASES.find((c) => c.slug === slug);
+
+  function shell({ l, path, paths, title, description, graph, body, extraHead = '' }) {
+    const x = (v) => esc(v[l]);
+    const home = homePath(l);
+    return `<!DOCTYPE html>
+${BANNER}
+<html lang="${LANG[l].html}" data-page-lang="${l}">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>${esc(title)}</title>
+<meta name="description" content="${escAttr(description)}">
+<meta name="author" content="Serge Zabolotny">
+<meta name="robots" content="index, follow">
+<meta name="google-site-verification" content="4xWp3i40V2OTIZ1Z2g99UXm8QYJjhQFD1uGuqKpPHIU" />
+<link rel="canonical" href="${SITE + path}">
+${altList(paths).map((a) => `<link rel="alternate" hreflang="${a.hreflang}" href="${SITE + a.path}">`).join('\n')}
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="${SITE + path}">
+<meta property="og:title" content="${escAttr(title)}">
+<meta property="og:description" content="${escAttr(description)}">
+<meta property="og:image" content="${SITE}/assets/og-image.png">
+<meta property="og:locale" content="${LANG[l].locale}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0f212d">
+${extraHead}<link rel="preload" href="/assets/fonts/sofia-sans-semi-condensed-${l === 'ru' || l === 'ua' ? 'cyrillic' : 'latin'}-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/fonts.css">
+<link rel="stylesheet" href="/css/home.css">
+<link rel="alternate" type="application/rss+xml" title="Blog – Serge Zabolotny" href="${l === 'de' ? '/feed.xml' : `/${l}/feed.xml`}">
+${ld({ '@context': 'https://schema.org', '@graph': graph })}
+<script defer src="/js/consent.js"></script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">${x(H.skip)}</a>
+<header><div class="w"><a class="logo" href="${home}"><span class="mono" aria-hidden="true">SZ</span>${esc(LANG[l].name)}</a>
+<nav aria-label="Navigation"><a href="${home}#praxis">${x(H.nav.case)}</a><a href="${SERVICES.slugs[l]}">${x(H.nav.services)}</a><a href="${projectsPath(l)}">${x(H.nav.projects)}</a><a href="${indexPath(l)}">${x(H.nav.blog)}</a><a href="${aboutPath(l)}">${x(H.nav.about)}</a></nav>
+<div class="lang">${LANGS.map((o) => `<a href="${paths[o]}" hreflang="${LANG[o].hreflang}"${o === l ? ' aria-current="true"' : ''}>${o.toUpperCase()}</a>`).join('')}</div>
+<a class="btn sun" href="${home}#check">${x(H.nav.check)}</a></div></header>
+<main id="main">
+${body}
+</main>
+<footer><div class="w"><a href="/impressum.html">Impressum</a><a href="/datenschutz.html">Datenschutz</a><button type="button" onclick="window.reopenCookieBanner&&window.reopenCookieBanner()">${x(H.cookie.settings)}</button><span>© 2026 ${esc(LANG[l].name)}, Dresden</span></div></footer>
+<div id="cookieConsent" class="cookie-consent" role="dialog" aria-label="Cookies"><p>${x(H.cookie.text)} <a href="/datenschutz.html">${x(H.cookie.privacy)}</a></p><div class="btns"><button class="btn" type="button" id="cookieDecline">${x(H.cookie.no)}</button><button class="btn" type="button" id="cookieAccept">${x(H.cookie.yes)}</button></div></div>
+</body>
+</html>
+`;
+  }
+
+  function homePage(l) {
+    const x = (v) => esc(v[l]);
+    const path = homePath(l);
+    const url = SITE + path;
+    const F = H.form;
+    const products = [['meistermeld', 'MeisterMeld'], ['pflegeoasis', 'PflegeOasis']]
+      .map(([slug, name]) => `<a href="${casePath(slug, l)}"><h3>${name}</h3>${esc(caseOf(slug).lead[l])}</a>`)
+      .join('\n') + `\n<a href="https://scam-guard.de/" target="_blank" rel="noopener"><h3>ScamGuard</h3>${esc(ctx.tr[l].proj_scamguard_desc)}</a>`;
+    const posts = H.blog.map((s) => `<a href="${seriesPath(s, l)}">${esc([...NOTES, ...SERIES].find((n) => n.slug === s).h1[l])}</a>`).join('');
+    const person = { '@id': `${SITE}/#person` };
+    const graph = [
+      { '@type': 'WebSite', '@id': `${SITE}/#website`, url: `${SITE}/`, name: 'Serge Zabolotny', inLanguage: ['de', 'en', 'ru', 'uk'], publisher: person },
+      { '@type': 'Person', ...person, name: LANG[l].name, alternateName: ['Serge Zabolotny', 'Sergii Zabolotnyi', 'Sergey Zabolotnyi', 'Сергей Заболотный', 'Сергій Заболотний'].filter((n) => n !== LANG[l].name), url: SITE + aboutPath(l), sameAs: ['https://linkedin.com/in/szabolotnyi', 'https://github.com/sergey-zabolotnyi'], address: { '@type': 'PostalAddress', addressLocality: 'Dresden', addressCountry: 'DE' }, knowsLanguage: ['de', 'en', 'ru', 'uk'], jobTitle: 'Fullstack- & KI-Entwickler', knowsAbout: ['Generative Engine Optimization', 'Local SEO', 'AI assistants', 'Process automation', 'Astro', 'Schema.org'] },
+      { '@type': 'ProfessionalService', '@id': `${SITE}/#service`, name: LANG[l].name, url, description: H.description[l], email: 'kontakt@zabolotny.de', image: `${SITE}/assets/og-image.png`, founder: person, knowsAbout: ['Generative Engine Optimization', 'Local SEO', 'AI assistants', 'Website relaunch'], sameAs: ['https://linkedin.com/in/szabolotnyi', 'https://github.com/sergey-zabolotnyi'], logo: `${SITE}/favicon.svg`, address: { '@type': 'PostalAddress', streetAddress: 'Flensburger Str. 42', postalCode: '01157', addressLocality: 'Dresden', addressRegion: 'Sachsen', addressCountry: 'DE' }, areaServed: [{ '@type': 'City', name: 'Dresden' }, { '@type': 'State', name: 'Sachsen' }, { '@type': 'Country', name: 'Deutschland' }, { '@type': 'Country', name: 'Österreich' }, { '@type': 'Country', name: 'Schweiz' }], availableLanguage: ['de', 'en', 'ru', 'uk'],
+        hasOfferCatalog: { '@type': 'OfferCatalog', name: H.servicesH[l], itemListElement: H.services.map(([n, d]) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name: n[l], description: d[l], provider: { '@id': `${SITE}/#service` } } })) } },
+      { '@type': 'FAQPage', '@id': `${url}#faq`, inLanguage: LANG[l].ld, mainEntity: H.faq.map(([q, a]) => ({ '@type': 'Question', name: q[l], acceptedAnswer: { '@type': 'Answer', text: a[l] } })) },
+    ];
+    const body = `<section class="hero"><div class="w"><div class="copy">
+<h1>${x(H.h1)}</h1>
+<p>${x(H.lead)}</p>
+<div class="btns"><a class="btn sun" href="#check">${x(H.ctaCheck)}</a><a class="btn" href="#praxis">${x(H.ctaCase)}</a></div>
+<small>${x(H.region)}</small></div>
+<div class="stage"><svg viewBox="0 0 600 600" aria-hidden="true" fill="none"><circle cx="300" cy="300" r="270" stroke="#d3dde3" stroke-width="2"/><circle cx="300" cy="300" r="222" stroke="#e6edf1" stroke-width="64"/><circle cx="300" cy="300" r="150" stroke="#1646c0" stroke-width="2" stroke-dasharray="3 9"/></svg>
+<div class="phone p1"><img fetchpriority="high" src="/assets/home/kernbohr-rechner.webp" width="780" height="1328" alt="${escAttr(H.altCalc[l])}"></div>
+<div class="phone p2"><img src="/assets/home/kernbohr-kerni.webp" width="780" height="1328" alt="${escAttr(H.altChat[l])}"></div></div></div></section>
+<section class="case" id="praxis"><div class="w"><h2>${x(H.caseH)}</h2>
+<p class="intro">${x(H.caseLead)}</p>
+<ol class="path">${H.steps.map(([h, p]) => `<li><h3>${x(h)}</h3><p>${x(p)}</p></li>`).join('\n')}</ol>
+<div class="foot"><a class="btn sun" href="https://kernbohr-expert.de/" target="_blank" rel="noopener">${x(H.live)}</a><a href="${casePath('kernbohr-expert', l)}">${x(H.full)}</a><p>${x(H.pilot)}</p></div></div></section>
+<section id="leistungen"><div class="w"><h2>${x(H.servicesH)}</h2><p class="lead">${x(H.servicesLead)}</p>
+${H.services.map(([h, p, li]) => `<div class="svc"><h3>${x(h)}</h3><p>${x(p)}</p><ul>${li.map((i) => `<li>${x(i)}</li>`).join('')}</ul></div>`).join('\n')}</div></section>
+<section class="white" id="featured-cases"><div class="w"><h2>${x(H.productsH)}</h2><p class="lead">${x(H.productsLead)}</p>
+<div class="proj">${products}</div>
+<p class="more"><a href="${projectsPath(l)}">${x(H.allProjects)}</a></p></div></section>
+<section class="white"><div class="w profile"><h2>${x(H.profileH)}</h2><p>${x(H.profile)}</p></div></section>
+<section><div class="w two"><div><span class="mono big" aria-hidden="true">SZ</span><h2>${x(H.personH)}</h2><p class="lead">${x(H.person)}</p><a href="${aboutPath(l)}">${x(H.aboutLink)}</a></div>
+<div class="notes"><h2>${x(H.blogH)}</h2>${posts}<p class="more"><a href="${indexPath(l)}">${x(H.allPosts)}</a></p></div></div></section>
+<section class="white"><div class="w two"><h2>${x(H.faqH)}</h2><div>
+${H.faq.map(([q, a], i) => `<details${i ? '' : ' open'}><summary>${x(q)}</summary><p>${x(a)}</p></details>`).join('\n')}</div></div></section>
+<section class="check" id="check"><span id="contact"></span><div class="w two"><div><h2>${x(H.checkH)}</h2><p>${x(H.checkText)}</p><p class="mail">${x(H.direct)} <a id="mail" href="/impressum.html">Impressum</a></p></div>
+<form id="checkForm" data-lang="${l}" data-sending="${escAttr(F.sending[l])}" data-ok="${escAttr(F.ok[l])}" data-fail="${escAttr(F.fail[l])}"><label>${x(F.site)}<input name="website" inputmode="url" placeholder="www.…" required></label><label>${x(F.name)}<input name="name" autocomplete="name" required></label><label>${x(F.email)}<input name="email" type="email" autocomplete="email" required></label><label>${x(F.msg)}<textarea name="message" rows="3"></textarea></label><button class="btn" type="submit">${x(F.send)}</button><small id="formStatus" role="status"></small><small>${x(F.note)} <a href="/datenschutz.html">${x(H.cookie.privacy)}</a></small></form></div></section>
+<script defer src="/js/home.js"></script>`;
+    const redirect = l === 'de' ? `<script>(function(){try{var s=localStorage.getItem('lang');if(['en','ru','ua'].indexOf(s)>-1)location.replace('/'+s+'/'+location.hash)}catch(e){}})();</script>\n` : '';
+    return shell({ l, path, paths: all(homePath), title: H.title[l], description: H.description[l], graph, body, extraHead: redirect });
+  }
+
+  function projectsPage(l) {
+    const x = (v) => esc(v[l]);
+    const T = ctx.tr[l];
+    const path = projectsPath(l);
+    const order = ['kernbohr-expert', 'meistermeld', 'pflegeoasis'];
+    const cases = [...CASES].sort((a, b) => order.indexOf(a.slug) - order.indexOf(b.slug));
+    const body = `<section><div class="w"><h1>${x(P.h1)}</h1>
+<h2 style="margin-top:48px">${x(P.casesH)}</h2>
+<div class="cards3">${cases.map((c) => `<a href="${casePath(c.slug, l)}"><h3>${esc(c.jsonld.name)}</h3>${esc(c.lead[l])}</a>`).join('\n')}</div>
+<h2>${x(P.moreH)}</h2>
+<div class="cards3">${P.more.map(([name, href, status, desc, titleKey]) => `<a href="${href}" target="_blank" rel="noopener"><h3>${esc(name ?? T[titleKey])}</h3>${esc(T[desc])}<small>${esc(T[status])}</small></a>`).join('\n')}</div>
+<p><a class="btn sun" href="${homePath(l)}#check">${x(H.ctaCheck)}</a></p></div></section>`;
+    const graph = [{ '@type': 'CollectionPage', url: SITE + path, name: P.h1[l], description: P.description[l], inLanguage: LANG[l].ld, author: { '@id': `${SITE}/#person` } }];
+    graph.push({ '@type': 'BreadcrumbList', itemListElement: [['Start', homePath(l)], [P.h1[l], path]].map(([name, p], i) => ({ '@type': 'ListItem', position: i + 1, name, item: SITE + p })) });
+    return shell({ l, path, paths: all(projectsPath), title: P.title[l], description: P.description[l], graph, body });
+  }
+
+  return { homePage, projectsPage };
+}

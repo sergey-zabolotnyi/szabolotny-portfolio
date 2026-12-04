@@ -24,7 +24,7 @@ const PAGES = {
   en: {
     htmlLang: 'en',
     locale: 'en_US',
-    title: 'Serge Zabolotny — Fullstack & AI Developer in Dresden',
+    title: 'About Serge Zabolotny — background, projects, CV',
     name: 'Serge Zabolotny',
     altNames: ['Sergii Zabolotnyi', 'Sergey Zabolotnyi', 'Сергей Заболотный', 'Сергій Заболотний'],
     description:
@@ -33,7 +33,7 @@ const PAGES = {
   ru: {
     htmlLang: 'ru',
     locale: 'ru_RU',
-    title: 'Сергей Заболотный — Fullstack- и AI-разработчик, Дрезден',
+    title: 'О Сергее Заболотном — опыт, проекты, резюме',
     name: 'Сергей Заболотный',
     altNames: ['Serge Zabolotny', 'Sergii Zabolotnyi', 'Sergey Zabolotnyi', 'Сергій Заболотний'],
     description:
@@ -42,7 +42,7 @@ const PAGES = {
   ua: {
     htmlLang: 'uk',
     locale: 'uk_UA',
-    title: 'Сергій Заболотний — Fullstack- та AI-розробник, Дрезден',
+    title: 'Про Сергія Заболотного — досвід, проєкти, резюме',
     name: 'Сергій Заболотний',
     altNames: ['Serge Zabolotny', 'Sergii Zabolotnyi', 'Sergey Zabolotnyi', 'Сергей Заболотный'],
     description:
@@ -80,7 +80,7 @@ function replaceMetaContent(html, attr, name, value) {
 // ---------- build one page ----------
 function buildPage(source, lang, t, missing) {
   const cfg = PAGES[lang];
-  const url = `${SITE}/${lang}/`;
+  const url = `${SITE}/${lang}/about/`;
   let html = source;
 
   // 1. texts: <tag ... data-i18n="key" ...>text</tag>  (elements are plain-text leaves)
@@ -125,7 +125,7 @@ function buildPage(source, lang, t, missing) {
   // JSON-LD ProfilePage: own @id/url/language per language version
   html = replaceOnce(
     html,
-    '"@id": "https://zabolotny.de/#profilepage",\n      "url": "https://zabolotny.de/",\n      "inLanguage": "de",',
+    '"@id": "https://zabolotny.de/ueber-mich/#profilepage",\n      "url": "https://zabolotny.de/ueber-mich/",\n      "inLanguage": "de",',
     `"@id": "${url}#profilepage",\n      "url": "${url}",\n      "inLanguage": "${cfg.htmlLang}",`,
     'JSON-LD ProfilePage'
   );
@@ -136,7 +136,7 @@ function buildPage(source, lang, t, missing) {
   html = replaceMetaContent(html, 'property', 'og:url', url);
   html = replaceOnce(
     html,
-    `<link rel="canonical" href="${SITE}/">`,
+    `<link rel="canonical" href="${SITE}/ueber-mich/">`,
     `<link rel="canonical" href="${url}">`,
     'canonical link'
   );
@@ -162,28 +162,28 @@ function buildPage(source, lang, t, missing) {
   // 5. banner
   html = html.replace(
     '<!DOCTYPE html>',
-    '<!DOCTYPE html>\n<!-- GENERATED from /index.html by scripts/build-i18n.mjs — do not edit by hand -->'
+    '<!DOCTYPE html>\n<!-- GENERATED from /ueber-mich/index.html by scripts/build-i18n.mjs — do not edit by hand -->'
   );
   return html;
 }
 
 // ---------- main ----------
 const translations = loadTranslations();
-const source = readFileSync(join(ROOT, 'index.html'), 'utf8');
+const source = readFileSync(join(ROOT, 'ueber-mich/index.html'), 'utf8');
 const missing = new Set();
 let stale = [];
 
 for (const lang of Object.keys(PAGES)) {
   if (!translations[lang]) throw new Error(`no translations for "${lang}"`);
   const out = buildPage(source, lang, translations[lang], missing);
-  const file = join(ROOT, lang, 'index.html');
+  const file = join(ROOT, lang, 'about/index.html');
   if (CHECK) {
     const current = existsSync(file) ? readFileSync(file, 'utf8') : '';
-    if (current !== out) stale.push(`${lang}/index.html`);
+    if (current !== out) stale.push(`${lang}/about/index.html`);
   } else {
     mkdirSync(dirname(file), { recursive: true });
     writeFileSync(file, out);
-    console.log(`✓ ${lang}/index.html`);
+    console.log(`✓ ${lang}/about/index.html`);
   }
 }
 

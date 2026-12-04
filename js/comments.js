@@ -12,7 +12,7 @@
     const attrs = {
       'data-repo': d.repo, 'data-repo-id': d.repoId, 'data-category': d.category, 'data-category-id': d.categoryId,
       'data-mapping': 'specific', 'data-term': d.term, 'data-strict': '1', 'data-reactions-enabled': '1',
-      'data-emit-metadata': '0', 'data-input-position': 'top', 'data-theme': 'dark', 'data-lang': d.lang,
+      'data-emit-metadata': '0', 'data-input-position': 'top', 'data-theme': 'light', 'data-lang': d.lang,
     };
     Object.keys(attrs).forEach(function (k) { s.setAttribute(k, attrs[k]); });
     btn.replaceWith(s);

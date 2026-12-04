@@ -2,6 +2,7 @@
 
 const translations = {
   de: {
+    testimonial_pilot_note: 'Kernbohr-Expert: unentgeltliches Pilotprojekt für ein befreundetes Unternehmen.',
     hero_first: 'Serge', hero_last: 'Zabolotny', footer_name: 'Serge Zabolotny',
     notes_read: 'Ausführlich lesen →', cases_read: 'Ausführliche Case Studies:', cases_notes: 'Engineering Notes',
     cases_new: 'Neu in den Notizen:', nl_calc: 'KI-Rechner Routinearbeit', nl_world: 'Die Welt in 10–20 Jahren', nl_mac: 'Abschied von macOS',
@@ -109,7 +110,7 @@ const translations = {
     homelab_f5: 'Monitoring mit Uptime Kuma und Glances, Schutz mit Fail2ban und AdGuard DNS',
     homelab_f6: 'Umzug aller Container und Medien von SATA-SSD auf NVMe per pct move-volume',
     status_archived: 'Archiviert',
-    form_note: 'Deine Nachricht geht direkt an mich — ohne Formular-Drittanbieter.',
+    form_note: 'Ihre Nachricht geht direkt an mich — ohne Formular-Drittanbieter.',
     proj_pflege_desc: 'Kostenloses Ratgeber-Portal zur Pflege in Deutschland: Pflegegrad- und Pflegegeld-Rechner, Widerspruch-Generator, Antrags-Checkliste und 200+ Ratgeber-Artikel.',
     proj_pflege_role: 'Konzept und alleinige Entwicklung: Next.js, Datenmodell, Rechner-Logik, AI-Content-Pipeline, CI/CD und Betrieb auf eigenem VPS',
     proj_pflege_proof_1: 'Pflegegrad-Rechner nach MD-Punktesystem',
@@ -185,12 +186,12 @@ const translations = {
     work_mode_2_title: 'AI MVPs, Automationen und Web-Produkte aus einer Hand',
     contact_phone: 'Telefon',
     form_name: 'Name', form_msg: 'Nachricht', form_ph_name: 'Max Mustermann', form_ph_msg: 'Ich habe ein interessantes Projekt...', form_btn: 'Nachricht senden →',
-    success_msg: 'Nachricht gesendet!', success_sub: 'Ich melde mich bald bei dir.',
+    success_msg: 'Nachricht gesendet!', success_sub: 'Ich melde mich bald bei Ihnen.',
     footer_deployed: 'Deployed auf',
     footer_visitors: 'Besucher:',
     footer_infra: 'Portfolio auf Vercel · APIs auf VPS · AI-Proxy auf Cloudflare',
     footer_cookie_settings: 'Cookie-Einstellungen',
-    cookie_text: 'Diese Website nutzt Google Analytics, um zu verstehen, wie Besucher die Seite nutzen. Deine IP-Adresse wird dabei nur mit deiner Zustimmung an Google übermittelt.',
+    cookie_text: 'Diese Website nutzt Google Analytics, um zu verstehen, wie Besucher die Seite nutzen. Ihre IP-Adresse wird dabei nur mit Ihrer Zustimmung an Google übermittelt.',
     cookie_accept: 'Akzeptieren',
     cookie_decline: 'Ablehnen',
     cookie_privacy_link: 'Mehr dazu →',
@@ -222,6 +223,7 @@ const translations = {
     cal_btn: 'Termin buchen →'
   },
   en: {
+    testimonial_pilot_note: 'Kernbohr-Expert: unpaid pilot project for a friend’s company.',
     hero_first: 'Serge', hero_last: 'Zabolotny', footer_name: 'Serge Zabolotny',
     notes_read: 'Read the full note →', cases_read: 'In-depth case studies:', cases_notes: 'Engineering Notes',
     cases_new: 'New in the notes:', nl_calc: 'AI routine-work calculator', nl_world: 'The world in 10–20 years', nl_mac: 'Leaving macOS',
@@ -441,6 +443,7 @@ const translations = {
     cal_btn: 'Book a call →',
   },
   ru: {
+    testimonial_pilot_note: 'Kernbohr-Expert: бесплатный пилотный проект для дружественной компании.',
     hero_first: 'Сергей', hero_last: 'Заболотный', footer_name: 'Сергей Заболотный',
     notes_read: 'Читать полностью →', cases_read: 'Подробные кейсы:', cases_notes: 'Engineering Notes',
     cases_new: 'Новое в заметках:', nl_calc: 'Калькулятор ИИ и рутины', nl_world: 'Мир через 10–20 лет', nl_mac: 'Прощай, macOS',
@@ -660,6 +663,7 @@ const translations = {
     cal_btn: 'Созвонимся →',
   },
   ua: {
+    testimonial_pilot_note: 'Kernbohr-Expert: безкоштовний пілотний проєкт для дружньої компанії.',
     hero_first: 'Сергій', hero_last: 'Заболотний', footer_name: 'Сергій Заболотний',
     notes_read: 'Читати повністю →', cases_read: 'Детальні кейси:', cases_notes: 'Engineering Notes',
     cases_new: 'Нове в нотатках:', nl_calc: 'Калькулятор ШІ і рутини', nl_world: 'Світ через 10–20 років', nl_mac: 'Прощавай, macOS',
