@@ -56,3 +56,53 @@
   });
   io.observe(f); if (h) io.observe(h);
 })();
+
+// Röntgenblick: Lupe folgt der Maus, Tippen setzt sie, Knöpfe springen zu einem Bereich.
+(function () {
+  var box = document.querySelector('[data-xray]');
+  if (!box) return;
+  var zones = [].map.call(box.querySelectorAll('.z'), function (el) {
+    var s = el.style, x = parseFloat(s.left), y = parseFloat(s.top), w = parseFloat(s.width), h = parseFloat(s.height);
+    return { id: el.dataset.z, x: x, y: y, w: w, h: h, cx: x + w / 2, cy: y + h / 2 };
+  });
+  var chips = document.querySelectorAll('[data-go]'), infos = document.querySelectorAll('[data-info]');
+  var current = 'preise', touched = false;
+  function show(id) {
+    if (id === current) return;
+    current = id;
+    chips.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.go === id)); });
+    infos.forEach(function (d) { d.classList.toggle('off', d.dataset.info !== id); });
+  }
+  function move(x, y) { box.style.setProperty('--x', x + '%'); box.style.setProperty('--y', y + '%'); }
+  function go(id) { var z = zones.filter(function (z) { return z.id === id; })[0]; if (z) { move(z.cx, z.cy); show(id); } }
+  function at(x, y) {
+    var best = null, d = Infinity;
+    zones.forEach(function (z) {
+      var dx = Math.max(z.x - x, 0, x - z.x - z.w), dy = Math.max(z.y - y, 0, y - z.y - z.h), dist = dx * dx + dy * dy * 2.56;
+      if (dist < d || (dist === d && best && z.w * z.h < best.w * best.h)) { d = dist; best = z; }
+    });
+    return best;
+  }
+  function pct(e) { var r = box.getBoundingClientRect(); return [(e.clientX - r.left) / r.width * 100, (e.clientY - r.top) / r.height * 100]; }
+  box.addEventListener('pointermove', function (e) {
+    if (e.pointerType === 'touch') return;
+    touched = true; box.classList.add('live');
+    var p = pct(e); move(p[0], p[1]); show(at(p[0], p[1]).id);
+  });
+  box.addEventListener('pointerleave', function () { box.classList.remove('live'); go(current); });
+  box.addEventListener('pointerdown', function (e) {
+    if (e.pointerType !== 'touch') return;
+    touched = true; var p = pct(e); move(p[0], p[1]); show(at(p[0], p[1]).id);
+  });
+  chips.forEach(function (b) { b.addEventListener('click', function () { touched = true; box.classList.remove('live'); go(b.dataset.go); }); });
+  // Einmaliger Rundgang beim ersten Sichtkontakt (nicht bei reduzierter Bewegung, nicht nach eigener Bedienung).
+  if (!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var io = new IntersectionObserver(function (es) {
+    if (!es[0].isIntersecting) return;
+    io.disconnect();
+    ['firma', 'leistungen', 'preise'].forEach(function (id, i) {
+      setTimeout(function () { if (!touched) go(id); }, 350 + i * 1100);
+    });
+  }, { threshold: 0.6 });
+  io.observe(box);
+})();
