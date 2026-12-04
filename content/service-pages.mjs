@@ -1,0 +1,313 @@
+// Einzelseiten für Leistungen (/leistungen/<slug>/), je eine Suchabsicht. 4 Sprachen.
+// Regeln wie in services.mjs: keine Preise, keine erfundenen Kundenzahlen. Belege nur aus der Fallstudie Kernbohr-Expert
+// (Search Console vom 04.12.2026) und den Projekten auf dieser Website.
+const t = (de, en, ru, ua) => ({ de, en, ru, ua });
+const P = (de, en, ru, ua) => ({ p: t(de, en, ru, ua) });
+const H = (de, en, ru, ua) => ({ h2: t(de, en, ru, ua) });
+
+const KERNBOHR_ZAHLEN = t(
+  'Google Search Console, je 28 Tage: 7 Klicks mit der alten WordPress-Seite, 318 Klicks nach dem Relaunch im November 2026.',
+  'Google Search Console, 28 days each: 7 clicks with the old WordPress site, 318 clicks after the relaunch in November 2026.',
+  'Google Search Console, по 28 дней: 7 кликов со старым сайтом на WordPress, 318 кликов после перезапуска в ноябре 2026.',
+  'Google Search Console, по 28 днів: 7 кліків зі старим сайтом на WordPress, 318 кліків після перезапуску в листопаді 2026.'
+);
+
+export const SERVICE_PAGES = [
+  // ───────────────────────────────────────────────────────── GEO
+  {
+    slug: 'geo-optimierung',
+    serviceType: 'Generative Engine Optimization',
+    name: t('GEO-Optimierung', 'GEO optimisation', 'GEO-оптимизация', 'GEO-оптимізація'),
+    title: t(
+      'GEO-Optimierung für lokale Betriebe: in ChatGPT & KI-Suchen | Dresden',
+      'GEO optimisation for local businesses: in ChatGPT & AI search | Dresden',
+      'GEO-оптимизация для местного бизнеса: ChatGPT и ИИ-поиск | Дрезден',
+      'GEO-оптимізація для місцевого бізнесу: ChatGPT та ШІ-пошук | Дрезден'
+    ),
+    description: t(
+      'GEO für Handwerk und lokale Betriebe: Website, Daten und Profile so aufbereiten, dass ChatGPT, Perplexity und Google AI Overviews Ihren Betrieb verstehen und nennen können.',
+      'GEO for trades and local businesses: preparing website, data and profiles so that ChatGPT, Perplexity and Google AI Overviews understand your business and can name it.',
+      'GEO для ремесленников и местного бизнеса: сайт, данные и профили, понятные ChatGPT, Perplexity и Google AI Overviews, чтобы они могли назвать вашу фирму.',
+      'GEO для ремісників і місцевого бізнесу: сайт, дані та профілі, зрозумілі ChatGPT, Perplexity і Google AI Overviews, щоб вони могли назвати вашу фірму.'
+    ),
+    h1: t('GEO-Optimierung: damit KI-Suchen Ihren Betrieb nennen', 'GEO optimisation: so that AI search names your business', 'GEO-оптимизация: чтобы ИИ-поиск называл вашу фирму', 'GEO-оптимізація: щоб ШІ-пошук називав вашу фірму'),
+    lead: t(
+      'GEO (Generative Engine Optimization) heißt: Ihre Website, Ihre Daten und Ihre Profile so aufbereiten, dass ChatGPT, Perplexity oder Google AI Overviews verstehen, was Sie anbieten, wo und zu welchen Bedingungen, und Sie als Quelle nennen können.',
+      'GEO (Generative Engine Optimization) means preparing your website, data and profiles so that ChatGPT, Perplexity or Google AI Overviews understand what you offer, where and on what terms, and can cite you as a source.',
+      'GEO (Generative Engine Optimization) — это подготовка сайта, данных и профилей так, чтобы ChatGPT, Perplexity или Google AI Overviews понимали, что вы предлагаете, где и на каких условиях, и могли указать вас как источник.',
+      'GEO (Generative Engine Optimization) — це підготовка сайту, даних і профілів так, щоб ChatGPT, Perplexity чи Google AI Overviews розуміли, що ви пропонуєте, де й на яких умовах, і могли вказати вас як джерело.'
+    ),
+    body: [
+      H('Was dazugehört', 'What it includes', 'Что входит', 'Що входить'),
+      {
+        ul: [
+          t('<strong>GEO-Audit:</strong> Bewertung von Zitierfähigkeit, Daten, Technik und Präsenz außerhalb der Website, mit Liste konkreter Fehler', '<strong>GEO audit:</strong> assessment of citability, data, technical setup and presence beyond the website, with a list of concrete errors', '<strong>GEO-аудит:</strong> оценка цитируемости, данных, техники и присутствия вне сайта со списком конкретных ошибок', '<strong>GEO-аудит:</strong> оцінка цитованості, даних, техніки та присутності поза сайтом зі списком конкретних помилок'),
+          t('<strong>Direkte Antworten</strong> auf die Fragen Ihrer Kunden: Was kostet es, wie läuft es ab, wo sind Sie im Einsatz', '<strong>Direct answers</strong> to your customers’ questions: what it costs, how it works, where you operate', '<strong>Прямые ответы</strong> на вопросы ваших клиентов: сколько стоит, как проходит, где вы работаете', '<strong>Прямі відповіді</strong> на запитання ваших клієнтів: скільки коштує, як відбувається, де ви працюєте'),
+          t('<strong>Strukturierte Daten</strong> (Schema.org) für Betrieb, Leistungen, Preise und häufige Fragen, aus denselben Daten wie die sichtbare Seite', '<strong>Structured data</strong> (Schema.org) for the business, services, prices and FAQs, generated from the same data as the visible page', '<strong>Структурированные данные</strong> (Schema.org) о фирме, услугах, ценах и частых вопросах — из тех же данных, что и видимая страница', '<strong>Структуровані дані</strong> (Schema.org) про фірму, послуги, ціни й часті запитання — з тих самих даних, що й видима сторінка'),
+          t('<strong>llms.txt</strong> und Zugang für KI-Crawler in der robots.txt', '<strong>llms.txt</strong> and access for AI crawlers in robots.txt', '<strong>llms.txt</strong> и доступ для ИИ-краулеров в robots.txt', '<strong>llms.txt</strong> і доступ для ШІ-краулерів у robots.txt'),
+          t('<strong>Bing Webmaster Tools und IndexNow:</strong> ChatGPT-Suche und Microsoft Copilot greifen unter anderem auf den Bing-Index zurück', '<strong>Bing Webmaster Tools and IndexNow:</strong> ChatGPT search and Microsoft Copilot draw on the Bing index, among other sources', '<strong>Bing Webmaster Tools и IndexNow:</strong> поиск ChatGPT и Microsoft Copilot опираются в том числе на индекс Bing', '<strong>Bing Webmaster Tools та IndexNow:</strong> пошук ChatGPT і Microsoft Copilot спираються зокрема на індекс Bing'),
+          t('<strong>Gleiche Firmendaten überall:</strong> Website, Google-Unternehmensprofil, Verzeichnisse, YouTube', '<strong>The same company details everywhere:</strong> website, Google Business Profile, directories, YouTube', '<strong>Одинаковые данные везде:</strong> сайт, карточка Google, каталоги, YouTube', '<strong>Однакові дані скрізь:</strong> сайт, картка Google, каталоги, YouTube'),
+        ],
+      },
+      H('Beispiel aus der Praxis', 'Example from practice', 'Пример из практики', 'Приклад із практики'),
+      P(
+        'Beim <a href="{{path:kernbohr-expert}}">Pilotprojekt Kernbohr-Expert</a> in Dresden fand das GEO-Audit unter anderem falsche Preisbeispiele, sechs fast gleiche Ortsseiten und zwei verschiedene E-Mail-Adressen. Was genau gefunden und geändert wurde, steht in der Notiz <a href="{{path:geo-audit-handwerksbetrieb}}">GEO-Audit eines Handwerksbetriebs</a>.',
+        'In the <a href="{{path:kernbohr-expert}}">Kernbohr-Expert pilot project</a> in Dresden, the GEO audit found wrong price examples, six almost identical location pages and two different email addresses, among other things. What exactly was found and changed is in the note <a href="{{path:geo-audit-handwerksbetrieb}}">GEO audit of a trades business</a>.',
+        'В <a href="{{path:kernbohr-expert}}">пилотном проекте Kernbohr-Expert</a> в Дрездене GEO-аудит нашёл, среди прочего, неверные примеры цен, шесть почти одинаковых страниц городов и два разных e-mail. Что именно нашли и изменили — в заметке <a href="{{path:geo-audit-handwerksbetrieb}}">GEO-аудит ремесленной компании</a>.',
+        'У <a href="{{path:kernbohr-expert}}">пілотному проєкті Kernbohr-Expert</a> у Дрездені GEO-аудит знайшов, серед іншого, неправильні приклади цін, шість майже однакових сторінок міст і дві різні e-mail-адреси. Що саме знайшли та змінили — у нотатці <a href="{{path:geo-audit-handwerksbetrieb}}">GEO-аудит ремісничої компанії</a>.'
+      ),
+    ],
+    faq: [
+      [
+        t('Kann ich messen, ob ChatGPT meinen Betrieb nennt?', 'Can I measure whether ChatGPT names my business?', 'Можно ли измерить, называет ли ChatGPT мою фирму?', 'Чи можна виміряти, чи називає ChatGPT мою фірму?'),
+        t(
+          'Nur näherungsweise. Ich lege feste Testfragen fest, zum Beispiel „Wer macht Kernbohrungen in Dresden?“, und prüfe sie vor und nach den Änderungen in mehreren KI-Suchen. Die Antworten schwanken, deshalb dokumentiere ich sie mit Datum.',
+          'Only approximately. I define fixed test questions, for example “Who does core drilling in Dresden?”, and check them in several AI search tools before and after the changes. The answers vary, so I document them with the date.',
+          'Только приблизительно. Я задаю фиксированные тестовые вопросы, например «Кто делает алмазное бурение в Дрездене?», и проверяю их в нескольких ИИ-поисковиках до и после изменений. Ответы меняются, поэтому я фиксирую их с датой.',
+          'Лише приблизно. Я задаю фіксовані тестові запитання, наприклад «Хто робить алмазне буріння в Дрездені?», і перевіряю їх у кількох ШІ-пошуковиках до та після змін. Відповіді змінюються, тому я фіксую їх із датою.'
+        ),
+      ],
+      [
+        t('Ersetzt GEO klassisches SEO?', 'Does GEO replace classic SEO?', 'Заменяет ли GEO обычное SEO?', 'Чи замінює GEO звичайне SEO?'),
+        t(
+          'Nein. KI-Suchen stützen sich auf Suchindizes und auf Seiten, die dort gut auffindbar sind. GEO baut auf sauberem SEO auf und ergänzt es um klare Antworten, stimmige Daten und Präsenz außerhalb der Website.',
+          'No. AI search tools rely on search indexes and on pages that are easy to find there. GEO builds on clean SEO and adds clear answers, consistent data and presence beyond the website.',
+          'Нет. ИИ-поиск опирается на поисковые индексы и на страницы, которые там хорошо находятся. GEO строится на аккуратном SEO и дополняет его понятными ответами, согласованными данными и присутствием вне сайта.',
+          'Ні. ШІ-пошук спирається на пошукові індекси та на сторінки, які там добре знаходяться. GEO будується на охайному SEO й доповнює його зрозумілими відповідями, узгодженими даними та присутністю поза сайтом.'
+        ),
+      ],
+      [
+        t('Garantieren Sie Empfehlungen durch KI-Assistenten?', 'Do you guarantee recommendations by AI assistants?', 'Гарантируете ли вы рекомендации ИИ-ассистентов?', 'Чи гарантуєте ви рекомендації ШІ-асистентів?'),
+        t(
+          'Nein. Wie eine KI antwortet, entscheidet ihr Anbieter. Ich sorge dafür, dass Ihre Angaben vollständig, stimmig und überprüfbar sind, damit die KI sie verwenden kann.',
+          'No. How an AI answers is decided by its provider. I make sure your details are complete, consistent and verifiable so that the AI can use them.',
+          'Нет. Как отвечает ИИ, решает его разработчик. Я слежу за тем, чтобы ваши данные были полными, согласованными и проверяемыми и ИИ мог их использовать.',
+          'Ні. Як відповідає ШІ, вирішує його розробник. Я дбаю, щоб ваші дані були повними, узгодженими й перевірюваними і ШІ міг їх використати.'
+        ),
+      ],
+    ],
+  },
+
+  // ───────────────────────────────────────────────────────── Lokales SEO
+  {
+    slug: 'lokales-seo-dresden',
+    serviceType: 'Local SEO',
+    name: t('Lokales SEO in Dresden', 'Local SEO in Dresden', 'Локальное SEO в Дрездене', 'Локальне SEO в Дрездені'),
+    title: t(
+      'Lokales SEO in Dresden: Google-Profil, Ortsseiten, Verzeichnisse',
+      'Local SEO in Dresden: Google profile, location pages, directories',
+      'Локальное SEO в Дрездене: карточка Google, страницы городов, каталоги',
+      'Локальне SEO в Дрездені: картка Google, сторінки міст, каталоги'
+    ),
+    description: t(
+      'Lokales SEO für Betriebe in Dresden und Sachsen: Google-Unternehmensprofil, Seiten zu Leistungen und Orten, einheitliche Firmendaten. Beispiel mit echten Search-Console-Zahlen.',
+      'Local SEO for businesses in Dresden and Saxony: Google Business Profile, pages on services and locations, consistent company data. An example with real Search Console figures.',
+      'Локальное SEO для компаний в Дрездене и Саксонии: карточка Google, страницы услуг и городов, единые данные компании. Пример с реальными цифрами Search Console.',
+      'Локальне SEO для компаній у Дрездені та Саксонії: картка Google, сторінки послуг і міст, єдині дані компанії. Приклад зі справжніми цифрами Search Console.'
+    ),
+    h1: t('Lokales SEO in Dresden und Sachsen', 'Local SEO in Dresden and Saxony', 'Локальное SEO в Дрездене и Саксонии', 'Локальне SEO в Дрездені та Саксонії'),
+    lead: t(
+      'Lokales SEO sorgt dafür, dass Kunden in Ihrer Region Sie finden, wenn sie nach Ihrer Leistung suchen: in der Kartenansicht von Google und in den normalen Suchergebnissen. Dafür müssen Google-Profil, Website und Verzeichnisse zusammenpassen.',
+      'Local SEO makes sure customers in your region find you when they search for your service: in Google’s map view and in the regular search results. For that, the Google profile, website and directories must match.',
+      'Локальное SEO делает так, чтобы клиенты в вашем регионе находили вас, когда ищут вашу услугу: на карте Google и в обычной выдаче. Для этого карточка Google, сайт и каталоги должны совпадать.',
+      'Локальне SEO робить так, щоб клієнти у вашому регіоні знаходили вас, коли шукають вашу послугу: на карті Google і у звичайній видачі. Для цього картка Google, сайт і каталоги мають збігатися.'
+    ),
+    body: [
+      H('Was dazugehört', 'What it includes', 'Что входит', 'Що входить'),
+      {
+        ul: [
+          t('<strong>Google-Unternehmensprofil:</strong> Kategorien, Leistungen, Einsatzgebiet, Öffnungszeiten, Fotos, regelmäßige Beiträge', '<strong>Google Business Profile:</strong> categories, services, service area, opening hours, photos, regular posts', '<strong>Карточка Google:</strong> категории, услуги, район работы, часы, фото, регулярные публикации', '<strong>Картка Google:</strong> категорії, послуги, район роботи, години, фото, регулярні публікації'),
+          t('<strong>Eine Seite pro Leistung</strong> mit Preisangabe oder Preisrahmen, Ablauf und häufigen Fragen', '<strong>One page per service</strong> with a price or price range, procedure and frequently asked questions', '<strong>Отдельная страница на каждую услугу</strong> с ценой или диапазоном цен, порядком работ и частыми вопросами', '<strong>Окрема сторінка для кожної послуги</strong> з ціною чи діапазоном цін, порядком робіт і частими запитаннями'),
+          t('<strong>Ortsseiten nur mit echtem Inhalt:</strong> Entfernung, typische Aufträge, eigene Fragen. Keine Kopien mit ausgetauschtem Ortsnamen', '<strong>Location pages only with real content:</strong> distance, typical jobs, their own questions. No copies with the place name swapped', '<strong>Страницы городов только с настоящим содержанием:</strong> расстояние, типичные заказы, свои вопросы. Никаких копий с заменённым названием', '<strong>Сторінки міст лише зі справжнім змістом:</strong> відстань, типові замовлення, власні запитання. Жодних копій із заміненою назвою'),
+          t('<strong>Gleicher Name, Adresse, Telefon, E-Mail</strong> auf Website, Google-Profil und in Branchenverzeichnissen', '<strong>The same name, address, phone and email</strong> on the website, Google profile and in trade directories', '<strong>Одинаковые название, адрес, телефон и e-mail</strong> на сайте, в карточке Google и в отраслевых каталогах', '<strong>Однакові назва, адреса, телефон і e-mail</strong> на сайті, у картці Google та в галузевих каталогах'),
+          t('<strong>Search Console und Bing Webmaster Tools</strong> einrichten, damit Sie sehen, über welche Suchanfragen Kunden kommen', '<strong>Set up Search Console and Bing Webmaster Tools</strong> so you can see which queries bring customers', '<strong>Подключение Search Console и Bing Webmaster Tools</strong>, чтобы видеть, по каким запросам приходят клиенты', '<strong>Підключення Search Console і Bing Webmaster Tools</strong>, щоб бачити, за якими запитами приходять клієнти'),
+        ],
+      },
+      H('Beispiel aus der Praxis', 'Example from practice', 'Пример из практики', 'Приклад із практики'),
+      P(
+        'Kernbohr-Expert in Dresden: neue Website mit Seiten zu Leistungen, Durchmessern und Orten, parallel ein gepflegtes Google-Unternehmensprofil. ' + KERNBOHR_ZAHLEN.de + ' Für die Suche „kernbohrung dresden“ lag die durchschnittliche Position zuletzt bei 1,6. Details in der <a href="{{path:kernbohr-expert}}">Fallstudie</a>.',
+        'Kernbohr-Expert in Dresden: a new website with pages on services, diameters and locations, plus a well-kept Google Business Profile. ' + KERNBOHR_ZAHLEN.en + ' For the query “kernbohrung dresden” the average position was recently 1.6. Details in the <a href="{{path:kernbohr-expert}}">case study</a>.',
+        'Kernbohr-Expert в Дрездене: новый сайт со страницами услуг, диаметров и городов, параллельно — ухоженная карточка Google. ' + KERNBOHR_ZAHLEN.ru + ' По запросу «kernbohrung dresden» средняя позиция в последнее время — 1,6. Подробности в <a href="{{path:kernbohr-expert}}">кейсе</a>.',
+        'Kernbohr-Expert у Дрездені: новий сайт зі сторінками послуг, діаметрів і міст, паралельно — доглянута картка Google. ' + KERNBOHR_ZAHLEN.ua + ' За запитом «kernbohrung dresden» середня позиція останнім часом — 1,6. Подробиці в <a href="{{path:kernbohr-expert}}">кейсі</a>.'
+      ),
+    ],
+    faq: [
+      [
+        t('Brauche ich für lokales SEO eine Ladenadresse?', 'Do I need a shop address for local SEO?', 'Нужен ли для локального SEO адрес с вывеской?', 'Чи потрібна для локального SEO адреса з вивіскою?'),
+        t(
+          'Nein. Betriebe, die zum Kunden fahren, können im Google-Unternehmensprofil ein Einzugsgebiet angeben und die Adresse ausblenden. Wichtig ist, dass die Angaben überall gleich sind.',
+          'No. Businesses that travel to the customer can set a service area in the Google Business Profile and hide the address. What matters is that the details are the same everywhere.',
+          'Нет. Фирмы, которые выезжают к клиенту, могут указать в карточке Google район обслуживания и скрыть адрес. Главное — чтобы данные везде совпадали.',
+          'Ні. Фірми, що виїжджають до клієнта, можуть указати в картці Google район обслуговування й приховати адресу. Головне — щоб дані скрізь збігалися.'
+        ),
+      ],
+      [
+        t('Wie wichtig sind Bewertungen?', 'How important are reviews?', 'Насколько важны отзывы?', 'Наскільки важливі відгуки?'),
+        t(
+          'Sehr wichtig für die Kartenansicht. Hilfreich sind Bewertungen, in denen Kunden die Arbeit und den Ort nennen. Gekaufte oder selbst geschriebene Bewertungen verstoßen gegen die Google-Richtlinien und sind in Deutschland wettbewerbswidrig.',
+          'Very important for the map view. Reviews in which customers name the job and the place are helpful. Bought or self-written reviews violate Google’s policies and are anti-competitive under German law.',
+          'Очень важны для карты. Полезны отзывы, где клиенты называют работу и место. Купленные или написанные самим отзывы нарушают правила Google и в Германии считаются недобросовестной конкуренцией.',
+          'Дуже важливі для карти. Корисні відгуки, де клієнти називають роботу й місце. Куплені або написані самим відгуки порушують правила Google і в Німеччині вважаються недобросовісною конкуренцією.'
+        ),
+      ],
+      [
+        t('Arbeiten Sie auch außerhalb von Dresden?', 'Do you also work outside Dresden?', 'Работаете ли вы за пределами Дрездена?', 'Чи працюєте ви за межами Дрездена?'),
+        t(
+          'Ja. Mein Standort ist Dresden; ich arbeite für Betriebe in Sachsen und remote im deutschsprachigen Raum.',
+          'Yes. I am based in Dresden and work for businesses in Saxony and remotely across the German-speaking region.',
+          'Да. Я нахожусь в Дрездене и работаю с компаниями в Саксонии и удалённо во всех немецкоязычных странах.',
+          'Так. Я в Дрездені й працюю з компаніями в Саксонії та віддалено в усіх німецькомовних країнах.'
+        ),
+      ],
+    ],
+  },
+
+  // ───────────────────────────────────────────────────────── Website Handwerk
+  {
+    slug: 'website-handwerk',
+    serviceType: 'Web design and development',
+    name: t('Website für Handwerksbetriebe', 'Website for trades businesses', 'Сайт для ремесленной компании', 'Сайт для ремісничої компанії'),
+    title: t(
+      'Website für Handwerksbetriebe: schnell, mit Preisrechner | Dresden',
+      'Website for trades businesses: fast, with price calculator | Dresden',
+      'Сайт для ремесленной компании: быстрый, с калькулятором цены | Дрезден',
+      'Сайт для ремісничої компанії: швидкий, із калькулятором ціни | Дрезден'
+    ),
+    description: t(
+      'Neue Website oder Relaunch für Handwerksbetriebe: schnell auf dem Handy, klare Wege zu Anruf und WhatsApp, Preisrechner nach Ihrer Preisliste, Statistik ohne Cookies.',
+      'New website or relaunch for trades businesses: fast on mobile, clear paths to call and WhatsApp, a price calculator based on your price list, statistics without cookies.',
+      'Новый сайт или перезапуск для ремесленной компании: быстрый на телефоне, понятный путь к звонку и WhatsApp, калькулятор по вашему прайсу, статистика без cookies.',
+      'Новий сайт або перезапуск для ремісничої компанії: швидкий на телефоні, зрозумілий шлях до дзвінка й WhatsApp, калькулятор за вашим прайсом, статистика без cookies.'
+    ),
+    h1: t('Website für Handwerksbetriebe', 'Website for trades businesses', 'Сайт для ремесленной компании', 'Сайт для ремісничої компанії'),
+    lead: t(
+      'Eine Handwerker-Website muss vor allem drei Dinge leisten: auf dem Handy schnell laden, die Preisfrage beantworten und den Weg zu Anruf, WhatsApp oder Formular kurz halten. Alles andere ist zweitrangig.',
+      'A trades website has to do three things above all: load fast on mobile, answer the price question and keep the path to a call, WhatsApp or form short. Everything else comes second.',
+      'Сайт ремесленника должен прежде всего делать три вещи: быстро грузиться на телефоне, отвечать на вопрос о цене и держать короткий путь к звонку, WhatsApp или форме. Всё остальное вторично.',
+      'Сайт ремісника має передусім робити три речі: швидко завантажуватися на телефоні, відповідати на питання про ціну й тримати короткий шлях до дзвінка, WhatsApp чи форми. Усе інше другорядне.'
+    ),
+    body: [
+      H('Was dazugehört', 'What it includes', 'Что входит', 'Що входить'),
+      {
+        ul: [
+          t('<strong>Statische, schnelle Website</strong> (zum Beispiel mit Astro): kein Baukasten, keine Plugins, die gepflegt werden müssen', '<strong>A static, fast website</strong> (for example with Astro): no site builder, no plugins that need maintenance', '<strong>Статический быстрый сайт</strong> (например, на Astro): без конструктора и плагинов, которые нужно обслуживать', '<strong>Статичний швидкий сайт</strong> (наприклад, на Astro): без конструктора й плагінів, які треба обслуговувати'),
+          t('<strong>Richtpreis-Rechner</strong> nach Ihrer echten Preisliste, auf Wunsch mit PDF, das im Browser entsteht', '<strong>An indicative price calculator</strong> based on your real price list, with a PDF created in the browser if you wish', '<strong>Калькулятор ориентировочной цены</strong> по вашему реальному прайсу, по желанию с PDF, который создаётся в браузере', '<strong>Калькулятор орієнтовної ціни</strong> за вашим реальним прайсом, за бажанням із PDF, що створюється в браузері'),
+          t('<strong>Anruf, WhatsApp, Formular</strong> auf jeder Seite erreichbar', '<strong>Call, WhatsApp, form</strong> reachable from every page', '<strong>Звонок, WhatsApp, форма</strong> доступны с каждой страницы', '<strong>Дзвінок, WhatsApp, форма</strong> доступні з кожної сторінки'),
+          t('<strong>Referenzen mit echten Fotos</strong> und Ratgeber-Artikel zu den häufigsten Kundenfragen', '<strong>References with real photos</strong> and guide articles on the most common customer questions', '<strong>Примеры работ с настоящими фото</strong> и статьи-руководства по самым частым вопросам клиентов', '<strong>Приклади робіт зі справжніми фото</strong> та статті-поради з найчастіших запитань клієнтів'),
+          t('<strong>Statistik ohne Cookies</strong> (zum Beispiel Umami), deshalb kein Cookie-Banner', '<strong>Statistics without cookies</strong> (for example Umami), so no cookie banner', '<strong>Статистика без cookies</strong> (например, Umami), поэтому без cookie-баннера', '<strong>Статистика без cookies</strong> (наприклад, Umami), тому без cookie-банера'),
+          t('<strong>Impressum und Datenschutzerklärung</strong> passend zu den eingesetzten Diensten (keine Rechtsberatung)', '<strong>Legal notice and privacy policy</strong> matching the services used (not legal advice)', '<strong>Impressum и Datenschutz</strong> в соответствии с используемыми сервисами (не юридическая консультация)', '<strong>Impressum і Datenschutz</strong> відповідно до використаних сервісів (не юридична консультація)'),
+        ],
+      },
+      H('Beispiel aus der Praxis', 'Example from practice', 'Пример из практики', 'Приклад із практики'),
+      P(
+        'Kernbohr-Expert in Dresden hat die alte WordPress-Seite durch eine Astro-Website mit Richtpreis-Rechner, Ratgeber und Chat-Assistent ersetzt. ' + KERNBOHR_ZAHLEN.de + ' Die meisten Klicks nach der Startseite brachten Ratgeber-Artikel. <a href="{{path:kernbohr-expert}}">Zur Fallstudie</a>.',
+        'Kernbohr-Expert in Dresden replaced its old WordPress site with an Astro website featuring a price calculator, guides and a chat assistant. ' + KERNBOHR_ZAHLEN.en + ' After the home page, guide articles brought the most clicks. <a href="{{path:kernbohr-expert}}">To the case study</a>.',
+        'Kernbohr-Expert в Дрездене заменил старый сайт на WordPress сайтом на Astro с калькулятором цены, статьями и чат-ассистентом. ' + KERNBOHR_ZAHLEN.ru + ' Больше всего кликов после главной принесли статьи-руководства. <a href="{{path:kernbohr-expert}}">К кейсу</a>.',
+        'Kernbohr-Expert у Дрездені замінив старий сайт на WordPress сайтом на Astro з калькулятором ціни, статтями та чат-асистентом. ' + KERNBOHR_ZAHLEN.ua + ' Найбільше кліків після головної принесли статті-поради. <a href="{{path:kernbohr-expert}}">До кейсу</a>.'
+      ),
+    ],
+    faq: [
+      [
+        t('Kann ich die Website selbst ändern?', 'Can I change the website myself?', 'Смогу ли я сам менять сайт?', 'Чи зможу я сам змінювати сайт?'),
+        t(
+          'Preise, Texte und Referenzen liegen in übersichtlichen Dateien. Kleine Änderungen übernehme ich meist schneller, als sie sich in einem Baukasten erklären lassen; wenn Sie selbst pflegen möchten, besprechen wir das vor dem Start.',
+          'Prices, texts and references live in clearly structured files. I usually make small changes faster than they could be explained in a site builder; if you want to maintain it yourself, we discuss that before starting.',
+          'Цены, тексты и примеры работ лежат в понятных файлах. Небольшие правки я обычно делаю быстрее, чем их можно объяснить в конструкторе; если хотите вести сайт сами, обсудим это до старта.',
+          'Ціни, тексти й приклади робіт лежать у зрозумілих файлах. Невеликі правки я зазвичай роблю швидше, ніж їх можна пояснити в конструкторі; якщо хочете вести сайт самі, обговоримо це до старту.'
+        ),
+      ],
+      [
+        t('Was passiert mit der alten Website und den Google-Platzierungen?', 'What happens to the old website and its Google rankings?', 'Что будет со старым сайтом и позициями в Google?', 'Що буде зі старим сайтом і позиціями в Google?'),
+        t(
+          'Vor dem Relaunch werden die alten Adressen erfasst und auf die passenden neuen Seiten weitergeleitet, damit vorhandene Platzierungen und Links nicht verloren gehen.',
+          'Before the relaunch, the old addresses are recorded and redirected to the matching new pages so that existing rankings and links are not lost.',
+          'Перед перезапуском старые адреса собираются и перенаправляются на подходящие новые страницы, чтобы не потерять имеющиеся позиции и ссылки.',
+          'Перед перезапуском старі адреси збираються й перенаправляються на відповідні нові сторінки, щоб не втратити наявні позиції та посилання.'
+        ),
+      ],
+      [
+        t('Wo läuft die Website?', 'Where is the website hosted?', 'Где размещается сайт?', 'Де розміщується сайт?'),
+        t(
+          'Bei einem Hoster Ihrer Wahl, bevorzugt in Deutschland. Eine statische Website braucht keine Datenbank und kann bei fast jedem Anbieter laufen.',
+          'With a host of your choice, preferably in Germany. A static website needs no database and can run with almost any provider.',
+          'У хостера на ваш выбор, лучше в Германии. Статическому сайту не нужна база данных, он работает почти у любого провайдера.',
+          'У хостера на ваш вибір, краще в Німеччині. Статичному сайту не потрібна база даних, він працює майже в будь-якого провайдера.'
+        ),
+      ],
+    ],
+  },
+
+  // ───────────────────────────────────────────────────────── KI-Assistent
+  {
+    slug: 'ki-assistent-website',
+    serviceType: 'AI chatbot and process automation',
+    name: t('KI-Assistent für die Website', 'AI assistant for your website', 'ИИ-ассистент для сайта', 'ШІ-асистент для сайту'),
+    title: t(
+      'KI-Assistent für die Website: Chat, Preisrechner, E-Mail-Sortierung',
+      'AI assistant for your website: chat, price calculator, email triage',
+      'ИИ-ассистент для сайта: чат, калькулятор цены, разбор почты',
+      'ШІ-асистент для сайту: чат, калькулятор ціни, розбір пошти'
+    ),
+    description: t(
+      'KI-Chat-Assistent mit Ihrem Firmenwissen, Richtpreise nach Ihrer Preisliste und automatische Sortierung eingehender E-Mails mit Hinweis per Telegram. Für Handwerk und lokale Betriebe.',
+      'An AI chat assistant with your company knowledge, indicative prices from your price list and automatic sorting of incoming email with Telegram alerts. For trades and local businesses.',
+      'ИИ-чат с знаниями о вашей фирме, ориентировочные цены по вашему прайсу и автоматический разбор входящей почты с уведомлением в Telegram. Для ремесленников и местного бизнеса.',
+      'ШІ-чат зі знаннями про вашу фірму, орієнтовні ціни за вашим прайсом і автоматичний розбір вхідної пошти зі сповіщенням у Telegram. Для ремісників і місцевого бізнесу.'
+    ),
+    h1: t('KI-Assistent für Ihre Website', 'AI assistant for your website', 'ИИ-ассистент для вашего сайта', 'ШІ-асистент для вашого сайту'),
+    lead: t(
+      'Ein KI-Assistent beantwortet wiederkehrende Kundenfragen rund um die Uhr, nennt Richtpreise nach Ihrer Preisliste und sammelt die Angaben für eine Anfrage. Verbindliche Angebote machen weiterhin Sie.',
+      'An AI assistant answers recurring customer questions around the clock, gives indicative prices from your price list and collects the details for an enquiry. Binding quotes still come from you.',
+      'ИИ-ассистент круглосуточно отвечает на повторяющиеся вопросы клиентов, называет ориентировочные цены по вашему прайсу и собирает данные для заявки. Обязывающие предложения по-прежнему делаете вы.',
+      'ШІ-асистент цілодобово відповідає на повторювані запитання клієнтів, називає орієнтовні ціни за вашим прайсом і збирає дані для заявки. Обов’язкові пропозиції й надалі робите ви.'
+    ),
+    body: [
+      H('Was dazugehört', 'What it includes', 'Что входит', 'Що входить'),
+      {
+        ul: [
+          t('<strong>Chat-Assistent</strong> mit Ihrem Firmenwissen: Leistungen, Preise, Einsatzgebiet, Ablauf; auf Wunsch mit Spracheingabe', '<strong>Chat assistant</strong> with your company knowledge: services, prices, service area, procedure; with voice input if you wish', '<strong>Чат-ассистент</strong> со знаниями о вашей фирме: услуги, цены, район работы, порядок; по желанию с голосовым вводом', '<strong>Чат-асистент</strong> зі знаннями про вашу фірму: послуги, ціни, район роботи, порядок; за бажанням із голосовим введенням'),
+          t('<strong>Anfragen nur mit Einwilligung:</strong> Der Assistent fragt, bevor er Kontaktdaten weitergibt', '<strong>Enquiries only with consent:</strong> the assistant asks before passing on contact details', '<strong>Заявки только с согласия:</strong> ассистент спрашивает, прежде чем передать контакты', '<strong>Заявки лише за згодою:</strong> асистент питає, перш ніж передати контакти'),
+          t('<strong>Richtpreis-Rechner</strong> nach Ihrer Preisliste, mit nachvollziehbarer Berechnung', '<strong>Indicative price calculator</strong> based on your price list, with a traceable calculation', '<strong>Калькулятор ориентировочной цены</strong> по вашему прайсу с понятным расчётом', '<strong>Калькулятор орієнтовної ціни</strong> за вашим прайсом зі зрозумілим розрахунком'),
+          t('<strong>E-Mail-Sortierung:</strong> Kundenanfragen und Wichtiges kommen als Hinweis per Telegram, Werbung und Newsletter bleiben im Postfach', '<strong>Email triage:</strong> customer enquiries and important messages arrive as a Telegram alert; ads and newsletters stay in the inbox', '<strong>Разбор почты:</strong> запросы клиентов и важное приходят уведомлением в Telegram, реклама и рассылки остаются в ящике', '<strong>Розбір пошти:</strong> запити клієнтів і важливе приходять сповіщенням у Telegram, реклама й розсилки лишаються в скриньці'),
+          t('<strong>Kennzeichnung als KI</strong> und Hinweis in der Datenschutzerklärung', '<strong>Labelling as AI</strong> and a note in the privacy policy', '<strong>Пометка, что это ИИ,</strong> и пункт в политике конфиденциальности', '<strong>Позначка, що це ШІ,</strong> і пункт у політиці конфіденційності'),
+        ],
+      },
+      H('Beispiel aus der Praxis', 'Example from practice', 'Пример из практики', 'Приклад із практики'),
+      P(
+        'Bei Kernbohr-Expert in Dresden beantwortet der Assistent „Kerni“ Fragen zu Kernbohrungen, Preisen und Ablauf, auch außerhalb der Geschäftszeiten. Nach Aussage des Inhabers gehören Rechner, Assistent und E-Mail-Sortierung zu den Teilen, die ihm am meisten gefallen. <a href="{{path:kernbohr-expert}}">Zur Fallstudie</a>.',
+        'At Kernbohr-Expert in Dresden, the assistant “Kerni” answers questions about core drilling, prices and procedure, including outside business hours. According to the owner, the calculator, the assistant and the email triage are among the parts he likes most. <a href="{{path:kernbohr-expert}}">To the case study</a>.',
+        'В Kernbohr-Expert в Дрездене ассистент «Kerni» отвечает на вопросы о бурении, ценах и порядке работ, в том числе в нерабочее время. По словам владельца, калькулятор, ассистент и разбор почты нравятся ему больше всего. <a href="{{path:kernbohr-expert}}">К кейсу</a>.',
+        'У Kernbohr-Expert у Дрездені асистент «Kerni» відповідає на запитання про буріння, ціни й порядок робіт, зокрема в неробочий час. За словами власника, калькулятор, асистент і розбір пошти подобаються йому найбільше. <a href="{{path:kernbohr-expert}}">До кейсу</a>.'
+      ),
+    ],
+    faq: [
+      [
+        t('Kann der Assistent falsche Antworten geben?', 'Can the assistant give wrong answers?', 'Может ли ассистент ошибаться?', 'Чи може асистент помилятися?'),
+        t(
+          'Ja, das Risiko lässt sich verkleinern, aber nicht ganz ausschließen. Deshalb antwortet er nur aus Ihren hinterlegten Angaben, nennt Preise als unverbindliche Richtpreise und verweist bei Unklarheit auf Sie.',
+          'Yes; the risk can be reduced but not ruled out entirely. That is why it answers only from the information you provide, gives prices as non-binding estimates and refers to you when unsure.',
+          'Да, риск можно уменьшить, но не исключить полностью. Поэтому он отвечает только по вашим данным, называет цены как ориентировочные и при неясности отсылает к вам.',
+          'Так, ризик можна зменшити, але не виключити повністю. Тому він відповідає лише за вашими даними, називає ціни як орієнтовні й у разі неясності відсилає до вас.'
+        ),
+      ],
+      [
+        t('Was kostet der Betrieb des Assistenten?', 'What does running the assistant cost?', 'Сколько стоит работа ассистента?', 'Скільки коштує робота асистента?'),
+        t(
+          'Laufende Kosten entstehen beim KI-Anbieter und hängen von der Zahl der Gespräche ab. Welche Anbieter und Grenzen sinnvoll sind, klären wir im Angebot.',
+          'Running costs arise with the AI provider and depend on the number of conversations. Which providers and limits make sense is settled in the quote.',
+          'Текущие расходы возникают у ИИ-провайдера и зависят от количества диалогов. Каких провайдеров и лимиты выбрать, решаем в предложении.',
+          'Поточні витрати виникають у ШІ-провайдера й залежать від кількості діалогів. Яких провайдерів і ліміти обрати, вирішуємо в пропозиції.'
+        ),
+      ],
+      [
+        t('Muss ich den Chat als KI kennzeichnen?', 'Do I have to label the chat as AI?', 'Нужно ли помечать чат как ИИ?', 'Чи треба позначати чат як ШІ?'),
+        t(
+          'Die EU-KI-Verordnung verlangt in Artikel 50 Transparenz, wenn Menschen mit einem KI-System sprechen. Mehr dazu in meiner <a href="{{path:ki-verordnung-artikel-50-checkliste}}">Checkliste zu Artikel 50</a> (keine Rechtsberatung).',
+          'Article 50 of the EU AI Act requires transparency when people interact with an AI system. More in my <a href="{{path:ki-verordnung-artikel-50-checkliste}}">Article 50 checklist</a> (not legal advice).',
+          'Статья 50 Регламента ЕС об ИИ требует прозрачности, когда люди общаются с ИИ-системой. Подробнее — в моём <a href="{{path:ki-verordnung-artikel-50-checkliste}}">чек-листе по статье 50</a> (не юридическая консультация).',
+          'Стаття 50 Регламенту ЄС про ШІ вимагає прозорості, коли люди спілкуються з ШІ-системою. Докладніше — у моєму <a href="{{path:ki-verordnung-artikel-50-checkliste}}">чек-листі до статті 50</a> (не юридична консультація).'
+        ),
+      ],
+    ],
+  },
+];
