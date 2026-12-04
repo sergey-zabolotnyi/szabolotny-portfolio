@@ -55,8 +55,8 @@ ${altList(paths).map((a) => `<link rel="alternate" hreflang="${a.hreflang}" href
 <meta property="og:image" content="${SITE}/assets/og-image.png">
 <meta property="og:locale" content="${LANG[l].locale}">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#17191b">
-${extraHead}<link rel="preload" href="/assets/fonts/sofia-sans-semi-condensed-${l === 'ru' || l === 'ua' ? 'cyrillic' : 'latin'}-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<meta name="theme-color" content="#0f3a44">
+${extraHead}<link rel="preload" href="/assets/fonts/onest-${l === 'ru' || l === 'ua' ? 'cyrillic' : 'latin'}-700-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/css/fonts.css">
 <link rel="stylesheet" href="/css/home.css">
 <link rel="alternate" type="application/rss+xml" title="Blog – Serge Zabolotny" href="${l === 'de' ? '/feed.xml' : `/${l}/feed.xml`}">
@@ -103,7 +103,7 @@ ${body}
 <p>${x(H.lead)}</p>
 <div class="btns"><a class="btn sun" href="#check">${x(H.ctaCheck)}</a><a class="btn" href="#praxis">${x(H.ctaCase)}</a></div>
 <small>${x(H.region)}</small></div>
-<div class="stage"><svg viewBox="0 0 600 600" aria-hidden="true" fill="none"><circle cx="300" cy="300" r="270" stroke="#dcdee0" stroke-width="2"/><circle cx="300" cy="300" r="222" stroke="#ffc53d" stroke-width="64"/><circle cx="300" cy="300" r="150" stroke="#dcdee0" stroke-width="2" stroke-dasharray="3 9"/></svg>
+<div class="stage"><svg viewBox="0 0 600 600" aria-hidden="true" fill="none"><circle cx="300" cy="300" r="270" stroke="#d8e1e3" stroke-width="2"/><circle cx="300" cy="300" r="222" stroke="#e3eef0" stroke-width="64"/><circle cx="300" cy="300" r="150" stroke="#f2b08a" stroke-width="2" stroke-dasharray="3 9"/></svg>
 <div class="phone p1"><img fetchpriority="high" src="/assets/home/kernbohr-rechner.webp" width="780" height="1328" alt="${escAttr(H.altCalc[l])}"></div>
 <div class="phone p2"><img src="/assets/home/kernbohr-kerni.webp" width="780" height="1328" alt="${escAttr(H.altChat[l])}"></div></div></div></section>
 <section class="case" id="praxis"><div class="w"><h2>${x(H.caseH)}</h2>
