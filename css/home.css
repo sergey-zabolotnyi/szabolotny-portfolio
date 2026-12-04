@@ -64,3 +64,6 @@ header nav a,.lang a,footer a,footer button,summary,.notes>a{min-height:44px;dis
 .btn{min-height:44px}
 @media(max-width:900px){.profile{grid-template-columns:1fr;gap:20px}summary{line-height:1.5;padding:8px 0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+@media(max-width:900px){header .w{flex-wrap:wrap;height:auto;min-height:68px;gap:0 10px}header nav{display:flex;order:3;width:100%;flex-wrap:wrap;gap:0 18px;border-top:1px solid var(--line)}header nav a{font-size:.92rem}header{position:static}}
+@media(max-width:420px){header nav{gap:0 13px}header nav a{font-size:.84rem}}

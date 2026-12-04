@@ -1,0 +1,25 @@
+/* About page in the design of the home page: loaded after style.css and the inline styles. */
+body { cursor: auto; font-family: 'Golos', system-ui, sans-serif; }
+#particles, .hero-glow, .hero-particles-container, .hero-grid-overlay, .hero-code-rain, .hero-floating-cubes, .hero-glow-orb, .hero-laser-line, .hero-data-streams, #cursor, #cursorRing, .cursor, .cursor-ring { display: none !important; }
+h1, h2, h3, .hero-name { font-family: 'Sofia', 'Golos', sans-serif; font-weight: 800; letter-spacing: -.01em; }
+.nav-logo { display: flex; align-items: center; gap: 10px; font: 600 1rem 'Golos', sans-serif; letter-spacing: 0; color: #0f212d; }
+.nav-logo .mono { display: grid; place-items: center; width: 38px; height: 38px; border-radius: 50%; background: #0f212d; color: #ffc53d; font: 800 1.05rem 'Sofia', sans-serif; }
+#nav, nav#nav.scrolled { background: #fff; border-bottom: 1px solid #d3dde3; box-shadow: none; }
+.hero-name, .hero-name span, .gradient-text { color: #0f212d; background: none; -webkit-text-fill-color: currentColor; text-shadow: none; filter: none; }
+.hero-name { opacity: 1; animation: none; }
+.gradient-text { color: #1646c0; }
+.hero { background: #fff; }
+.btn-glow, .form-btn, .btn-primary { background: #ffc53d !important; border: 2px solid #ffc53d !important; color: #0f212d !important; border-radius: 8px !important; box-shadow: none !important; font-weight: 600; }
+.btn-outline { border: 2px solid #0f212d !important; color: #0f212d !important; border-radius: 8px !important; background: transparent !important; }
+.tcard-note { margin: -8px 0 18px; }
+.burger span, .burger.open span { background: #0f212d; height: 2px; }
+.chat-head-sub { color: #d5e0ff !important; opacity: 1; }
+@media (max-width: 900px) {
+  #nav, nav#nav.scrolled { backdrop-filter: none; -webkit-backdrop-filter: none; }
+  .burger { min-width: 44px; min-height: 44px; align-items: center; justify-content: center; }
+}
+@media (max-width: 560px) {
+  #nav { padding-left: 12px; padding-right: 8px; gap: 8px; }
+  .nav-logo span:not(.mono) { display: none; }
+}
+@media (prefers-reduced-motion: reduce) { .hero-avatar-wrap, .hero-avatar-wrap * { opacity: 1 !important; } }

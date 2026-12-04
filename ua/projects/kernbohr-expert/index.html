@@ -21,16 +21,17 @@
 <meta property="og:url" content="https://zabolotny.de/ua/projects/kernbohr-expert/">
 <meta property="og:title" content="Kernbohr-Expert, Дрезден: сайт, калькулятор ціни, ШІ-асистент | Кейс">
 <meta property="og:description" content="Кейс із Дрездена: сайт на Astro, калькулятор ціни з PDF, чат-асистент Kerni, ШІ-розбір пошти зі сповіщеннями в Telegram і локальна видимість.">
-<meta property="og:image" content="https://zabolotny.de/assets/og-image.png">
+<meta property="og:image" content="https://zabolotny.de/assets/og/kernbohr-expert.ua.jpg">
 <meta property="og:locale" content="uk_UA">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Kernbohr-Expert, Дрезден: сайт, калькулятор ціни, ШІ-асистент | Кейс">
 <meta name="twitter:description" content="Кейс із Дрездена: сайт на Astro, калькулятор ціни з PDF, чат-асистент Kerni, ШІ-розбір пошти зі сповіщеннями в Telegram і локальна видимість.">
-<meta name="twitter:image" content="https://zabolotny.de/assets/og-image.png">
+<meta name="twitter:image" content="https://zabolotny.de/assets/og/kernbohr-expert.ua.jpg">
 <link rel="alternate" type="application/rss+xml" title="Self-hosting, homelab і DevOps — нотатки з практики" href="/ua/feed.xml">
-<meta name="theme-color" content="#1646c0">
+<meta name="theme-color" content="#0f212d">
 <link rel="stylesheet" href="/css/fonts.css">
 <link rel="stylesheet" href="/css/page.css">
+<script defer src="/js/case.js"></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -78,22 +79,25 @@
 <script defer src="/_vercel/insights/script.js"></script>
 </head>
 <body>
-<header class="topbar">
-  <a href="/ua/">← zabolotny.de</a>
+<a class="skip" href="#main">Перейти до вмісту</a>
+<header class="site"><div class="bar"><a class="logo" href="/ua/"><span class="mono" aria-hidden="true">SZ</span>Сергій Заболотний</a>
   <nav aria-label="Navigation">
     <a href="/ua/projects/">Проєкти</a>
     <a href="/ua/services/">Послуги</a>
     <a href="/ua/notes/">Нотатки</a>
     <a href="/ua/about/">Про мене</a>
-    <a href="/ua/#check">Контакти</a>
   </nav>
-  <div class="lang-switch" role="group" aria-label="Мова"><a class="lang-btn" href="/projekte/kernbohr-expert/" hreflang="de"><svg class="flag" viewBox="0 0 18 13" aria-hidden="true"><rect width="18" height="4.33" fill="#000"/><rect width="18" height="4.33" y="4.33" fill="#D00"/><rect width="18" height="4.34" y="8.66" fill="#FFCE00"/></svg>DE</a><a class="lang-btn" href="/en/projects/kernbohr-expert/" hreflang="en"><svg class="flag" viewBox="0 0 18 13" aria-hidden="true"><rect width="18" height="13" fill="#012169"/><path d="M0,0 L18,13 M18,0 L0,13" stroke="#fff" stroke-width="2.6"/><path d="M0,0 L18,13 M18,0 L0,13" stroke="#C8102E" stroke-width="1.6"/><path d="M9,0 V13 M0,6.5 H18" stroke="#fff" stroke-width="4.3"/><path d="M9,0 V13 M0,6.5 H18" stroke="#C8102E" stroke-width="2.6"/></svg>EN</a><a class="lang-btn" href="/ru/projects/kernbohr-expert/" hreflang="ru"><svg class="flag" viewBox="0 0 18 13" aria-hidden="true"><rect width="18" height="4.33" fill="#fff"/><rect width="18" height="4.33" y="4.33" fill="#0039A6"/><rect width="18" height="4.34" y="8.66" fill="#D52B1E"/></svg>RU</a><a class="lang-btn active" href="/ua/projects/kernbohr-expert/" hreflang="uk" aria-current="true"><svg class="flag" viewBox="0 0 18 13" aria-hidden="true"><rect width="18" height="6.5" fill="#005BBB"/><rect width="18" height="6.5" y="6.5" fill="#FFD500"/></svg>UA</a></div>
-</header>
-<main class="wrap">
+  <div class="lang" role="group" aria-label="Мова"><a href="/projekte/kernbohr-expert/" hreflang="de">DE</a><a href="/en/projects/kernbohr-expert/" hreflang="en">EN</a><a href="/ru/projects/kernbohr-expert/" hreflang="ru">RU</a><a href="/ua/projects/kernbohr-expert/" hreflang="uk" aria-current="true">UA</a></div>
+  <a class="btn primary" href="/ua/#check">Експрес-аудит</a>
+</div></header>
+<main id="main">
+<div class="pagehead"><div class="wrap">
 <p class="crumbs"><a href="/ua/">Головна</a> / <a href="/ua/projects/">Проєкти</a> / Kernbohr-Expert</p>
 <p class="kicker">Кейс · Модернізація сайту · Ремесло</p>
 <h1>Kernbohr-Expert, Дрезден: від запитання про ціну до заявки</h1>
 <p class="lead">Для дрезденської компанії з алмазного буріння зроблено швидкий сайт, калькулятор ціни, ШІ-асистента Kerni та автоматичний розбір пошти.</p>
+</div></div>
+<div class="wrap">
 <dl class="facts">
   <div><dt>Роль</dt><dd>Реалізація модернізації (пілотний проєкт для компанії знайомого)</dd></div>
   <div><dt>Статус</dt><dd>Запущено</dd></div>
@@ -101,6 +105,36 @@
   <div><dt>Вимірювання</dt><dd>AEO &amp; GEO Readiness Report (websiteaeogeochecker.com) від 10.11.2026: 93 бали зі 100</dd></div>
 </dl>
 <ul class="tags"><li>Astro</li><li>Website-Modernisierung</li><li>Preisrechner</li><li>KI-Assistent</li><li>Telegram</li><li>FAQ- &amp; HowTo-Markup</li><li>llms.txt</li><li>Lighthouse</li><li>Lokale SEO</li></ul>
+<section class="tour" aria-labelledby="tour-h">
+<h2 id="tour-h">Шлях клієнта крок за кроком</h2>
+<p class="tour-hint">Оберіть крок.</p>
+<div class="tabs" hidden><button type="button" id="tab-0" aria-controls="step-0"><b>1</b><span>Знайти</span></button><button type="button" id="tab-1" aria-controls="step-1"><b>2</b><span>Розрахувати ціну</span></button><button type="button" id="tab-2" aria-controls="step-2"><b>3</b><span>Поставити запитання</span></button><button type="button" id="tab-3" aria-controls="step-3"><b>4</b><span>Нічого не пропустити</span></button></div>
+<div class="step" id="step-0">
+<div class="step-text"><h3>Знайти</h3><p>Той, хто шукає в місті на кшталт Хемніца, потрапляє на окрему сторінку міста з короткою відповіддю, цінами та прямою кнопкою дзвінка чи WhatsApp.</p><button type="button" class="btn next" hidden>Наступний крок</button></div>
+<div class="shots"><figure data-shot="0"><div class="phone"><img src="/assets/home/kernbohr-ortsseite.webp" width="780" height="1328" loading="lazy" alt="Kernbohr-Expert: Сторінка міста"></div><figcaption>Сторінка міста</figcaption></figure></div>
+</div>
+<div class="step" id="step-1">
+<div class="step-text"><h3>Розрахувати ціну</h3><p>Вказуються матеріал, діаметр, глибина й кількість. Результат показує кожну позицію, його можна надіслати як заявку або зберегти в PDF.</p><button type="button" class="btn next" hidden>Наступний крок</button></div>
+<div class="shots"><figure data-shot="0"><div class="phone"><img src="/assets/home/kernbohr-rechner.webp" width="780" height="1328" loading="lazy" alt="Kernbohr-Expert: Введення"></div><figcaption>Введення</figcaption></figure><figure data-shot="1"><div class="phone"><img src="/assets/home/kernbohr-ergebnis.webp" width="712" height="1110" loading="lazy" alt="Kernbohr-Expert: Результат"></div><figcaption>Результат</figcaption></figure></div>
+</div>
+<div class="step" id="step-2">
+<div class="step-text"><h3>Поставити запитання</h3><p>ШІ-асистент Kerni відповідає на запитання про буріння, ціни та порядок робіт, зокрема в неробочий час. Заявки приймає лише за згодою.</p><button type="button" class="btn next" hidden>Наступний крок</button></div>
+<div class="shots"><figure data-shot="0"><div class="phone"><img src="/assets/home/kernbohr-kerni.webp" width="780" height="1328" loading="lazy" alt="Kernbohr-Expert: Чат"></div><figcaption>Чат</figcaption></figure></div>
+</div>
+<div class="step" id="step-3">
+<div class="step-text"><h3>Нічого не пропустити</h3><p>ШІ розбирає пошту фірми. Запити клієнтів і важливі листи приходять на телефон у Telegram, решта лишається в скриньці. Спробуйте.</p></div>
+<div class="triage">
+<p class="triage-pick">Оберіть приклад листа</p>
+<ul class="mails"><li><button type="button" aria-pressed="false" data-tg="1">Три отвори під вентиляцію</button><p class="verdict tg"><strong>Запит клієнта</strong> <span>Йде на телефон у Telegram</span></p></li>
+<li><button type="button" aria-pressed="false" data-tg="1">Перенесення візиту на будову</button><p class="verdict tg"><strong>Важливий діловий лист</strong> <span>Йде на телефон у Telegram</span></p></li>
+<li><button type="button" aria-pressed="false" data-tg="0">Виведемо вас на першу сторінку Google</button><p class="verdict stay"><strong>SEO-пропозиція, спам</strong> <span>Лишається в скриньці й не відволікає</span></p></li>
+<li><button type="button" aria-pressed="false" data-tg="0">Розсилка: нове у вашому тарифі</button><p class="verdict stay"><strong>Низький пріоритет</strong> <span>Лишається в скриньці й не відволікає</span></p></li>
+<li><button type="button" aria-pressed="false" data-tg="1">Коротке запитання щодо нашої будови</button><p class="verdict tg"><strong>Неясно, але пов’язано з будовою</strong> <span>Йде в Telegram з позначкою «перевірити вручну»</span></p></li></ul>
+<div class="triage-out" role="status" hidden></div>
+<p class="small">Якщо ШІ-аналіз недоступний, лист пересилається з проханням перевірити його вручну. Вигадані приклади для пояснення, не справжні листи. ШІ тут не працює: показано правила системи.</p>
+</div>
+</div>
+</section>
 <h2>Компанія</h2>
 <p>Kernbohr-Expert — дрезденська компанія з алмазного буріння та отворів у стінах із бетону, залізобетону й мурування, діаметри від 14 до 500 мм, глибина до 2 м. Перед замовленням зазвичай постає питання ціни — з нього й почалася модернізація.</p>
 <h2>Калькулятор орієнтовної ціни</h2>
@@ -112,7 +146,7 @@
   <li>Час: будній день, ніч (23–6 год) або вихідні/свята (з надбавками)</li>
   <li>Додатково: водозбирач і риштування, кожне подобово</li>
 </ul>
-<p>Результат — необов’язкова орієнтовна ціна брутто з видимим розрахунком. Звідси відвідувач може одразу написати у WhatsApp чи на e-mail або завантажити PDF-пропозицію. PDF створюється в браузері, дані при цьому не передаються. Основа — прайс-лист 2026 року; арматурна сталь від 1,5 см і час очікування рахуються окремо.</p>
+<p>Результат — необов’язкова орієнтовна ціна брутто з видимим розрахунком. Звідси відвідувач може одразу написати у WhatsApp чи на e-mail або завантажити PDF-пропозицію. PDF створюється в браузері, дані при цьому не передаються. Основа — прайс-лист 2026 року; арматура від Ø 10 мм і час очікування рахуються окремо.</p>
 <h2>ШІ-асистент Kerni</h2>
 <p>Kerni — чат-асистент на сайті Kernbohr-Expert. Він відповідає на запитання про буріння, ціни та порядок робіт, зокрема в неробочий час, і приймає заявки лише за згодою клієнта. Обов’язкові пропозиції, як і раніше, робить фірма.</p>
 <h2>Розбір пошти: нічого не пропустити</h2>
@@ -130,13 +164,18 @@
 </ul>
 <h2>Результат вимірювання</h2>
 <p>AEO & GEO Readiness Report від websiteaeogeochecker.com (10.11.2026) оцінює головну сторінку в <strong>93 зі 100</strong> балів:</p>
+<ul class="scores"><li><span>Загальна оцінка</span><meter min="0" max="100" value="93">93</meter><b>93/100</b></li>
+<li><span>AEO</span><meter min="0" max="100" value="86">86</meter><b>86/100</b></li>
+<li><span>GEO</span><meter min="0" max="100" value="88">88</meter><b>88/100</b></li>
+<li><span>ШІ-краулери</span><meter min="0" max="100" value="100">100</meter><b>100/100</b></li>
+<li><span>Техніка</span><meter min="0" max="100" value="100">100</meter><b>100/100</b></li>
+<li><span>Контент</span><meter min="0" max="100" value="89">89</meter><b>89/100</b></li>
+<li><span>Швидкість</span><meter min="0" max="100" value="99">99</meter><b>99/100</b></li></ul>
 <ul>
-  <li>AEO 86, GEO 88, ШІ-краулери 100</li>
-  <li>Техніка 100, контент 89, швидкість 99</li>
   <li>Lighthouse performance 98, LCP 2,3 с, CLS 0, INP 0 мс</li>
 </ul>
 <div class="callout">
-  <p><strong>Чесне застереження:</strong> це пілотний проєкт, а тест зроблено сторонньою службою. Вимірювань до модернізації немає, тому я показую лише стан після. За звітом лишаються відкритими абзаци з цифрами та фактами, а також посилання «Про нас» і «Контакти». Про заявки чи виручку ця сторінка нічого не стверджує.</p>
+  <p><strong>Чесне застереження:</strong> це пілотний проєкт, а тест зроблено сторонньою службою. Вимірювань до модернізації немає, тому я показую лише стан після. За звітом лишаються відкритими абзаци з цифрами та фактами, а також посилання «Про нас» і «Контакти». Виміряних цифр щодо заявок чи виручки ця сторінка не наводить.</p>
 </div>
 <h2>Читати далі</h2>
 <div class="cards">
@@ -157,11 +196,13 @@
   <a class="btn primary" href="https://kernbohr-expert.de/" target="_blank" rel="noopener noreferrer">Відкрити Kernbohr-Expert ↗</a>
   <a class="btn" href="/ua/#check">Зв’язатися</a>
 </section>
+</div>
 </main>
-<footer>
+<footer><div class="bar">
   <div class="footer-topics" role="navigation" aria-label="Теми"><strong>Теми:</strong> <a href="/ua/notes/cra-meldepflicht-11-september-2026/">CRA: повідомлення</a> · <a href="/ua/notes/nis2-kleine-it-unternehmen/">NIS2 для фрилансерів</a> · <a href="/ua/notes/ki-verordnung-artikel-50-checkliste/">Регламент ШІ, ст. 50</a> · <a href="/ua/notes/backup-3-2-1-restore-test-homelab/">Бекап 3-2-1</a> · <a href="/ua/notes/quereinstieg-devops-deutschland/">Перехід у DevOps</a> · <a href="/ua/notes/welt-nach-der-4-industriellen-revolution/">Світ через 10–20 років</a> · <a href="/ua/notes/ki-rechner-routinearbeit/">Калькулятор ШІ і рутини</a> · <a href="/ua/services/">Послуги</a> · <a href="/ua/projects/meistermeld/">MeisterMeld</a> · <a href="/ua/projects/pflegeoasis/">PflegeOasis</a></div>
   <span>© 2026 Сергій Заболотний · Dresden</span>
   <span><a href="/impressum.html">Impressum</a> · <a href="/datenschutz.html">Datenschutz</a></span>
-</footer>
+</div></footer>
+<script defer src="/js/home.js"></script>
 </body>
 </html>

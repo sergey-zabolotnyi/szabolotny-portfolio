@@ -10,6 +10,7 @@ German at the root, English `/en/`, Russian `/ru/`, Ukrainian `/ua/`. Files mark
 |---|---|---|
 | Home, `/projekte/` | `content/home.mjs`, `scripts/home.mjs`, `css/home.css`, `js/home.js` | `build-pages.mjs` |
 | Cases, notes, services, feeds, sitemap block | `content/*.mjs` | `build-pages.mjs` |
+| Interactive Kernbohr case | `content/tour.mjs`, `scripts/tour.mjs`, `js/case.js`, `css/page.css` | `build-pages.mjs` |
 | About (`/ueber-mich/`, `/{en,ru,ua}/about/`) | `ueber-mich/index.html`, `js/i18n.js` | `build-i18n.mjs` |
 
 After changing a source, regenerate and commit:
@@ -19,6 +20,10 @@ node scripts/build-i18n.mjs && node scripts/build-pages.mjs
 ```
 
 `llms.txt` is maintained by hand. A GitHub Action (`.github/workflows/i18n-check.yml`) fails if generated pages are out of date.
+
+## Icons and social images
+
+`favicon.svg`, `favicon.ico`, `apple-touch-icon.png` are the "SZ" monogram. Social images: `node scripts/build-og.mjs` and `node scripts/build-og-pages.mjs` (need Playwright).
 
 ## AI chat (Cloudflare Worker)
 
