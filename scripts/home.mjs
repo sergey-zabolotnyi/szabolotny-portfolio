@@ -89,7 +89,7 @@ ${body}
 <p>${x(H.lead)}</p>
 <div class="btns"><a class="btn sun" href="#check">${x(H.ctaCheck)}</a><a class="btn" href="#praxis">${x(H.ctaCase)}</a></div>
 <small>${x(H.region)}</small></div>
-<div class="stage"><svg viewBox="0 0 600 600" aria-hidden="true" fill="none"><circle cx="300" cy="300" r="270" stroke="#343840" stroke-width="2"/><circle cx="300" cy="300" r="222" stroke="#1b1d21" stroke-width="64"/><circle cx="300" cy="300" r="150" stroke="#ffc53d" stroke-width="2" stroke-dasharray="3 9"/></svg>
+<div class="stage"><svg viewBox="0 0 600 600" aria-hidden="true" fill="none"><circle cx="300" cy="300" r="270" stroke="#d3dde3" stroke-width="2"/><circle cx="300" cy="300" r="222" stroke="#e6edf1" stroke-width="64"/><circle cx="300" cy="300" r="150" stroke="#1646c0" stroke-width="2" stroke-dasharray="3 9"/></svg>
 <div class="phone p1"><img fetchpriority="high" src="/assets/home/kernbohr-rechner.webp" width="780" height="1328" alt="${escAttr(H.altCalc[l])}"></div>
 <div class="phone p2"><img src="/assets/home/kernbohr-kerni.webp" width="780" height="1328" alt="${escAttr(H.altChat[l])}"></div></div></div></section>
 <section class="case" id="praxis"><div class="w"><h2>${x(H.caseH)}</h2>
