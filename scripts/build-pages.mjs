@@ -20,6 +20,7 @@ import { SERIES } from '../content/series.mjs';
 import { DIAGRAMS, DIAGRAM_SIZE } from '../content/diagrams.mjs';
 import { SECTORS, SCENARIOS, CALC_UI } from '../content/calculator.mjs';
 import { SERVICES } from '../content/services.mjs';
+import { tourHtml, scoresHtml } from './tour.mjs';
 import { createHome, homePath, projectsPath, aboutPath } from './home.mjs';
 import { HOME } from '../content/home.mjs';
 
@@ -83,12 +84,6 @@ const commentsSection = (slug, lang) => {
 </section>
 <script defer src="/js/comments.js"></script>`;
 };
-const FLAGS = {
-  de: '<svg class="flag" viewBox="0 0 18 13" aria-hidden="true"><rect width="18" height="4.33" fill="#000"/><rect width="18" height="4.33" y="4.33" fill="#D00"/><rect width="18" height="4.34" y="8.66" fill="#FFCE00"/></svg>',
-  en: '<svg class="flag" viewBox="0 0 18 13" aria-hidden="true"><rect width="18" height="13" fill="#012169"/><path d="M0,0 L18,13 M18,0 L0,13" stroke="#fff" stroke-width="2.6"/><path d="M0,0 L18,13 M18,0 L0,13" stroke="#C8102E" stroke-width="1.6"/><path d="M9,0 V13 M0,6.5 H18" stroke="#fff" stroke-width="4.3"/><path d="M9,0 V13 M0,6.5 H18" stroke="#C8102E" stroke-width="2.6"/></svg>',
-  ru: '<svg class="flag" viewBox="0 0 18 13" aria-hidden="true"><rect width="18" height="4.33" fill="#fff"/><rect width="18" height="4.33" y="4.33" fill="#0039A6"/><rect width="18" height="4.34" y="8.66" fill="#D52B1E"/></svg>',
-  ua: '<svg class="flag" viewBox="0 0 18 13" aria-hidden="true"><rect width="18" height="6.5" fill="#005BBB"/><rect width="18" height="6.5" y="6.5" fill="#FFD500"/></svg>',
-};
 const INDEX_TEXT = {
   de: {
     title: 'Engineering Notes: Self-Hosting, Homelab, DevOps & KI aus der Praxis | Serge Zabolotny',
@@ -116,6 +111,13 @@ const INDEX_TEXT = {
   },
 };
 
+// Wraps breadcrumbs to lead in the dark page head and the rest in the text column.
+const banded = (html) => {
+  const out = html.replace(/<main id="main">\s*(<p class="crumbs">[\s\S]*?<p class="lead">[\s\S]*?<\/p>)/, '<main id="main">\n<div class="pagehead"><div class="wrap">\n$1\n</div></div>\n<div class="wrap">');
+  if (out === html) throw new Error('build-pages: page without crumbs and lead');
+  return out;
+};
+
 // ---------- paths ----------
 const seriesPath = (slug, lang) => (lang === 'de' ? `/notizen/${slug}/` : `/${lang}/notes/${slug}/`); // series + notes
 const casePath = (slug, lang) => (lang === 'de' ? `/projekte/${slug}/` : `/${lang}/projects/${slug}/`);
@@ -141,8 +143,8 @@ const authorLd = (lang) => ({ '@type': 'Person', '@id': SITE + '/#person', name:
 const altList = (paths) => [...LANGS.map((l) => ({ hreflang: LANG[l].hreflang, path: paths[l] })), { hreflang: 'x-default', path: paths.de }];
 
 const langSwitch = (lang, paths) =>
-  `<div class="lang-switch" role="group" aria-label="${UI[lang].langLabel}">${LANGS.map(
-    (l) => `<a class="lang-btn${l === lang ? ' active' : ''}" href="${paths[l]}" hreflang="${LANG[l].hreflang}"${l === lang ? ' aria-current="true"' : ''}>${FLAGS[l]}${l.toUpperCase()}</a>`
+  `<div class="lang" role="group" aria-label="${UI[lang].langLabel}">${LANGS.map(
+    (l) => `<a href="${paths[l]}" hreflang="${LANG[l].hreflang}"${l === lang ? ' aria-current="true"' : ''}>${l.toUpperCase()}</a>`
   ).join('')}</div>`;
 
 const ogFor = (slug, lang) => (slug && existsSync(join(ROOT, 'assets/og', `${slug}.${lang}.jpg`)) ? `${SITE}/assets/og/${slug}.${lang}.jpg` : OG_IMAGE);
@@ -181,25 +183,25 @@ ${alt}<link rel="icon" href="/favicon.ico" sizes="48x48">
 <meta name="twitter:description" content="${escAttr(description)}">
 <meta name="twitter:image" content="${OG}">
 <link rel="alternate" type="application/rss+xml" title="${escAttr(INDEX_TEXT[lang].h1)}" href="${feedPath(lang)}">
-<meta name="theme-color" content="#1646c0">
+<meta name="theme-color" content="#0f212d">
 <link rel="stylesheet" href="/css/fonts.css">
 <link rel="stylesheet" href="/css/page.css">
 ${extra}
 <script defer src="/_vercel/insights/script.js"></script>
 </head>
 <body>
-<header class="topbar">
-  <a href="${L.home}">← zabolotny.de</a>
+<a class="skip" href="#main">${esc(HOME.skip[lang])}</a>
+<header class="site"><div class="bar"><a class="logo" href="${L.home}"><span class="mono" aria-hidden="true">SZ</span>${esc(L.name)}</a>
   <nav aria-label="Navigation">
     <a href="${projectsPath(lang)}">${U.projects}</a>
     <a href="${servicesPath(lang)}">${U.services}</a>
     <a href="${indexPath(lang)}">${U.notes}</a>
     <a href="${aboutPath(lang)}">${HOME.nav.about[lang]}</a>
-    <a href="${L.home}#check">${U.contact}</a>
   </nav>
   ${langSwitch(lang, langPaths)}
-</header>
-<main class="wrap">`;
+  <a class="btn primary" href="${L.home}#check">${esc(HOME.nav.check[lang])}</a>
+</div></header>
+<main id="main">`;
 }
 
 const TOPIC_LINKS = [
@@ -212,12 +214,14 @@ const TOPIC_LINKS = [
   ['ki-rechner-routinearbeit', {de:'KI-Rechner Routinearbeit',en:'AI routine-work calculator',ru:'Калькулятор ИИ и рутины',ua:'Калькулятор ШІ і рутини'}],
 ];
 const TOPICS_H = {de:'Themen',en:'Topics',ru:'Темы',ua:'Теми'};
-const foot = (lang = 'de') => `</main>
-<footer>
+const foot = (lang = 'de') => `</div>
+</main>
+<footer><div class="bar">
   <div class="footer-topics" role="navigation" aria-label="${TOPICS_H[lang]}"><strong>${TOPICS_H[lang]}:</strong> ${TOPIC_LINKS.map(([sl, lb]) => `<a href="${seriesPath(sl, lang)}">${lb[lang]}</a>`).join(' · ')} · <a href="${servicesPath(lang)}">${UI[lang].services}</a> · <a href="${casePath('meistermeld', lang)}">MeisterMeld</a> · <a href="${casePath('pflegeoasis', lang)}">PflegeOasis</a></div>
   <span>© 2026 ${LANG[lang].name} · Dresden</span>
   <span><a href="/impressum.html">Impressum</a> · <a href="/datenschutz.html">Datenschutz</a></span>
-</footer>
+</div></footer>
+<script defer src="/js/home.js"></script>
 </body>
 </html>
 `;
@@ -331,6 +335,8 @@ function renderBody(blocks, lang) {
       if (b.video) return videoHtml(b.video, lang);
       if (b.diagram) return diagramHtml(b.diagram, lang);
       if (b.calculator) return calculatorHtml(lang);
+      if (b.tour) return tourHtml(lang, { esc, escAttr });
+      if (b.scores) return scoresHtml(lang, { esc });
       if (b.h2) return `<h2>${x(b.h2)}</h2>`;
       if (b.p) return `<p>${x(b.p)}</p>`;
       if (b.ul) return `<ul>\n${b.ul.map((i) => `  <li>${x(i)}</li>`).join('\n')}\n</ul>`;
@@ -393,7 +399,7 @@ function casePage(c, lang) {
     head({
       lang, title: tr(c.title, lang), description: tr(c.description, lang), path,
       ogSlug: c.slug, langPaths: pathsByLang((l) => casePath(c.slug, l)),
-      extra: ld(app) + '\n' + ld(breadcrumbLd(crumbs)) + c.body.filter((b) => b.video).map((b) => '\n' + ld(videoLd(b.video, lang, name))).join(''),
+      extra: (c.body.some((b) => b.tour) ? '<script defer src="/js/case.js"></script>\n' : '') + ld(app) + '\n' + ld(breadcrumbLd(crumbs)) + c.body.filter((b) => b.video).map((b) => '\n' + ld(videoLd(b.video, lang, name))).join(''),
     }) +
     `
 <p class="crumbs"><a href="${L.home}">${U.start}</a> / <a href="${projectsPath(lang)}">${U.projects}</a> / ${esc(name)}</p>
@@ -580,13 +586,13 @@ const site = createHome({ ROOT, SITE, BANNER, LANGS, LANG, SERVICES, CASES, NOTE
 // ---------- outputs ----------
 const outputs = [
   ...LANGS.map((l) => [feedPath(l).slice(1), feedFor(l)]),
-  ...LANGS.map((l) => [`${servicesPath(l).slice(1)}index.html`, servicesPage(l)]),
+  ...LANGS.map((l) => [`${servicesPath(l).slice(1)}index.html`, banded(servicesPage(l))]),
   ...LANGS.map((l) => [`${homePath(l).slice(1)}index.html`, site.homePage(l)]),
   ...LANGS.map((l) => [`${projectsPath(l).slice(1)}index.html`, site.projectsPage(l)]),
-  ...LANGS.map((l) => [`${indexPath(l).slice(1)}index.html`, indexPageFor(l)]),
-  ...CASES.flatMap((c) => LANGS.map((l) => [`${casePath(c.slug, l).slice(1)}index.html`, casePage(c, l)])),
-  ...NOTES.flatMap((n) => LANGS.map((l) => [`${seriesPath(n.slug, l).slice(1)}index.html`, articlePage(n, l, { series: false })])),
-  ...SERIES.flatMap((s) => LANGS.map((l) => [`${seriesPath(s.slug, l).slice(1)}index.html`, articlePage(s, l, { series: true })])),
+  ...LANGS.map((l) => [`${indexPath(l).slice(1)}index.html`, banded(indexPageFor(l))]),
+  ...CASES.flatMap((c) => LANGS.map((l) => [`${casePath(c.slug, l).slice(1)}index.html`, banded(casePage(c, l))])),
+  ...NOTES.flatMap((n) => LANGS.map((l) => [`${seriesPath(n.slug, l).slice(1)}index.html`, banded(articlePage(n, l, { series: false }))])),
+  ...SERIES.flatMap((s) => LANGS.map((l) => [`${seriesPath(s.slug, l).slice(1)}index.html`, banded(articlePage(s, l, { series: true }))])),
 ];
 
 // ---------- sitemap block ----------

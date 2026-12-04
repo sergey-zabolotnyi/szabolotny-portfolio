@@ -30,7 +30,7 @@ for (const pg of pages) {
     await p.evaluate(({ k, h, a }) => {
       document.getElementById('k').textContent = k;
       document.getElementById('a').textContent = a;
-      document.getElementById('u').textContent = 'zabolotny.de';
+      document.getElementById('u').textContent = 'Dresden';
       const el = document.getElementById('h');
       el.textContent = h;
       let size = 66;

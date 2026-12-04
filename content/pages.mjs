@@ -465,6 +465,7 @@ export const CASES = [
       ),
     },
     body: [
+      { tour: true },
       { h2: t('Das Unternehmen', 'The company', 'Компания', 'Компанія') },
       {
         p: t(
@@ -494,10 +495,10 @@ export const CASES = [
       },
       {
         p: t(
-          'Das Ergebnis ist ein unverbindlicher Brutto-Richtpreis mit einsehbarer Berechnung. Daraus kann der Besucher direkt per WhatsApp oder E-Mail anfragen oder ein PDF-Angebot laden. Das PDF entsteht im Browser; dabei werden keine Daten übertragen. Grundlage ist die Preisliste 2026; Armierungsstahl ab 1,5 cm und Wartezeit werden separat berechnet.',
-          'The result is a non-binding gross indicative price with a visible calculation. From there the visitor can enquire directly by WhatsApp or email, or download a PDF quote. The PDF is created in the browser; no data is transmitted. The basis is the 2026 price list; reinforcing steel from 1.5 cm and waiting time are charged separately.',
-          'Результат — необязывающая ориентировочная цена брутто с видимым расчётом. Отсюда посетитель может сразу написать в WhatsApp или на e-mail либо скачать PDF-предложение. PDF создаётся в браузере, данные при этом не передаются. Основа — прайс-лист 2026 года; арматурная сталь от 1,5 см и время ожидания считаются отдельно.',
-          'Результат — необов’язкова орієнтовна ціна брутто з видимим розрахунком. Звідси відвідувач може одразу написати у WhatsApp чи на e-mail або завантажити PDF-пропозицію. PDF створюється в браузері, дані при цьому не передаються. Основа — прайс-лист 2026 року; арматурна сталь від 1,5 см і час очікування рахуються окремо.'
+          'Das Ergebnis ist ein unverbindlicher Brutto-Richtpreis mit einsehbarer Berechnung. Daraus kann der Besucher direkt per WhatsApp oder E-Mail anfragen oder ein PDF-Angebot laden. Das PDF entsteht im Browser; dabei werden keine Daten übertragen. Grundlage ist die Preisliste 2026; Bewehrungsstahl ab Ø 10 mm und Wartezeit werden separat berechnet.',
+          'The result is a non-binding gross indicative price with a visible calculation. From there the visitor can enquire directly by WhatsApp or email, or download a PDF quote. The PDF is created in the browser; no data is transmitted. The basis is the 2026 price list; reinforcing steel from Ø 10 mm and waiting time are charged separately.',
+          'Результат — необязывающая ориентировочная цена брутто с видимым расчётом. Отсюда посетитель может сразу написать в WhatsApp или на e-mail либо скачать PDF-предложение. PDF создаётся в браузере, данные при этом не передаются. Основа — прайс-лист 2026 года; арматура от Ø 10 мм и время ожидания считаются отдельно.',
+          'Результат — необов’язкова орієнтовна ціна брутто з видимим розрахунком. Звідси відвідувач може одразу написати у WhatsApp чи на e-mail або завантажити PDF-пропозицію. PDF створюється в браузері, дані при цьому не передаються. Основа — прайс-лист 2026 року; арматура від Ø 10 мм і час очікування рахуються окремо.'
         ),
       },
       { h2: t('Der KI-Assistent Kerni', 'The Kerni AI assistant', 'ИИ-ассистент Kerni', 'ШІ-асистент Kerni') },
@@ -553,10 +554,9 @@ export const CASES = [
           'AEO & GEO Readiness Report від websiteaeogeochecker.com (10.11.2026) оцінює головну сторінку в <strong>93 зі 100</strong> балів:'
         ),
       },
+      { scores: true },
       {
         ul: [
-          t('AEO 86, GEO 88, KI-Crawler 100', 'AEO 86, GEO 88, AI crawlers 100', 'AEO 86, GEO 88, ИИ-краулеры 100', 'AEO 86, GEO 88, ШІ-краулери 100'),
-          t('Technik 100, Inhalt 89, Geschwindigkeit 99', 'Technical 100, content 89, page speed 99', 'Техника 100, контент 89, скорость 99', 'Техніка 100, контент 89, швидкість 99'),
           t(
             'Lighthouse-Performance 98, LCP 2,3 s, CLS 0, INP 0 ms',
             'Lighthouse performance 98, LCP 2.3 s, CLS 0, INP 0 ms',
@@ -567,10 +567,10 @@ export const CASES = [
       },
       {
         callout: t(
-          '<strong>Ehrlicher Hinweis:</strong> Das ist ein Pilotprojekt, und der Test stammt von einem Drittanbieter. Messwerte vor der Modernisierung liegen nicht vor, deshalb zeige ich nur den Stand danach. Offen sind laut Bericht Absätze mit Zahlen und Fakten sowie Links zu „Über uns“ und „Kontakt“. Aussagen zu Anfragen oder Umsatz macht diese Seite nicht.',
-          '<strong>Honest note:</strong> this is a pilot project, and the test comes from a third-party provider. There are no measurements from before the modernisation, so I only show the state afterwards. According to the report, paragraphs with numbers and facts and links to “About” and “Contact” are still open. This page makes no claims about enquiries or revenue.',
-          '<strong>Честная оговорка:</strong> это пилотный проект, а тест сделан сторонним сервисом. Измерений до модернизации нет, поэтому я показываю только состояние после. По отчёту остаются открытыми абзацы с цифрами и фактами, а также ссылки «О нас» и «Контакты». О заявках или выручке эта страница ничего не утверждает.',
-          '<strong>Чесне застереження:</strong> це пілотний проєкт, а тест зроблено сторонньою службою. Вимірювань до модернізації немає, тому я показую лише стан після. За звітом лишаються відкритими абзаци з цифрами та фактами, а також посилання «Про нас» і «Контакти». Про заявки чи виручку ця сторінка нічого не стверджує.'
+          '<strong>Ehrlicher Hinweis:</strong> Das ist ein Pilotprojekt, und der Test stammt von einem Drittanbieter. Messwerte vor der Modernisierung liegen nicht vor, deshalb zeige ich nur den Stand danach. Offen sind laut Bericht Absätze mit Zahlen und Fakten sowie Links zu „Über uns“ und „Kontakt“. Gemessene Zahlen zu Anfragen oder Umsatz nennt diese Seite nicht.',
+          '<strong>Honest note:</strong> this is a pilot project, and the test comes from a third-party provider. There are no measurements from before the modernisation, so I only show the state afterwards. According to the report, paragraphs with numbers and facts and links to “About” and “Contact” are still open. This page gives no measured figures on enquiries or revenue.',
+          '<strong>Честная оговорка:</strong> это пилотный проект, а тест сделан сторонним сервисом. Измерений до модернизации нет, поэтому я показываю только состояние после. По отчёту остаются открытыми абзацы с цифрами и фактами, а также ссылки «О нас» и «Контакты». Измеренных цифр по заявкам или выручке эта страница не приводит.',
+          '<strong>Чесне застереження:</strong> це пілотний проєкт, а тест зроблено сторонньою службою. Вимірювань до модернізації немає, тому я показую лише стан після. За звітом лишаються відкритими абзаци з цифрами та фактами, а також посилання «Про нас» і «Контакти». Виміряних цифр щодо заявок чи виручки ця сторінка не наводить.'
         ),
       },
     ],
