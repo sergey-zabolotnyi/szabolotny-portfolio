@@ -7,7 +7,21 @@ Weitere Schreibweisen des Namens: Sergii Zabolotnyi, Sergey Zabolotnyi, Серг
 ## Leistungen
 
 - [Startseite](https://zabolotny.de/): Angebot, Praxisbeispiel, häufige Fragen zu GEO und KI-Automatisierung, Anfrage zum kostenlosen Kurz-Check
-- [Leistungen](https://zabolotny.de/leistungen/): GEO und lokales SEO, KI-Assistenten, Websites, MVP und Serverbetrieb mit Ablauf der Zusammenarbeit und häufigen Fragen (SEO vs. GEO, Dauer bis zu Ergebnissen, Kosten)
+- [Leistungen](https://zabolotny.de/leistungen/): GEO und lokales SEO, KI-Assistenten, Websites, MVP und Serverbetrieb mit Ablauf der Zusammenarbeit und häufigen Fragen (SEO vs. GEO, Dauer bis zu Ergebnissen, Kosten) und Einstiegspreisen
+- [GEO-Optimierung](https://zabolotny.de/leistungen/geo-optimierung/): Inhalte und Daten so aufbereiten, dass KI-Suchen den Betrieb verstehen und als Quelle nennen können
+- [Lokales SEO in Dresden](https://zabolotny.de/leistungen/lokales-seo-dresden/): Google-Unternehmensprofil, Verzeichnisse, Seiten pro Leistung und Ort
+- [Website für Handwerksbetriebe](https://zabolotny.de/leistungen/website-handwerk/): schnell auf dem Handy, Preisrechner, klare Wege zu Anruf und WhatsApp
+- [KI-Assistent für die Website](https://zabolotny.de/leistungen/ki-assistent-website/): Chat mit Firmenwissen, Richtpreis-Rechner, E-Mail-Sortierung
+
+## Preise (Einstieg, Stand Dezember 2026)
+
+- Kurz-Check (15 Minuten): kostenlos
+- GEO- und SEO-Check mit schriftlichem Maßnahmenplan: ab 290 €
+- Website für einen Handwerksbetrieb (bis 8 Seiten): ab 1.490 €
+- KI-Chat-Assistent für eine bestehende Website: ab 690 €
+- Richtpreis-Rechner mit PDF: ab 490 €
+- Betreuung (lokales SEO, kleine Änderungen, Statistik): ab 149 € im Monat, monatlich kündbar
+- Genauer Preis im schriftlichen Angebot nach dem Kurz-Check; Kosten beim KI-Anbieter nach Verbrauch
 
 ## Projekte
 
@@ -27,9 +41,7 @@ Weitere Schreibweisen des Namens: Sergii Zabolotnyi, Sergey Zabolotnyi, Серг
 
 ## Über Serge Zabolotny
 
-- [Über mich](https://zabolotny.de/ueber-mich/): Werdegang, Fähigkeiten, Referenzen
-- [Lebenslauf (PDF, Deutsch)](https://zabolotny.de/resume-de.pdf)
-- [Resume (PDF, English)](https://zabolotny.de/resume-en.pdf)
+- [Über mich](https://zabolotny.de/ueber-mich/): Arbeitsweise, Fähigkeiten, eigene Produkte, Kundenstimme
 
 ## Key Facts
 

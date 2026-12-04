@@ -43,3 +43,16 @@
     btn.disabled = false;
   });
 })();
+
+// Mobiler Kurz-Check-Knopf: erst zeigen, wenn die Knöpfe im Hero aus dem Bild sind, und ausblenden, solange das Formular sichtbar ist.
+(function () {
+  var b = document.querySelector('.mcta'), f = document.getElementById('check'), h = document.querySelector('.hero .btns');
+  if (!b || !f || !('IntersectionObserver' in window)) return;
+  var seen = {};
+  b.hidden = true;
+  var io = new IntersectionObserver(function (es) {
+    es.forEach(function (e) { seen[e.target === f ? 'f' : 'h'] = e.isIntersecting; });
+    b.hidden = !!(seen.f || seen.h);
+  });
+  io.observe(f); if (h) io.observe(h);
+})();
