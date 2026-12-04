@@ -24,7 +24,7 @@ const PAGES = {
   en: {
     htmlLang: 'en',
     locale: 'en_US',
-    title: 'About Serge Zabolotny — background, projects, CV',
+    title: 'About Serge Zabolotny — websites, GEO and AI automation from Dresden',
     name: 'Serge Zabolotny',
     altNames: ['Sergii Zabolotnyi', 'Sergey Zabolotnyi', 'Сергей Заболотный', 'Сергій Заболотний'],
     description:
@@ -33,7 +33,7 @@ const PAGES = {
   ru: {
     htmlLang: 'ru',
     locale: 'ru_RU',
-    title: 'О Сергее Заболотном — опыт, проекты, резюме',
+    title: 'О Сергее Заболотном — сайты, GEO и ИИ-автоматизация из Дрездена',
     name: 'Сергей Заболотный',
     altNames: ['Serge Zabolotny', 'Sergii Zabolotnyi', 'Sergey Zabolotnyi', 'Сергій Заболотний'],
     description:
@@ -42,7 +42,7 @@ const PAGES = {
   ua: {
     htmlLang: 'uk',
     locale: 'uk_UA',
-    title: 'Про Сергія Заболотного — досвід, проєкти, резюме',
+    title: 'Про Сергія Заболотного — сайти, GEO та ШІ-автоматизація з Дрездена',
     name: 'Сергій Заболотний',
     altNames: ['Serge Zabolotny', 'Sergii Zabolotnyi', 'Sergey Zabolotnyi', 'Сергей Заболотный'],
     description:
@@ -149,11 +149,10 @@ function buildPage(source, lang, t, missing) {
     CASES.some((c) => c.slug === slug) ? `href="/${lang}/projects/${slug}/"` : m
   );
   html = html.replace('href="/feed.xml"', `href="/${lang}/feed.xml"`);
-  html = html.replace(/href="\/leistungen\/"/g, `href="/${lang}/services/"`);
+  html = html.replace(/href="\/leistungen\/([a-z0-9-]*\/)?"/g, (m, sub = '') => `href="/${lang}/services/${sub}"`);
   html = html.replace('href="/notizen/" data-i18n="cases_notes"', `href="/${lang}/notes/" data-i18n="cases_notes"`);
 
   // 3c. English CV for all non-German pages
-  html = html.replace('href="/resume-de.pdf"', 'href="/resume-en.pdf"');
 
   // 4. language switcher: mark the current language as active
   html = html.replace(/<a class="lang-btn active"/, '<a class="lang-btn"');
