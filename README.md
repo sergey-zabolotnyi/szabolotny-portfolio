@@ -41,3 +41,7 @@ python3 scripts/build-cv.py
 ```
 
 Content lives in the `CONTENT` dict of `scripts/build-cv.py`. The German page links `resume-de.pdf`, EN/RU/UA link `resume-en.pdf`.
+
+## Project thumbnails
+
+`assets/thumbs/*.webp` (800×500) are screenshots of the project sites, taken from local builds of their repositories. They are listed in `SHOTS` (content/home.mjs) and in the project cards of `ueber-mich/index.html`. Entries without a screenshot show a name tile.
