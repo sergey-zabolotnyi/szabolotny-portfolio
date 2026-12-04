@@ -86,6 +86,7 @@ export const PROJECTS_PAGE = {
   h1: t('Projekte', 'Projects', 'Проекты', 'Проєкти'),
   casesH: t('Fallstudien', 'Case studies', 'Кейсы', 'Кейси'),
   moreH: t('Weitere Projekte', 'More projects', 'Другие проекты', 'Інші проєкти'),
+  shotAlt: t('Startseite von', 'Home page of', 'Главная страница', 'Головна сторінка'),
   // name, url, status, description key in js/i18n.js
   more: [
     ['ScamGuard', 'https://scam-guard.de/', 'status_live', 'proj_scamguard_desc'],
@@ -97,4 +98,19 @@ export const PROJECTS_PAGE = {
     ['Trockenbauservice Salcutan', 'https://trockenbauservice-salcutan.de', 'status_done', 'proj_trockenbau_desc'],
     [null, 'https://github.com/sergey-zabolotnyi/project-spring-pizza', 'status_study', 'proj_crm_desc', 'proj_crm_title'],
   ],
+};
+
+// Screenshots of the real sites (assets/thumbs). Entries without img get a name tile.
+export const SHOTS = {
+  'kernbohr-expert': { img: 'kernbohr', domain: 'kernbohr-expert.de' },
+  meistermeld: { img: 'meistermeld', domain: 'meistermeld.de' },
+  pflegeoasis: { img: 'pflegeoasis', domain: 'pflegeoasis.de' },
+  'https://scam-guard.de/': { img: 'scamguard', domain: 'scam-guard.de' },
+  'https://solarnex.zabolotny.de/': { img: 'solarcheck', domain: 'solarnex.zabolotny.de' },
+  'https://remont-online.net': { img: 'renovai', domain: 'remont-online.net' },
+  'https://geschenkfox.de': { img: 'geschenkfox', domain: 'geschenkfox.de' },
+  'https://t.me/traumwerk_bot': { domain: 't.me/traumwerk_bot' },
+  'https://github.com/sergey-zabolotnyi?tab=repositories': { img: 'smartletter', domain: 'smart-letter.net' },
+  'https://trockenbauservice-salcutan.de': { domain: 'trockenbauservice-salcutan.de' },
+  'https://github.com/sergey-zabolotnyi/project-spring-pizza': { img: 'crm', domain: 'github.com' },
 };

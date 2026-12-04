@@ -1,7 +1,7 @@
 // Renders the home page and the project overview (used by build-pages.mjs).
 import { readFileSync } from 'node:fs';
 import vm from 'node:vm';
-import { HOME as H, PROJECTS_PAGE as P } from '../content/home.mjs';
+import { HOME as H, PROJECTS_PAGE as P, SHOTS } from '../content/home.mjs';
 
 export const homePath = (l) => (l === 'de' ? '/' : `/${l}/`);
 export const projectsPath = (l) => (l === 'de' ? '/projekte/' : `/${l}/projects/`);
@@ -15,6 +15,19 @@ export function createHome({ ROOT, SITE, BANNER, LANGS, LANG, SERVICES, CASES, N
 
   const all = (fn) => Object.fromEntries(LANGS.map((l) => [l, fn(l)]));
   const caseOf = (slug) => CASES.find((c) => c.slug === slug);
+
+  function shot(key, name, l, eager = false) {
+    const s = SHOTS[key];
+    const pic = s.img
+      ? `<img src="/assets/thumbs/${s.img}.webp" width="800" height="500" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} alt="${escAttr(`${P.shotAlt[l]} ${name}`)}">`
+      : `<span class="tile" aria-hidden="true">${esc(name)}</span>`;
+    return `<span class="shot"><span class="bar" aria-hidden="true"><i></i><i></i><i></i><b>${esc(s.domain)}</b></span>${pic}</span>`;
+  }
+
+  function card({ key, href, name, text, l, external = false, status }) {
+    const chip = status ? `<span class="chip${status[0] === 'status_live' ? ' live' : ''}">${esc(status[1])}</span>` : '';
+    return `<a class="card" href="${href}"${external ? ' target="_blank" rel="noopener"' : ''}>${shot(key, name, l)}<span class="body"><h3>${esc(name)}</h3><span>${esc(text)}</span>${chip}</span></a>`;
+  }
 
   function shell({ l, path, paths, title, description, graph, body, extraHead = '' }) {
     const x = (v) => esc(v[l]);
@@ -42,7 +55,7 @@ ${altList(paths).map((a) => `<link rel="alternate" hreflang="${a.hreflang}" href
 <meta property="og:image" content="${SITE}/assets/og-image.png">
 <meta property="og:locale" content="${LANG[l].locale}">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0f212d">
+<meta name="theme-color" content="#17191b">
 ${extraHead}<link rel="preload" href="/assets/fonts/sofia-sans-semi-condensed-${l === 'ru' || l === 'ua' ? 'cyrillic' : 'latin'}-800-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/css/fonts.css">
 <link rel="stylesheet" href="/css/home.css">
@@ -73,8 +86,9 @@ ${body}
     const url = SITE + path;
     const F = H.form;
     const products = [['meistermeld', 'MeisterMeld'], ['pflegeoasis', 'PflegeOasis']]
-      .map(([slug, name]) => `<a href="${casePath(slug, l)}"><h3>${name}</h3>${esc(caseOf(slug).lead[l])}</a>`)
-      .join('\n') + `\n<a href="https://scam-guard.de/" target="_blank" rel="noopener"><h3>ScamGuard</h3>${esc(ctx.tr[l].proj_scamguard_desc)}</a>`;
+      .map(([slug, name]) => card({ key: slug, href: casePath(slug, l), name, text: caseOf(slug).lead[l], l }))
+      .concat(card({ key: 'https://scam-guard.de/', href: 'https://scam-guard.de/', name: 'ScamGuard', text: ctx.tr[l].proj_scamguard_desc, l, external: true }))
+      .join('\n');
     const posts = H.blog.map((s) => `<a href="${seriesPath(s, l)}">${esc([...NOTES, ...SERIES].find((n) => n.slug === s).h1[l])}</a>`).join('');
     const person = { '@id': `${SITE}/#person` };
     const graph = [
@@ -89,7 +103,7 @@ ${body}
 <p>${x(H.lead)}</p>
 <div class="btns"><a class="btn sun" href="#check">${x(H.ctaCheck)}</a><a class="btn" href="#praxis">${x(H.ctaCase)}</a></div>
 <small>${x(H.region)}</small></div>
-<div class="stage"><svg viewBox="0 0 600 600" aria-hidden="true" fill="none"><circle cx="300" cy="300" r="270" stroke="#d3dde3" stroke-width="2"/><circle cx="300" cy="300" r="222" stroke="#e6edf1" stroke-width="64"/><circle cx="300" cy="300" r="150" stroke="#1646c0" stroke-width="2" stroke-dasharray="3 9"/></svg>
+<div class="stage"><svg viewBox="0 0 600 600" aria-hidden="true" fill="none"><circle cx="300" cy="300" r="270" stroke="#dcdee0" stroke-width="2"/><circle cx="300" cy="300" r="222" stroke="#ffc53d" stroke-width="64"/><circle cx="300" cy="300" r="150" stroke="#dcdee0" stroke-width="2" stroke-dasharray="3 9"/></svg>
 <div class="phone p1"><img fetchpriority="high" src="/assets/home/kernbohr-rechner.webp" width="780" height="1328" alt="${escAttr(H.altCalc[l])}"></div>
 <div class="phone p2"><img src="/assets/home/kernbohr-kerni.webp" width="780" height="1328" alt="${escAttr(H.altChat[l])}"></div></div></div></section>
 <section class="case" id="praxis"><div class="w"><h2>${x(H.caseH)}</h2>
@@ -99,7 +113,7 @@ ${body}
 <section id="leistungen"><div class="w"><h2>${x(H.servicesH)}</h2><p class="lead">${x(H.servicesLead)}</p>
 ${H.services.map(([h, p, li]) => `<div class="svc"><h3>${x(h)}</h3><p>${x(p)}</p><ul>${li.map((i) => `<li>${x(i)}</li>`).join('')}</ul></div>`).join('\n')}</div></section>
 <section class="white" id="featured-cases"><div class="w"><h2>${x(H.productsH)}</h2><p class="lead">${x(H.productsLead)}</p>
-<div class="proj">${products}</div>
+<div class="work">${products}</div>
 <p class="more"><a href="${projectsPath(l)}">${x(H.allProjects)}</a></p></div></section>
 <section class="white"><div class="w profile"><h2>${x(H.profileH)}</h2><p>${x(H.profile)}</p></div></section>
 <section><div class="w two"><div><span class="mono big" aria-hidden="true">SZ</span><h2>${x(H.personH)}</h2><p class="lead">${x(H.person)}</p><a href="${aboutPath(l)}">${x(H.aboutLink)}</a></div>
@@ -119,12 +133,17 @@ ${H.faq.map(([q, a], i) => `<details${i ? '' : ' open'}><summary>${x(q)}</summar
     const path = projectsPath(l);
     const order = ['kernbohr-expert', 'meistermeld', 'pflegeoasis'];
     const cases = [...CASES].sort((a, b) => order.indexOf(a.slug) - order.indexOf(b.slug));
-    const body = `<section><div class="w"><h1>${x(P.h1)}</h1>
-<h2 style="margin-top:48px">${x(P.casesH)}</h2>
-<div class="cards3">${cases.map((c) => `<a href="${casePath(c.slug, l)}"><h3>${esc(c.jsonld.name)}</h3>${esc(c.lead[l])}</a>`).join('\n')}</div>
+    const [main, ...others] = cases;
+    const more = P.more.map(([name, href, status, desc, titleKey]) => card({ key: href, href, name: name ?? T[titleKey], text: T[desc], l, external: true, status: [status, T[status]] }));
+    const body = `<section class="band"><div class="w"><h1>${x(P.h1)}</h1>
+<p>${x(P.description)}</p>
+<h2>${x(P.casesH)}</h2>
+<div class="feature">${shot(main.slug, main.jsonld.name, l, true)}<div><h3>${esc(main.jsonld.name)}</h3><p>${esc(main.lead[l])}</p>
+<div class="btns"><a class="btn sun" href="${casePath(main.slug, l)}">${x(H.full)}</a><a class="btn" href="https://${SHOTS[main.slug].domain}/" target="_blank" rel="noopener">${x(H.live)}</a></div></div></div></div></section>
+<section><div class="w"><div class="work pair">${others.map((c) => card({ key: c.slug, href: casePath(c.slug, l), name: c.jsonld.name, text: c.lead[l], l })).join('\n')}</div>
 <h2>${x(P.moreH)}</h2>
-<div class="cards3">${P.more.map(([name, href, status, desc, titleKey]) => `<a href="${href}" target="_blank" rel="noopener"><h3>${esc(name ?? T[titleKey])}</h3>${esc(T[desc])}<small>${esc(T[status])}</small></a>`).join('\n')}</div>
-<p><a class="btn sun" href="${homePath(l)}#check">${x(H.ctaCheck)}</a></p></div></section>`;
+<div class="work">${more.join('\n')}</div></div></section>
+<section class="closing"><div class="w"><h2>${x(H.checkH)}</h2><a class="btn" href="${homePath(l)}#check">${x(H.ctaCheck)}</a></div></section>`;
     const graph = [{ '@type': 'CollectionPage', url: SITE + path, name: P.h1[l], description: P.description[l], inLanguage: LANG[l].ld, author: { '@id': `${SITE}/#person` } }];
     graph.push({ '@type': 'BreadcrumbList', itemListElement: [['Start', homePath(l)], [P.h1[l], path]].map(([name, p], i) => ({ '@type': 'ListItem', position: i + 1, name, item: SITE + p })) });
     return shell({ l, path, paths: all(projectsPath), title: P.title[l], description: P.description[l], graph, body });
