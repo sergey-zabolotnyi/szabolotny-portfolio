@@ -19,7 +19,7 @@ import { AUTHOR, CASES, NOTES } from '../content/pages.mjs';
 import { SERIES } from '../content/series.mjs';
 import { DIAGRAMS, DIAGRAM_SIZE } from '../content/diagrams.mjs';
 import { SECTORS, SCENARIOS, CALC_UI } from '../content/calculator.mjs';
-import { SERVICES } from '../content/services.mjs';
+import { SERVICES, PRICES, priceText } from '../content/services.mjs';
 import { SERVICE_PAGES } from '../content/service-pages.mjs';
 import { tourHtml, scoresHtml } from './tour.mjs';
 import { createHome, homePath, projectsPath, aboutPath } from './home.mjs';
@@ -503,6 +503,16 @@ ${cases}
 }
 
 // ---------- services page ----------
+const priceTable = (rows, lang) => `<table class="narrow prices"><thead><tr><th>${esc(tr(SERVICES.pricesCol[0], lang))}</th><th>${esc(tr(SERVICES.pricesCol[1], lang))}</th></tr></thead><tbody>
+${rows.map((p) => `<tr><td>${esc(tr(p.label, lang))}</td><td><strong>${priceText(p, lang)}</strong></td></tr>`).join('\n')}
+</tbody></table>`;
+const offersLd = (rows, lang) => rows.filter((p) => p.amount > 0).map((p) => ({
+  '@type': 'Offer', name: tr(p.label, lang), priceCurrency: 'EUR',
+  priceSpecification: p.unit === 'month'
+    ? { '@type': 'UnitPriceSpecification', minPrice: p.amount, priceCurrency: 'EUR', unitCode: 'MON' }
+    : { '@type': 'PriceSpecification', minPrice: p.amount, priceCurrency: 'EUR' },
+}));
+
 function servicesPage(lang) {
   const L = LANG[lang], U = UI[lang], S = SERVICES;
   const path = servicesPath(lang);
@@ -512,6 +522,7 @@ function servicesPage(lang) {
     return p;
   });
   const crumbs = [[U.start, L.home], [U.services, path]];
+  const cards = (list) => list.map((p) => `  <div class="card">\n    <h3>${esc(tr(p.title, lang))}</h3>\n    <p>${x(p.text)}</p>\n    <p>${x(p.proof)}</p>${(p.more || []).map((m) => `\n    <p><a href="${servicePagePath(m, lang)}">${esc(tr(SERVICE_PAGES.find((o) => o.slug === m).name, lang))} →</a></p>`).join('')}\n  </div>`).join('\n');
   const svcLd = {
     '@context': 'https://schema.org', '@type': 'ItemList', name: tr(S.h1, lang), inLanguage: L.ld,
     itemListElement: S.packages.map((p, i) => ({
@@ -535,8 +546,11 @@ function servicesPage(lang) {
 <p class="lead">${esc(tr(S.lead, lang))}</p>
 <h2>${tr(S.packagesH, lang)}</h2>
 <div class="cards">
-${S.packages.map((p) => `  <div class="card">\n    <h3>${esc(tr(p.title, lang))}</h3>\n    <p>${x(p.text)}</p>\n    <p>${x(p.proof)}</p>${(p.more || []).map((m) => `\n    <p><a href="${servicePagePath(m, lang)}">${esc(tr(SERVICE_PAGES.find((o) => o.slug === m).name, lang))} →</a></p>`).join('')}\n  </div>`).join('\n')}
+${cards(S.packages.filter((p) => !p.group))}
 </div>
+<h2>${tr(S.pricesH, lang)}</h2>
+${priceTable(PRICES, lang)}
+<p>${esc(tr(S.pricesNote, lang))}</p>
 <h2>${tr(S.processH, lang)}</h2>
 <ol>
 ${S.process.map((p) => `  <li>${x(p)}</li>`).join('\n')}
@@ -547,6 +561,11 @@ ${S.fit.map((p) => `  <li>${x(p)}</li>`).join('\n')}
 </ul>
 <h2>${tr(S.faqH, lang)}</h2>
 ${S.faq.map(([q, a]) => `<h3>${esc(tr(q, lang))}</h3>\n<p>${x(a)}</p>`).join('\n')}
+<h2>${tr(S.moreH, lang)}</h2>
+<p>${esc(tr(S.moreLead, lang))}</p>
+<div class="cards">
+${cards(S.packages.filter((p) => p.group))}
+</div>
 <section class="cta">
   <h2>${tr(S.ctaH, lang)}</h2>
   <p>${tr(S.ctaP, lang)}</p>
@@ -569,12 +588,14 @@ function servicePage(sp, lang) {
   });
   const plain = (v) => x(v).replace(/<[^>]+>/g, '');
   const name = tr(sp.name, lang);
+  const rows = PRICES.filter((p) => p.pages.includes(sp.slug));
   const crumbs = [[U.start, L.home], [U.services, servicesPath(lang)], [name, path]];
   const svcLd = {
     '@context': 'https://schema.org', '@type': 'Service', '@id': SITE + path + '#service',
     name, serviceType: sp.serviceType, description: plain(sp.lead), url: SITE + path, inLanguage: L.ld,
     provider: { '@type': 'ProfessionalService', '@id': SITE + '/#service', name: L.name, url: SITE + '/' },
     areaServed: [{ '@type': 'City', name: 'Dresden' }, { '@type': 'State', name: 'Sachsen' }, { '@type': 'Country', name: 'Deutschland' }],
+    offers: offersLd(rows, lang),
   };
   const faqLd = {
     '@context': 'https://schema.org', '@type': 'FAQPage', inLanguage: L.ld,
@@ -592,6 +613,9 @@ function servicePage(sp, lang) {
 <h1>${esc(tr(sp.h1, lang))}</h1>
 <p class="lead">${esc(tr(sp.lead, lang))}</p>
 ${renderBody(sp.body, lang)}
+<h2>${tr(S.pricesH, lang)}</h2>
+${priceTable(rows, lang)}
+<p>${esc(tr(S.pricesNote, lang))} <a href="${servicesPath(lang)}">${esc(tr(S.pricesAll, lang))}</a></p>
 <h2>${tr(S.processH, lang)}</h2>
 <ol>
 ${S.process.map((p) => `  <li>${x(p)}</li>`).join('\n')}

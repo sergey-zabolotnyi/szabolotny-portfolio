@@ -9,7 +9,13 @@ export const SERVICES = {
   kicker: t('Leistungen · Zusammenarbeit', 'Services · Working together', 'Услуги · Сотрудничество', 'Послуги · Співпраця'),
   h1: t('Leistungen für Handwerk und lokale Betriebe', 'Services for trades and local businesses', 'Услуги для ремесленников и местных компаний', 'Послуги для ремісників і місцевих компаній'),
   lead: t('Ich helfe Betrieben, bei Google und in KI-Suchen verständlich aufzutreten, wiederkehrende Fragen zu automatisieren und mit einer schnellen Website Anfragen zu erhalten.', 'I help businesses present themselves clearly on Google and in AI search, automate repeat questions and receive enquiries through a fast website.', 'Помогаю компаниям быть понятными для Google и ИИ-поиска, автоматизировать повторяющиеся вопросы и получать заявки через быстрый сайт.', 'Допомагаю компаніям бути зрозумілими для Google та ШІ-пошуку, автоматизувати повторювані запитання й отримувати заявки через швидкий сайт.'),
-  packagesH: t('Sechs Leistungen', 'Six services', 'Шесть направлений', 'Шість напрямків'),
+  packagesH: t('Für Handwerk und lokale Betriebe', 'For trades and local businesses', 'Для ремесленных и местных компаний', 'Для ремісничих і місцевих компаній'),
+  moreH: t('Für Unternehmen und Gründer', 'For companies and founders', 'Для компаний и основателей', 'Для компаній і засновників'),
+  moreLead: t('Neben Websites für lokale Betriebe baue ich Prototypen, binde KI in bestehende Abläufe ein und betreibe Server. Preise nach Angebot.', 'Besides websites for local businesses I build prototypes, integrate AI into existing workflows and run servers. Prices on request.', 'Кроме сайтов для местных компаний, я делаю прототипы, встраиваю ИИ в существующие процессы и поддерживаю серверы. Цены по запросу.', 'Окрім сайтів для місцевих компаній, я роблю прототипи, вбудовую ШІ в наявні процеси та підтримую сервери. Ціни за запитом.'),
+  pricesH: t('Einstiegspreise', 'Starting prices', 'Стартовые цены', 'Стартові ціни'),
+  pricesCol: [t('Leistung', 'Service', 'Услуга', 'Послуга'), t('Preis', 'Price', 'Цена', 'Ціна')],
+  pricesAll: t('Alle Preise', 'All prices', 'Все цены', 'Усі ціни'),
+  pricesNote: t('Einstiegspreise für einen klar umrissenen Umfang. Den genauen Preis nennt das schriftliche Angebot nach dem Kurz-Check, bevor Arbeit anfällt. Kosten beim KI-Anbieter (Nutzung des Sprachmodells) kommen nach Verbrauch dazu; ich schätze sie vorher.', 'Starting prices for a clearly defined scope. The exact price is in the written quote after the quick check, before any work starts. Costs at the AI provider (language model usage) are added by consumption; I estimate them in advance.', 'Стартовые цены для чётко очерченного объёма. Точную цену называет письменное предложение после экспресс-аудита, до начала работы. Расходы у ИИ-провайдера (использование языковой модели) добавляются по факту; я оцениваю их заранее.', 'Стартові ціни для чітко окресленого обсягу. Точну ціну називає письмова пропозиція після експрес-аудиту, до початку роботи. Витрати в ШІ-провайдера (використання мовної моделі) додаються за фактом; я оцінюю їх заздалегідь.'),
   packages: [
     {
       more: ['geo-optimierung', 'lokales-seo-dresden'],
@@ -29,7 +35,7 @@ export const SERVICES = {
       text: t('Neubau oder Modernisierung: schnelle Ladezeit auf dem Handy, klare Wege zu Anruf, WhatsApp oder Formular und eine saubere Seitenstruktur.', 'New build or modernisation: fast loading on phones, clear routes to call, WhatsApp or form and a clean page structure.', 'Новый сайт или модернизация: быстрая загрузка на телефоне, понятный путь к звонку, WhatsApp или форме и чистая структура.', 'Новий сайт або модернізація: швидке завантаження на телефоні, зрозумілий шлях до дзвінка, WhatsApp чи форми та чиста структура.'),
       proof: t('Beleg: <a href="{{path:kernbohr-expert}}">Kernbohr-Expert</a>, ein unentgeltliches Pilotprojekt in Dresden.', 'Proof: <a href="{{path:kernbohr-expert}}">Kernbohr-Expert</a>, an unpaid pilot project in Dresden.', 'Подтверждение: <a href="{{path:kernbohr-expert}}">Kernbohr-Expert</a>, бесплатный пилотный проект в Дрездене.', 'Підтвердження: <a href="{{path:kernbohr-expert}}">Kernbohr-Expert</a>, безкоштовний пілотний проєкт у Дрездені.'),
     },
-    {
+    { group: 'firma',
       title: t('KI-Prototyp und MVP', 'AI prototype and MVP', 'ИИ-прототип и MVP', 'ШІ-прототип і MVP'),
       text: t(
         'Aus einer Idee wird ein lauffähiger Prototyp mit klarem Umfang: das Wichtigste zuerst, damit Sie früh echtes Feedback bekommen. Ein eng gefasster Prototyp dauert erfahrungsgemäß etwa 3–6 Wochen; den genauen Aufwand klären wir nach dem Erstgespräch.',
@@ -44,7 +50,7 @@ export const SERVICES = {
         'Підтвердження: <a href="{{path:meistermeld}}">MeisterMeld</a> (voice-first ПЗ для майстрів) і <a href="{{path:pflegeoasis}}">PflegeOasis</a>.'
       ),
     },
-    {
+    { group: 'firma',
       title: t('KI-Integration mit menschlicher Kontrolle', 'AI integration with human oversight', 'Интеграция ИИ с контролем человека', 'Інтеграція ШІ з контролем людини'),
       text: t(
         'Sprachmodelle in bestehende Abläufe einbauen, ohne die Kontrolle abzugeben: Entwurf durch KI, Prüfung und Freigabe durch einen Menschen. Das passt auch zu den Transparenzpflichten der EU-KI-Verordnung.',
@@ -59,7 +65,7 @@ export const SERVICES = {
         'Підтвердження: <a href="{{path:ki-content-human-in-the-loop}}">ШІ-контент із людиною в циклі</a>, <a href="{{path:ki-verordnung-artikel-50-checkliste}}">регламент ШІ, стаття 50</a> і <a href="{{path:ki-rechner-routinearbeit}}">калькулятор ШІ та рутинної роботи</a>.'
       ),
     },
-    {
+    { group: 'firma',
       title: t('Server, Deployment und Betrieb', 'Servers, deployment and operations', 'Серверы, деплой и эксплуатация', 'Сервери, деплой та експлуатація'),
       text: t(
         'Eigener Server oder VPS mit CI/CD, sicherem Zugriff und Backups, deren Wiederherstellung getestet ist. Wer nicht alles in die Cloud großer Anbieter legen will, findet hier einen praktischen Weg.',
@@ -85,7 +91,7 @@ export const SERVICES = {
   fitH: t('Was ich nicht bin', 'What I am not', 'Чем я не являюсь', 'Чим я не є'),
   fit: [
     t('Ich arbeite allein, keine Agentur mit großem Team. Das hält Abstimmung kurz, begrenzt aber den Umfang.', 'I work alone, not an agency with a large team. That keeps coordination short but limits the volume.', 'Я работаю один, а не агентство с большой командой. Это сокращает согласования, но ограничивает объём.', 'Я працюю сам, а не агенція з великою командою. Це скорочує узгодження, але обмежує обсяг.'),
-    t('Preise nenne ich nach dem Erstgespräch, weil sie vom Umfang abhängen. Keine Pauschalangebote ohne Kenntnis des Projekts.', 'I quote prices after the first call because they depend on scope. No flat offers without knowing the project.', 'Цену называю после первого разговора, так как она зависит от объёма. Никаких типовых предложений, не зная проекта.', 'Ціну називаю після першої розмови, бо вона залежить від обсягу. Жодних типових пропозицій, не знаючи проєкту.'),
+    t('Die Einstiegspreise oben gelten für einen klar umrissenen Umfang. Was darüber hinausgeht, steht vorher im schriftlichen Angebot, nicht erst auf der Rechnung.', 'The starting prices above apply to a clearly defined scope. Anything beyond that is in the written quote beforehand, not a surprise on the invoice.', 'Стартовые цены выше действуют для чётко очерченного объёма. Всё, что сверх него, заранее указано в письменном предложении, а не появляется только в счёте.', 'Стартові ціни вище діють для чітко окресленого обсягу. Усе, що понад нього, заздалегідь зазначено в письмовій пропозиції, а не з’являється лише в рахунку.'),
     t('Rechtliche Fragen (etwa zu CRA, NIS2 oder KI-Verordnung) beantwortet eine Rechtsberatung; ich zeige, was technisch dazugehört.', 'Legal questions (for example on the CRA, NIS2 or the AI Act) are for legal counsel; I show what belongs on the technical side.', 'Юридические вопросы (например, по CRA, NIS2 или регламенту об ИИ) — к юристу; я показываю, что относится к технической стороне.', 'Юридичні питання (наприклад, щодо CRA, NIS2 чи регламенту про ШІ) — до юриста; я показую, що належить до технічного боку.'),
   ],
   faqH: t('Häufige Fragen zur Zusammenarbeit', 'Frequently asked questions about working together', 'Частые вопросы о сотрудничестве', 'Часті запитання про співпрацю'),
@@ -111,10 +117,10 @@ export const SERVICES = {
     [
       t('Was kostet die Zusammenarbeit?', 'What does working together cost?', 'Сколько стоит сотрудничество?', 'Скільки коштує співпраця?'),
       t(
-        'Der Kurz-Check ist kostenlos. Danach legen wir den Umfang schriftlich fest, und Sie bekommen ein Angebot für genau diesen Umfang. Den Preis nenne ich erst dann, weil er davon abhängt, ob nur das Google-Profil und die Struktur angepasst werden oder eine neue Website mit Rechner und Assistent entsteht.',
-        'The quick check is free. Then we put the scope in writing, and you get a quote for exactly that scope. I only name the price at that point, because it depends on whether only the Google profile and structure are adjusted or a new website with calculator and assistant is built.',
-        'Экспресс-аудит бесплатный. Затем мы письменно фиксируем объём работ, и вы получаете предложение ровно на этот объём. Цену я называю только тогда, потому что она зависит от того, нужно ли поправить только карточку Google и структуру или сделать новый сайт с калькулятором и ассистентом.',
-        'Експрес-аудит безкоштовний. Потім ми письмово фіксуємо обсяг робіт, і ви отримуєте пропозицію саме на цей обсяг. Ціну я називаю лише тоді, бо вона залежить від того, чи треба поправити тільки картку Google і структуру, чи зробити новий сайт із калькулятором та асистентом.'
+        'Der Kurz-Check ist kostenlos. Ein GEO- und SEO-Check mit schriftlichem Maßnahmenplan beginnt bei 290 €, eine Website für einen Handwerksbetrieb bei 1.490 €, ein KI-Chat-Assistent bei 690 €, laufende Betreuung bei 149 € im Monat. Den genauen Preis nennt das schriftliche Angebot nach dem Kurz-Check, bevor Arbeit anfällt.',
+        'The quick check is free. A GEO and SEO check with a written action plan starts at €290, a website for a trades business at €1,490, an AI chat assistant at €690, ongoing support at €149 a month. The exact price is in the written quote after the quick check, before any work starts.',
+        'Экспресс-аудит бесплатный. GEO- и SEO-проверка с письменным планом мер — от 290 €, сайт для ремесленной компании — от 1 490 €, ИИ-чат-ассистент — от 690 €, постоянная поддержка — от 149 € в месяц. Точную цену называет письменное предложение после экспресс-аудита, до начала работы.',
+        'Експрес-аудит безкоштовний. GEO- та SEO-перевірка з письмовим планом заходів — від 290 €, сайт для ремісничої компанії — від 1 490 €, ШІ-чат-асистент — від 690 €, постійна підтримка — від 149 € на місяць. Точну ціну називає письмова пропозиція після експрес-аудиту, до початку роботи.',
       ),
     ],
     [
@@ -131,3 +137,22 @@ export const SERVICES = {
   ctaP: t('Schicken Sie mir Ihre Website und kurz, was Sie verbessern möchten.', 'Send me your website and briefly what you would like to improve.', 'Пришлите адрес сайта и коротко, что хотите улучшить.', 'Надішліть адресу сайту й коротко, що хочете покращити.'),
   ctaBtn: t('Zum Kurz-Check', 'To the quick check', 'К экспресс-аудиту', 'До експрес-аудиту'),
 };
+
+// Einstiegspreise (Stand Dezember 2026). Bewusst am unteren Rand für Sachsen; Anpassung nur hier.
+// unit: 'once' | 'month' | 'free'. pages: Leistungsseiten, auf denen die Zeile erscheint.
+export const PRICES = [
+  { id: 'check', amount: 0, unit: 'free', pages: [], label: t('Kurz-Check (15 Minuten): Ihre Sichtbarkeit bei Google und in KI-Suchen', 'Quick check (15 minutes): your visibility on Google and in AI search', 'Экспресс-аудит (15 минут): ваша видимость в Google и ИИ-поиске', 'Експрес-аудит (15 хвилин): ваша видимість у Google та ШІ-пошуку') },
+  { id: 'audit', amount: 290, unit: 'once', pages: ['geo-optimierung', 'lokales-seo-dresden'], label: t('GEO- und SEO-Check mit schriftlichem Maßnahmenplan', 'GEO and SEO check with a written action plan', 'GEO- и SEO-проверка с письменным планом мер', 'GEO- та SEO-перевірка з письмовим планом заходів') },
+  { id: 'website', amount: 1490, unit: 'once', pages: ['website-handwerk'], label: t('Website für einen Handwerksbetrieb: bis 8 Seiten, schnell auf dem Handy, strukturierte Daten, Google-Unternehmensprofil', 'Website for a trades business: up to 8 pages, fast on mobile, structured data, Google Business Profile', 'Сайт для ремесленной компании: до 8 страниц, быстрый на телефоне, структурированные данные, профиль Google', 'Сайт для ремісничої компанії: до 8 сторінок, швидкий на телефоні, структуровані дані, профіль Google') },
+  { id: 'assistant', amount: 690, unit: 'once', pages: ['ki-assistent-website'], label: t('KI-Chat-Assistent mit Ihrem Firmenwissen für eine bestehende Website', 'AI chat assistant with your company knowledge for an existing website', 'ИИ-чат-ассистент со знаниями о вашей компании для существующего сайта', 'ШІ-чат-асистент зі знаннями про вашу компанію для наявного сайту') },
+  { id: 'calculator', amount: 490, unit: 'once', pages: ['website-handwerk', 'ki-assistent-website'], label: t('Richtpreis-Rechner mit PDF nach Ihrer Preisliste', 'Price estimate calculator with PDF from your price list', 'Калькулятор ориентировочной цены с PDF по вашему прайсу', 'Калькулятор орієнтовної ціни з PDF за вашим прайсом') },
+  { id: 'care', amount: 149, unit: 'month', pages: ['geo-optimierung', 'lokales-seo-dresden'], label: t('Betreuung: lokales SEO, kleine Änderungen, Statistik; monatlich kündbar', 'Ongoing support: local SEO, small changes, statistics; cancel monthly', 'Поддержка: локальное SEO, мелкие правки, статистика; отмена в любой месяц', 'Підтримка: локальне SEO, дрібні правки, статистика; скасування будь-якого місяця') },
+];
+
+const NUM = { de: 'de-DE', en: 'en-GB', ru: 'ru-RU', ua: 'uk-UA' };
+export function priceText(p, lang) {
+  if (p.unit === 'free') return { de: 'kostenlos', en: 'free', ru: 'бесплатно', ua: 'безкоштовно' }[lang];
+  const n = new Intl.NumberFormat(NUM[lang]).format(p.amount).replace(/\s/g, '\u00a0');
+  const base = { de: `ab ${n} €`, en: `from €${n}`, ru: `от ${n} €`, ua: `від ${n} €` }[lang];
+  return p.unit === 'month' ? base + { de: ' / Monat', en: ' / month', ru: ' / мес.', ua: ' / міс.' }[lang] : base;
+}
