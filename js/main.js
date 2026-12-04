@@ -33,9 +33,9 @@ if (hasFinePointer) {
 /* ========== ORBIT DOTS ========== */
 const ow = document.getElementById('orbitWrap');
 const orbits = [
-  { r: 222, size: 8, color: '#ffd770', dur: 6, delay: 0 },
-  { r: 240, size: 6, color: '#a7abb0', dur: 9, delay: -3 },
-  { r: 232, size: 5, color: '#ffc53d', dur: 12, delay: -6 }
+  { r: 222, size: 8, color: '#f2b08a', dur: 6, delay: 0 },
+  { r: 240, size: 6, color: '#8fb0b8', dur: 9, delay: -3 },
+  { r: 232, size: 5, color: '#a94a1c', dur: 12, delay: -6 }
 ];
 
 orbits.forEach(o => {
