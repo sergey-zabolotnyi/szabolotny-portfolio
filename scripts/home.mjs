@@ -1,7 +1,9 @@
 // Renders the home page and the project overview (used by build-pages.mjs).
-import { readFileSync } from 'node:fs';
+import { readFileSync, existsSync } from 'node:fs';
 import vm from 'node:vm';
 import { HOME as H, PROJECTS_PAGE as P, SHOTS } from '../content/home.mjs';
+import { SLOTS } from '../content/media.mjs';
+import { icon } from '../content/icons.mjs';
 
 export const homePath = (l) => (l === 'de' ? '/' : `/${l}/`);
 export const projectsPath = (l) => (l === 'de' ? '/projekte/' : `/${l}/projects/`);
@@ -18,7 +20,7 @@ export function createHome({ ROOT, SITE, BANNER, LANGS, LANG, SERVICES, CASES, N
 
   function shot(key, name, l, eager = false) {
     const s = SHOTS[key];
-    const pic = s.img
+    const pic = s.img && existsSync(`${ROOT}/assets/thumbs/${s.img}.webp`)
       ? `<img src="/assets/thumbs/${s.img}.webp" width="800" height="500" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} alt="${escAttr(`${P.shotAlt[l]} ${name}`)}">`
       : `<span class="tile" aria-hidden="true">${esc(name)}</span>`;
     return `<span class="shot"><span class="bar" aria-hidden="true"><i></i><i></i><i></i><b>${esc(s.domain)}</b></span>${pic}</span>`;
@@ -89,7 +91,21 @@ ${body}
       .map(([slug, name]) => card({ key: slug, href: casePath(slug, l), name, text: caseOf(slug).lead[l], l }))
       .concat(card({ key: 'https://scam-guard.de/', href: 'https://scam-guard.de/', name: 'ScamGuard', text: ctx.tr[l].proj_scamguard_desc, l, external: true }))
       .join('\n');
-    const posts = H.blog.map((s) => `<a href="${seriesPath(s, l)}">${esc([...NOTES, ...SERIES].find((n) => n.slug === s).h1[l])}</a>`).join('');
+    const posts = H.blog.map((s, n) => `<a href="${seriesPath(s, l)}"><i>${icon(H.blogIcons[n])}</i><span>${esc([...NOTES, ...SERIES].find((x) => x.slug === s).h1[l])}</span></a>`).join('');
+    const R = H.profile;
+    const profile = `<section class="white who"><div class="w">
+<div class="who-top"><div><h2>${x(H.profileH)}</h2><p class="who-lead">${x(R.lead)}</p>
+<ul class="focus">${R.focus.map(([i, h, p]) => `<li>${icon(i)}<h3>${x(h)}</h3><p>${x(p)}</p></li>`).join('')}</ul></div>
+<figure class="region"><div class="rings" aria-hidden="true"><span class="r3"><b>${x(R.regions[2])}</b><span class="r2"><b>${x(R.regions[1])}</b><span class="r1">${icon('pin')}<b>${x(R.regions[0])}</b></span></span></span></div><figcaption>${x(R.regionCaption)}</figcaption></figure></div>
+<div class="who-cards">${R.cards.map(([i, h, p], n) => `<article><h3>${icon(i)}${x(h)}</h3><p>${x(p)}</p>${n === 0 ? `<a href="${casePath('kernbohr-expert', l)}">${x(H.full)}</a>` : ''}${n === 1 ? `<div class="minis">${['meistermeld', 'pflegeoasis'].map((k) => `<a href="${casePath(k, l)}"><img src="/assets/thumbs/${k}.webp" width="800" height="500" loading="lazy" alt="${escAttr(`${P.shotAlt[l]} ${caseOf(k).jsonld.name}`)}"><span>${esc(caseOf(k).jsonld.name)}</span></a>`).join('')}</div>` : ''}${n === 2 ? `<a href="${aboutPath(l)}">${x(H.aboutLink)}</a>` : ''}</article>`).join('\n')}</div></div></section>`;
+    const services = H.services.map(([h, p, li], n) => {
+      const [img, w, hgt, kind, alt, cap] = H.svcShots[n];
+      return `<div class="svc"><figure class="vis ${kind}"><div><img src="/assets/${img}.webp" width="${w}" height="${hgt}" loading="lazy" alt="${escAttr(alt[l])}"></div><figcaption>${x(cap)}</figcaption></figure><div><h3>${x(h)}</h3><p>${x(p)}</p></div><ul>${li.map((i) => `<li>${icon('check')}${x(i)}</li>`).join('')}</ul></div>`;
+    }).join('\n');
+    const slots = SLOTS.filter((m) => existsSync(`${ROOT}/${m.file}`))
+      .map((m) => `<figure><img src="/${m.file}" width="${m.width}" height="${m.height}" loading="lazy" alt="${escAttr(m.alt[l])}"><figcaption>${x(m.caption)}</figcaption></figure>`);
+    const photos = slots.length ? `\n<div class="photos">${slots.join('')}</div>` : '';
+    const flow = `<ol class="flow" aria-label="${escAttr(H.flow.label[l])}">${H.flow.steps.map(([i, h, p]) => `<li>${icon(i)}<div><h3>${x(h)}</h3><p>${x(p)}</p></div></li>`).join('')}</ol>`;
     const person = { '@id': `${SITE}/#person` };
     const graph = [
       { '@type': 'WebSite', '@id': `${SITE}/#website`, url: `${SITE}/`, name: 'Serge Zabolotny', inLanguage: ['de', 'en', 'ru', 'uk'], publisher: person },
@@ -108,17 +124,17 @@ ${body}
 <div class="phone p2"><img src="/assets/home/kernbohr-kerni.webp" width="780" height="1328" alt="${escAttr(H.altChat[l])}"></div></div></div></section>
 <section class="case" id="praxis"><div class="w"><h2>${x(H.caseH)}</h2>
 <p class="intro">${x(H.caseLead)}</p>
-<ol class="path">${H.steps.map(([h, p]) => `<li><h3>${x(h)}</h3><p>${x(p)}</p></li>`).join('\n')}</ol>
+<ol class="path">${H.steps.map(([h, p]) => `<li><h3>${x(h)}</h3><p>${x(p)}</p></li>`).join('\n')}</ol>${photos}
 <div class="foot"><a class="btn sun" href="https://kernbohr-expert.de/" target="_blank" rel="noopener">${x(H.live)}</a><a href="${casePath('kernbohr-expert', l)}">${x(H.full)}</a><p>${x(H.pilot)}</p></div></div></section>
 <section id="leistungen"><div class="w"><h2>${x(H.servicesH)}</h2><p class="lead">${x(H.servicesLead)}</p>
-${H.services.map(([h, p, li]) => `<div class="svc"><h3>${x(h)}</h3><p>${x(p)}</p><ul>${li.map((i) => `<li>${x(i)}</li>`).join('')}</ul></div>`).join('\n')}</div></section>
+${services}</div></section>
 <section class="white" id="featured-cases"><div class="w"><h2>${x(H.productsH)}</h2><p class="lead">${x(H.productsLead)}</p>
 <div class="work">${products}</div>
 <p class="more"><a href="${projectsPath(l)}">${x(H.allProjects)}</a></p></div></section>
-<section class="white"><div class="w profile"><h2>${x(H.profileH)}</h2><p>${x(H.profile)}</p></div></section>
-<section><div class="w two"><div><span class="mono big" aria-hidden="true">SZ</span><h2>${x(H.personH)}</h2><p class="lead">${x(H.person)}</p><a href="${aboutPath(l)}">${x(H.aboutLink)}</a></div>
+${profile}
+<section><div class="w two"><div><picture class="portrait"><source srcset="/assets/avatar-petrol.webp" type="image/webp"><img src="/assets/avatar-petrol.png" width="500" height="500" loading="lazy" alt="${escAttr(H.portraitAlt[l])}"></picture><h2>${x(H.personH)}</h2><p class="lead">${x(H.person)}</p><a href="${aboutPath(l)}">${x(H.aboutLink)}</a></div>
 <div class="notes"><h2>${x(H.blogH)}</h2>${posts}<p class="more"><a href="${indexPath(l)}">${x(H.allPosts)}</a></p></div></div></section>
-<section class="white"><div class="w two"><h2>${x(H.faqH)}</h2><div>
+<section class="white"><div class="w two faq"><div><h2>${x(H.faqH)}</h2>${flow}<a class="btn" href="#check">${x(H.flow.cta)}</a></div><div>
 ${H.faq.map(([q, a], i) => `<details${i ? '' : ' open'}><summary>${x(q)}</summary><p>${x(a)}</p></details>`).join('\n')}</div></div></section>
 <section class="check" id="check"><span id="contact"></span><div class="w two"><div><h2>${x(H.checkH)}</h2><p>${x(H.checkText)}</p><p class="mail">${x(H.direct)} <a id="mail" href="/impressum.html">Impressum</a></p></div>
 <form id="checkForm" data-lang="${l}" data-sending="${escAttr(F.sending[l])}" data-ok="${escAttr(F.ok[l])}" data-fail="${escAttr(F.fail[l])}"><label>${x(F.site)}<input name="website" inputmode="url" placeholder="www.…" required></label><label>${x(F.name)}<input name="name" autocomplete="name" required></label><label>${x(F.email)}<input name="email" type="email" autocomplete="email" required></label><label>${x(F.msg)}<textarea name="message" rows="3"></textarea></label><button class="btn" type="submit">${x(F.send)}</button><small id="formStatus" role="status"></small><small>${x(F.note)} <a href="/datenschutz.html">${x(H.cookie.privacy)}</a></small></form></div></section>
