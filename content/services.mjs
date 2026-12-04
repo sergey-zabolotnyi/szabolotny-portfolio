@@ -127,13 +127,6 @@ export const SERVICES = {
       ),
     ],
   ],
-  employersH: t('Für Arbeitgeber', 'For employers', 'Для работодателей', 'Для роботодавців'),
-  employers: t(
-    'Ich suche zusätzlich eine Festanstellung in der IT, mit DevOps und Platform Engineering als bestem Fit. Meinen Werdegang, offene Lücken und meine Belege habe ich in <a href="{{path:quereinstieg-devops-deutschland}}">Quereinstieg DevOps in Deutschland</a> zusammengefasst; den Lebenslauf gibt es als <a href="/resume-de.pdf">PDF (Deutsch)</a>.',
-    'I am also looking for a permanent IT job, with DevOps and platform engineering as the best fit. My background, open gaps and evidence are summarised in <a href="{{path:quereinstieg-devops-deutschland}}">career change into DevOps in Germany</a>; the CV is available as a <a href="/resume-en.pdf">PDF (English)</a>.',
-    'Дополнительно я ищу постоянную работу в ИТ, лучше всего подходят DevOps и Platform Engineering. Путь, пробелы и подтверждения собраны в заметке <a href="{{path:quereinstieg-devops-deutschland}}">Переход в DevOps в Германии</a>; резюме доступно в виде <a href="/resume-en.pdf">PDF (на английском)</a>.',
-    'Додатково я шукаю постійну роботу в ІТ, найкраще підходять DevOps і Platform Engineering. Шлях, прогалини й підтвердження зібрано в нотатці <a href="{{path:quereinstieg-devops-deutschland}}">Перехід у DevOps у Німеччині</a>; резюме доступне як <a href="/resume-en.pdf">PDF (англійською)</a>.'
-  ),
   ctaH: t('Kostenlosen Kurz-Check anfragen', 'Request a free quick check', 'Запросить бесплатный экспресс-аудит', 'Замовити безкоштовний експрес-аудит'),
   ctaP: t('Schicken Sie mir Ihre Website und kurz, was Sie verbessern möchten.', 'Send me your website and briefly what you would like to improve.', 'Пришлите адрес сайта и коротко, что хотите улучшить.', 'Надішліть адресу сайту й коротко, що хочете покращити.'),
   ctaBtn: t('Zum Kurz-Check', 'To the quick check', 'К экспресс-аудиту', 'До експрес-аудиту'),

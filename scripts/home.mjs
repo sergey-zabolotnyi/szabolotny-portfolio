@@ -74,6 +74,7 @@ ${ld({ '@context': 'https://schema.org', '@graph': graph })}
 <main id="main">
 ${body}
 </main>
+<a class="mcta btn sun" href="${home}#check">${x(H.ctaCheck)}</a>
 <footer><div class="w"><a href="/impressum.html">Impressum</a><a href="/datenschutz.html">Datenschutz</a><span>© 2026 ${esc(LANG[l].name)}, Dresden</span></div></footer>
 </body>
 </html>
@@ -93,7 +94,7 @@ ${body}
     const R = H.profile;
     const profile = `<section class="white who"><div class="w">
 <div class="who-top"><div><h2>${x(H.profileH)}</h2><p class="who-lead">${x(R.lead)}</p>
-<ul class="focus">${R.focus.map(([i, h, p]) => `<li>${icon(i)}<h3>${x(h)}</h3><p>${x(p)}</p></li>`).join('')}</ul></div>
+</div>
 <figure class="region"><div class="rings" aria-hidden="true"><span class="r3"><b>${x(R.regions[2])}</b><span class="r2"><b>${x(R.regions[1])}</b><span class="r1">${icon('pin')}<b>${x(R.regions[0])}</b></span></span></span></div><figcaption>${x(R.regionCaption)}</figcaption></figure></div>
 <div class="who-cards">${R.cards.map(([i, h, p], n) => `<article><h3>${icon(i)}${x(h)}</h3><p>${x(p)}</p>${n === 0 ? `<a href="${casePath('kernbohr-expert', l)}">${x(H.full)}</a>` : ''}${n === 1 ? `<div class="minis">${['meistermeld', 'pflegeoasis'].map((k) => `<a href="${casePath(k, l)}"><img src="/assets/thumbs/${k}.webp" width="800" height="500" loading="lazy" alt="${escAttr(`${P.shotAlt[l]} ${caseOf(k).jsonld.name}`)}"><span>${esc(caseOf(k).jsonld.name)}</span></a>`).join('')}</div>` : ''}${n === 2 ? `<a href="${aboutPath(l)}">${x(H.aboutLink)}</a>` : ''}</article>`).join('\n')}</div></div></section>`;
     const services = H.services.map(([h, p, li], n) => {
@@ -116,6 +117,7 @@ ${body}
 <h1>${x(H.h1)}</h1>
 <p>${x(H.lead)}</p>
 <div class="btns"><a class="btn sun" href="#check">${x(H.ctaCheck)}</a><a class="btn" href="#praxis">${x(H.ctaCase)}</a></div>
+<a class="proof" href="#praxis"><strong>7 → 318</strong><span>${x(H.proofText)}</span></a>
 <small>${x(H.region)}</small></div>
 <div class="stage"><svg viewBox="0 0 600 600" aria-hidden="true" fill="none"><circle cx="300" cy="300" r="270" stroke="#d8e1e3" stroke-width="2"/><circle cx="300" cy="300" r="222" stroke="#e3eef0" stroke-width="64"/><circle cx="300" cy="300" r="150" stroke="#f2b08a" stroke-width="2" stroke-dasharray="3 9"/></svg>
 <div class="phone p1"><img fetchpriority="high" src="/assets/home/kernbohr-rechner.webp" width="780" height="1328" alt="${escAttr(H.altCalc[l])}"></div>
@@ -123,6 +125,7 @@ ${body}
 <section class="case" id="praxis"><div class="w"><h2>${x(H.caseH)}</h2>
 <p class="intro">${x(H.caseLead)}</p>
 <ol class="path">${H.steps.map(([h, p]) => `<li><h3>${x(h)}</h3><p>${x(p)}</p></li>`).join('\n')}</ol>${photos}
+<figure class="quote"><blockquote><p>${esc(ctx.tr[l].testimonial_1_text)}</p></blockquote><figcaption><strong>Ion Salcutan</strong> · ${x(H.quoteRole)}</figcaption></figure>
 <div class="foot"><a class="btn sun" href="https://kernbohr-expert.de/" target="_blank" rel="noopener">${x(H.live)}</a><a href="${casePath('kernbohr-expert', l)}">${x(H.full)}</a><p>${x(H.pilot)}</p></div></div></section>
 <section id="leistungen"><div class="w"><h2>${x(H.servicesH)}</h2><p class="lead">${x(H.servicesLead)}</p>
 ${services}</div></section>

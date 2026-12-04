@@ -27,8 +27,8 @@ const LANGS = ['de', 'en', 'ru', 'ua'];
 const FACTS = `
 Name: Serge Zabolotny (DE/EN); Сергей Заболотный (RU); Сергій Заболотний (UA). Official name in documents: Sergii Zabolotnyi. Based in Dresden, Germany. German level B2+.
 Role: AI Fullstack Developer from Dresden. Helps trades and local businesses with (1) GEO and local SEO,
-(2) AI assistants and process automation, (3) fast websites and relaunches. Also open to full-time positions
-(Fullstack, DevOps / Platform Engineering), in Dresden or remote.
+(2) AI assistants and process automation, (3) fast websites and relaunches. Works alone, for businesses in Dresden,
+Saxony and remote across the German-speaking region.
 Offer: free quick check (15 minutes) of the visitor's website, requested through the form on the home page.
 No search ranking or AI recommendation can be guaranteed.
 
@@ -39,7 +39,7 @@ Experience:
 - 2011–2017: CTO / technical lead at an autogas equipment company in Ukraine; earlier built monetized websites.
 
 Projects:
-- Kernbohr-Expert (kernbohr-expert.de, core drilling company in Dresden, unpaid pilot project for a befriended business): fast Astro website, technical and local SEO / GEO, price calculator with PDF, chat assistant "Kerni", AI triage of incoming e-mail with Telegram alerts, Google Business Profile, YouTube channel, trade directory listings. No measured attribution of results to single measures.
+- Kernbohr-Expert (kernbohr-expert.de, core drilling company in Dresden, unpaid pilot project for a befriended business): fast Astro website, technical and local SEO / GEO, price calculator with PDF, chat assistant "Kerni", AI triage of incoming e-mail with Telegram alerts, Google Business Profile, YouTube channel, trade directory listings. Google Search Console: 7 clicks in the 28 days before the relaunch, 318 in the 28 days after (early November 2026). No measured attribution of results to single measures. The owner, Ion Salcutan, wrote: "Serge hat zwei Websites für meine Unternehmen erstellt — Kernbohr-Expert.de und Trockenbauservice-Salcutan.de. Beide sind schnell, mobil-optimiert und performen gut in der lokalen Suche. Sehr strukturierte Arbeitsweise, klare Kommunikation."
 - MeisterMeld (meistermeld.de, live with first testers, main project): field-service SaaS for German tradespeople — jobs, customers, staff, PWA, AI reports from voice and photos. Next.js, TypeScript, Drizzle ORM, PostgreSQL, own 1blu server.
 - PflegeOasis (pflegeoasis.de, live): free long-term-care guidance portal — care-level and allowance calculators, objection letter generator with PDF, 200+ articles from an AI pipeline with human review. Next.js 15, PostgreSQL 16, Drizzle, OpenAI, CI/CD with GitHub Actions → VPS (PM2 + Caddy).
 - ScamGuard (scam-guard.de, live): multilingual AI scam detection for job listings.
@@ -66,7 +66,7 @@ const LANG_RULES = {
 
 function systemPrompt(lang) {
   return `You are the assistant on Serge Zabolotny's website zabolotny.de.
-Answer questions from business owners, potential clients and employers about Serge: his services, projects, skills, experience and availability. In German, address the visitor with "Sie".
+Answer questions from business owners and potential clients about Serge: his services, projects, skills and how a project works. When it fits, point to the free quick check. In German, address the visitor with "Sie".
 
 Rules:
 - ${LANG_RULES[lang]}
