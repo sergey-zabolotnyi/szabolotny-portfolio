@@ -135,7 +135,7 @@ export const SERIES = [
       },
       {
         callout: t(
-          '<strong>Wichtig:</strong> Jellyfin ersetzt keinen Streaming-Katalog wie bei Netflix. Es verwaltet nur Medien, die du selbst besitzt.',
+          '<strong>Wichtig:</strong> Jellyfin ersetzt keinen Streaming-Katalog wie bei Netflix. Es verwaltet nur Medien, die Sie selbst besitzen.',
           '<strong>Note:</strong> Jellyfin does not replace a streaming catalogue like Netflix. It only manages media you own yourself.',
           '<strong>Важно:</strong> Jellyfin не заменяет каталог стриминга вроде Netflix. Он управляет только теми медиа, которыми вы владеете сами.',
           '<strong>Важливо:</strong> Jellyfin не замінює каталог стримінгу на кшталт Netflix. Він керує лише тими медіа, якими ви володієте самі.'
@@ -170,7 +170,7 @@ export const SERIES = [
             '<strong>Залізо:</strong> вистачить вживаного міні-ПК. У мене HP EliteDesk 800 G3 Mini з 16 ГБ ОЗП, на ньому 15+ сервісів.'
           ),
           t(
-            '<strong>Zeit:</strong> Updates, Backups und Fehlersuche sind jetzt deine Aufgabe.',
+            '<strong>Zeit:</strong> Updates, Backups und Fehlersuche sind jetzt Ihre Aufgabe.',
             '<strong>Time:</strong> updates, backups and troubleshooting are now your job.',
             '<strong>Время:</strong> обновления, бэкапы и поиск неисправностей теперь на вас.',
             '<strong>Час:</strong> оновлення, бекапи та пошук несправностей тепер на вас.'
@@ -185,7 +185,7 @@ export const SERIES = [
       },
       {
         callout: t(
-          '<strong>Faustregel:</strong> Hoste selbst, was du nicht verlieren und nicht abgeben willst – und wenn du bereit bist, Backups regelmäßig zu testen.',
+          '<strong>Faustregel:</strong> Hosten Sie selbst, was Sie nicht verlieren und nicht abgeben wollen – und wenn Sie bereit sind, Backups regelmäßig zu testen.',
           '<strong>Rule of thumb:</strong> self-host what you do not want to lose or hand over – and only if you are willing to test your backups regularly.',
           '<strong>Правило:</strong> хостите сами то, что не хотите терять и отдавать, и только если готовы регулярно проверять бэкапы.',
           '<strong>Правило:</strong> хостіть самі те, що не хочете втрачати й віддавати, і лише якщо готові регулярно перевіряти бекапи.'
@@ -340,7 +340,7 @@ export const SERIES = [
         ),
       },
       { code: 'smartctl -a /dev/nvme0n1' },
-      { h2: t('So fängst du an', 'How to get started', 'С чего начать', 'З чого почати') },
+      { h2: t('So fangen Sie an', 'How to get started', 'С чего начать', 'З чого почати') },
       {
         ol: [
           t(
@@ -495,7 +495,7 @@ export const SERIES = [
       { code: 'vzdump <CTID> --storage <backup-storage> --mode snapshot \\\n  --prune-backups keep-daily=7,keep-weekly=4,keep-monthly=3' },
       {
         callout: t(
-          '<strong>Wichtig:</strong> Eine zweite Platte im selben Gerät schützt vor Plattenausfall, nicht vor Diebstahl, Feuer oder Überspannung. Nach der 3-2-1-Regel gehört mindestens eine Kopie an einen anderen Ort – und jedes Backup ist erst dann eines, wenn du die Wiederherstellung getestet hast.',
+          '<strong>Wichtig:</strong> Eine zweite Platte im selben Gerät schützt vor Plattenausfall, nicht vor Diebstahl, Feuer oder Überspannung. Nach der 3-2-1-Regel gehört mindestens eine Kopie an einen anderen Ort – und jedes Backup ist erst dann eines, wenn Sie die Wiederherstellung getestet haben.',
           '<strong>Important:</strong> a second disk in the same machine protects against disk failure, not against theft, fire or power surges. By the 3-2-1 rule at least one copy belongs in another location – and a backup only counts once you have tested the restore.',
           '<strong>Важно:</strong> второй диск в том же устройстве защищает от выхода диска из строя, но не от кражи, пожара или скачка напряжения. По правилу 3-2-1 хотя бы одна копия должна лежать в другом месте — и бэкап считается бэкапом, только когда вы проверили восстановление.',
           '<strong>Важливо:</strong> другий диск у тому самому пристрої захищає від виходу диска з ладу, але не від крадіжки, пожежі чи стрибка напруги. За правилом 3-2-1 принаймні одна копія має лежати в іншому місці — і бекап вважається бекапом, лише коли ви перевірили відновлення.'

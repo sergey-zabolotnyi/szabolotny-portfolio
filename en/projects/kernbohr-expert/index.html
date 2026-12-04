@@ -4,8 +4,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Kernbohr-Expert – website modernisation with a price calculator | Case study</title>
-<meta name="description" content="Case study: modernisation of the Kernbohr-Expert website (Dresden) with a price calculator, the Kerni assistant, FAQ and HowTo markup and llms.txt. Pilot project.">
+<title>Kernbohr-Expert Dresden: website, price calculator, AI assistant | Case study</title>
+<meta name="description" content="Case study from Dresden: Astro website, price calculator with PDF, Kerni chat assistant, AI email triage with Telegram alerts and local visibility.">
 <meta name="author" content="Serge Zabolotny">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://zabolotny.de/en/projects/kernbohr-expert/">
@@ -19,18 +19,16 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://zabolotny.de/en/projects/kernbohr-expert/">
-<meta property="og:title" content="Kernbohr-Expert – website modernisation with a price calculator | Case study">
-<meta property="og:description" content="Case study: modernisation of the Kernbohr-Expert website (Dresden) with a price calculator, the Kerni assistant, FAQ and HowTo markup and llms.txt. Pilot project.">
+<meta property="og:title" content="Kernbohr-Expert Dresden: website, price calculator, AI assistant | Case study">
+<meta property="og:description" content="Case study from Dresden: Astro website, price calculator with PDF, Kerni chat assistant, AI email triage with Telegram alerts and local visibility.">
 <meta property="og:image" content="https://zabolotny.de/assets/og-image.png">
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Kernbohr-Expert – website modernisation with a price calculator | Case study">
-<meta name="twitter:description" content="Case study: modernisation of the Kernbohr-Expert website (Dresden) with a price calculator, the Kerni assistant, FAQ and HowTo markup and llms.txt. Pilot project.">
+<meta name="twitter:title" content="Kernbohr-Expert Dresden: website, price calculator, AI assistant | Case study">
+<meta name="twitter:description" content="Case study from Dresden: Astro website, price calculator with PDF, Kerni chat assistant, AI email triage with Telegram alerts and local visibility.">
 <meta name="twitter:image" content="https://zabolotny.de/assets/og-image.png">
 <link rel="alternate" type="application/rss+xml" title="Self-hosting, homelab and DevOps – notes from practice" href="/en/feed.xml">
-<meta name="theme-color" content="#0047AB">
-<link rel="preload" href="/assets/fonts/syne-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/assets/fonts/dm-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<meta name="theme-color" content="#1646c0">
 <link rel="stylesheet" href="/css/fonts.css">
 <link rel="stylesheet" href="/css/page.css">
 <script type="application/ld+json">
@@ -66,7 +64,7 @@
       "@type": "ListItem",
       "position": 2,
       "name": "Projects",
-      "item": "https://zabolotny.de/en/#featured-cases"
+      "item": "https://zabolotny.de/en/projects/"
     },
     {
       "@type": "ListItem",
@@ -83,25 +81,26 @@
 <header class="topbar">
   <a href="/en/">← zabolotny.de</a>
   <nav aria-label="Navigation">
-    <a href="/en/#featured-cases">Projects</a>
+    <a href="/en/projects/">Projects</a>
     <a href="/en/services/">Services</a>
     <a href="/en/notes/">Notes</a>
-    <a href="/en/#contact">Contact</a>
+    <a href="/en/about/">About</a>
+    <a href="/en/#check">Contact</a>
   </nav>
   <div class="lang-switch" role="group" aria-label="Language"><a class="lang-btn" href="/projekte/kernbohr-expert/" hreflang="de"><svg class="flag" viewBox="0 0 18 13" aria-hidden="true"><rect width="18" height="4.33" fill="#000"/><rect width="18" height="4.33" y="4.33" fill="#D00"/><rect width="18" height="4.34" y="8.66" fill="#FFCE00"/></svg>DE</a><a class="lang-btn active" href="/en/projects/kernbohr-expert/" hreflang="en" aria-current="true"><svg class="flag" viewBox="0 0 18 13" aria-hidden="true"><rect width="18" height="13" fill="#012169"/><path d="M0,0 L18,13 M18,0 L0,13" stroke="#fff" stroke-width="2.6"/><path d="M0,0 L18,13 M18,0 L0,13" stroke="#C8102E" stroke-width="1.6"/><path d="M9,0 V13 M0,6.5 H18" stroke="#fff" stroke-width="4.3"/><path d="M9,0 V13 M0,6.5 H18" stroke="#C8102E" stroke-width="2.6"/></svg>EN</a><a class="lang-btn" href="/ru/projects/kernbohr-expert/" hreflang="ru"><svg class="flag" viewBox="0 0 18 13" aria-hidden="true"><rect width="18" height="4.33" fill="#fff"/><rect width="18" height="4.33" y="4.33" fill="#0039A6"/><rect width="18" height="4.34" y="8.66" fill="#D52B1E"/></svg>RU</a><a class="lang-btn" href="/ua/projects/kernbohr-expert/" hreflang="uk"><svg class="flag" viewBox="0 0 18 13" aria-hidden="true"><rect width="18" height="6.5" fill="#005BBB"/><rect width="18" height="6.5" y="6.5" fill="#FFD500"/></svg>UA</a></div>
 </header>
 <main class="wrap">
-<p class="crumbs"><a href="/en/">Home</a> / <a href="/en/#featured-cases">Projects</a> / Kernbohr-Expert</p>
+<p class="crumbs"><a href="/en/">Home</a> / <a href="/en/projects/">Projects</a> / Kernbohr-Expert</p>
 <p class="kicker">Case study · Website modernisation · Trades</p>
-<h1>Kernbohr-Expert: website modernisation with a price calculator and AI readiness</h1>
-<p class="lead">The website of a core-drilling company in Dresden gained a price calculator, the Kerni assistant and a structure that search engines and AI assistants can read well.</p>
+<h1>Kernbohr-Expert Dresden: from the price question to the enquiry</h1>
+<p class="lead">A Dresden core-drilling company got a fast website, a price calculator, the Kerni AI assistant and automatic email triage.</p>
 <dl class="facts">
   <div><dt>Role</dt><dd>Implementation of the modernisation (pilot project for a friend’s company)</dd></div>
   <div><dt>Status</dt><dd>Live</dd></div>
-  <div><dt>Scope</dt><dd>Price calculator with PDF quote, Kerni assistant, FAQ with 6 questions, HowTo guide, llms.txt and ai.txt</dd></div>
+  <div><dt>Scope</dt><dd>Astro website, price calculator with PDF, Kerni AI assistant, email triage with Telegram alerts, Google Business Profile, YouTube channel, trade directories</dd></div>
   <div><dt>Measurement</dt><dd>AEO &amp; GEO Readiness Report (websiteaeogeochecker.com) of 10 Nov 2026: 93 out of 100 points</dd></div>
 </dl>
-<ul class="tags"><li>Website-Modernisierung</li><li>Preisrechner</li><li>Assistent Kerni</li><li>FAQ- &amp; HowTo-Markup</li><li>llms.txt</li><li>Lighthouse</li><li>Lokale SEO</li></ul>
+<ul class="tags"><li>Astro</li><li>Website-Modernisierung</li><li>Preisrechner</li><li>KI-Assistent</li><li>Telegram</li><li>FAQ- &amp; HowTo-Markup</li><li>llms.txt</li><li>Lighthouse</li><li>Lokale SEO</li></ul>
 <h2>The company</h2>
 <p>Kernbohr-Expert is a Dresden company for core drilling and wall openings in concrete, reinforced concrete and masonry, with diameters from 14 to 500 mm and depths up to 2 m. Before a job, the question is usually the price – that is where the modernisation starts.</p>
 <h2>The price calculator</h2>
@@ -114,8 +113,14 @@
   <li>Extras: water vacuum and scaffolding, each per day</li>
 </ul>
 <p>The result is a non-binding gross indicative price with a visible calculation. From there the visitor can enquire directly by WhatsApp or email, or download a PDF quote. The PDF is created in the browser; no data is transmitted. The basis is the 2026 price list; reinforcing steel from 1.5 cm and waiting time are charged separately.</p>
-<h2>The Kerni assistant</h2>
-<p>At the end of the page, “Kerni fragen” (ask Kerni) offers three direct routes: call, write by WhatsApp or jump to the quote in the calculator.</p>
+<h2>The Kerni AI assistant</h2>
+<p>Kerni is a chat assistant on the Kernbohr-Expert website. It answers questions about core drilling, prices and procedure, outside business hours too, and takes enquiries only with consent. Binding quotes still come from the company.</p>
+<h2>Sorting email, missing nothing</h2>
+<p>Callback requests arrive by email. An AI sorts the company inbox and reports only customer enquiries and important messages via Telegram. Spam, SEO offers and newsletters stay in the inbox.</p>
+<h2>Local visibility</h2>
+<p>Beyond the website, a Google Business Profile, a YouTube channel and listings in Gelbe Seiten and other trade directories were added.</p>
+<h2>Feedback from the owner</h2>
+<p>According to the owner (December 2026), he particularly likes the calculator, the assistant and the email triage. He reports first customer responses, including a request to take part in a tender, and growing visitor numbers. How much each measure contributed has not been measured.</p>
 <h2>Structure for search engines and AI assistants</h2>
 <ul>
   <li><strong>FAQ section with 6 questions</strong> including FAQPage markup, plus a <strong>HowTo guide</strong> with HowTo markup</li>
@@ -147,10 +152,10 @@
   </a>
 </div>
 <section class="cta">
-  <h2>See more or talk</h2>
-  <p>I am looking for a permanent position as a fullstack / AI developer with a DevOps focus and am open to suitable projects.</p>
+  <h2>Something similar for your business?</h2>
+  <p>Send me your website for a free quick check.</p>
   <a class="btn primary" href="https://kernbohr-expert.de/" target="_blank" rel="noopener noreferrer">View Kernbohr-Expert live ↗</a>
-  <a class="btn" href="/en/#contact">Get in touch</a>
+  <a class="btn" href="/en/#check">Get in touch</a>
 </section>
 </main>
 <footer>

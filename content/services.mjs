@@ -3,34 +3,29 @@ const t = (de, en, ru, ua) => ({ de, en, ru, ua });
 
 export const SERVICES = {
   slugs: { de: '/leistungen/', en: '/en/services/', ru: '/ru/services/', ua: '/ua/services/' },
-  date: '2026-10-28',
-  title: t(
-    'Leistungen: KI-Prototypen, Automatisierung und Web-Produkte | Serge Zabolotny',
-    'Services: AI prototypes, automation and web products | Serge Zabolotny',
-    'Услуги: ИИ-прототипы, автоматизация и веб-продукты | Сергей Заболотный',
-    'Послуги: ШІ-прототипи, автоматизація та веб-продукти | Сергій Заболотний'
-  ),
-  description: t(
-    'Leistungen von Serge Zabolotny aus Dresden: KI-Prototypen und MVPs, KI-Integration mit menschlicher Kontrolle, Web-Produkte mit Backend und Server mit CI/CD. Belegt durch eigene Produkte wie MeisterMeld und PflegeOasis.',
-    'Services by Serge Zabolotny from Dresden: AI prototypes and MVPs, AI integration with human oversight, web products with backend, and servers with CI/CD. Backed by own products such as MeisterMeld and PflegeOasis.',
-    'Услуги Сергея Заболотного из Дрездена: ИИ-прототипы и MVP, интеграция ИИ с контролем человека, веб-продукты с бэкендом и серверы с CI/CD. Подтверждено собственными продуктами MeisterMeld и PflegeOasis.',
-    'Послуги Сергія Заболотного з Дрездена: ШІ-прототипи та MVP, інтеграція ШІ з контролем людини, веб-продукти з бекендом і сервери з CI/CD. Підтверджено власними продуктами MeisterMeld та PflegeOasis.'
-  ),
+  date: '2026-12-04',
+  title: t('Leistungen: GEO, lokales SEO, KI-Assistenten, Websites | Dresden', 'Services: GEO, local SEO, AI assistants, websites | Dresden', 'Услуги: GEO, локальное SEO, ИИ-ассистенты, сайты | Дрезден', 'Послуги: GEO, локальне SEO, ШІ-асистенти, сайти | Дрезден'),
+  description: t('GEO und lokales SEO, KI-Assistenten, Automatisierung und schnelle Websites für Handwerk und lokale Betriebe in Dresden und Sachsen.', 'GEO and local SEO, AI assistants, automation and fast websites for trades and local businesses in Dresden and Saxony.', 'GEO и локальное SEO, ИИ-ассистенты, автоматизация и быстрые сайты для ремесленников и местных компаний в Дрездене и Саксонии.', 'GEO та локальне SEO, ШІ-асистенти, автоматизація та швидкі сайти для ремісників і місцевих компаній у Дрездені та Саксонії.'),
   kicker: t('Leistungen · Zusammenarbeit', 'Services · Working together', 'Услуги · Сотрудничество', 'Послуги · Співпраця'),
-  h1: t(
-    'Leistungen: von der Idee zum laufenden KI- und Web-Produkt',
-    'Services: from an idea to a running AI and web product',
-    'Услуги: от идеи до работающего ИИ- и веб-продукта',
-    'Послуги: від ідеї до працюючого ШІ- та веб-продукту'
-  ),
-  lead: t(
-    'Ich baue KI- und Web-Produkte von der Idee bis zum Betrieb: UX, Frontend, Backend, Datenbank, Deployment. Alles hier ist durch eigene Produkte und Notizen auf dieser Website belegt, nicht durch Versprechen.',
-    'I build AI and web products from idea to operation: UX, frontend, backend, database, deployment. Everything here is backed by my own products and notes on this site, not by promises.',
-    'Я делаю ИИ- и веб-продукты от идеи до эксплуатации: UX, фронтенд, бэкенд, база данных, деплой. Всё здесь подтверждено моими продуктами и заметками на этом сайте, а не обещаниями.',
-    'Я роблю ШІ- та веб-продукти від ідеї до експлуатації: UX, фронтенд, бекенд, база даних, деплой. Усе тут підтверджено моїми продуктами та нотатками на цьому сайті, а не обіцянками.'
-  ),
-  packagesH: t('Fünf Leistungen', 'Five services', 'Пять направлений', 'П’ять напрямків'),
+  h1: t('Leistungen für Handwerk und lokale Betriebe', 'Services for trades and local businesses', 'Услуги для ремесленников и местных компаний', 'Послуги для ремісників і місцевих компаній'),
+  lead: t('Ich helfe Betrieben, bei Google und in KI-Suchen verständlich aufzutreten, wiederkehrende Fragen zu automatisieren und mit einer schnellen Website Anfragen zu erhalten.', 'I help businesses present themselves clearly on Google and in AI search, automate repeat questions and receive enquiries through a fast website.', 'Помогаю компаниям быть понятными для Google и ИИ-поиска, автоматизировать повторяющиеся вопросы и получать заявки через быстрый сайт.', 'Допомагаю компаніям бути зрозумілими для Google та ШІ-пошуку, автоматизувати повторювані запитання й отримувати заявки через швидкий сайт.'),
+  packagesH: t('Sechs Leistungen', 'Six services', 'Шесть направлений', 'Шість напрямків'),
   packages: [
+    {
+      title: t('GEO und lokales SEO', 'GEO and local SEO', 'GEO и локальное SEO', 'GEO та локальне SEO'),
+      text: t('Strukturierte Daten, verständliche Seiten zu Leistungen und Orten, llms.txt, Google-Unternehmensprofil und Branchenverzeichnisse. Mit festen Testfragen wird dokumentiert, was sich ändert. Platzierungen oder Empfehlungen sind nicht garantierbar.', 'Structured data, clear pages on services and locations, llms.txt, Google Business Profile and trade directories. Fixed test questions document what changes. Rankings or recommendations cannot be guaranteed.', 'Структурированные данные, понятные страницы об услугах и городах, llms.txt, карточка Google и отраслевые каталоги. Изменения фиксируются по постоянному набору запросов. Позиции и рекомендации гарантировать нельзя.', 'Структуровані дані, зрозумілі сторінки про послуги та міста, llms.txt, картка Google і галузеві каталоги. Зміни фіксуються за сталим набором запитів. Позиції та рекомендації гарантувати неможливо.'),
+      proof: t('Beleg: <a href="{{path:kernbohr-expert}}">Kernbohr-Expert</a>, ein unentgeltliches Pilotprojekt in Dresden.', 'Proof: <a href="{{path:kernbohr-expert}}">Kernbohr-Expert</a>, an unpaid pilot project in Dresden.', 'Подтверждение: <a href="{{path:kernbohr-expert}}">Kernbohr-Expert</a>, бесплатный пилотный проект в Дрездене.', 'Підтвердження: <a href="{{path:kernbohr-expert}}">Kernbohr-Expert</a>, безкоштовний пілотний проєкт у Дрездені.'),
+    },
+    {
+      title: t('KI-Assistenten und Prozess-Automatisierung', 'AI assistants and process automation', 'ИИ-ассистенты и автоматизация процессов', 'ШІ-асистенти та автоматизація процесів'),
+      text: t('Chat-Assistent mit Ihrem Firmenwissen, Richtpreis-Rechner mit PDF, Sortierung eingehender E-Mails und Hinweise per Telegram.', 'A chat assistant with your company knowledge, a price calculator with PDF, triage of incoming email and Telegram alerts.', 'Чат-ассистент со знаниями о вашей фирме, калькулятор цены с PDF, разбор входящей почты и уведомления в Telegram.', 'Чат-асистент зі знаннями про вашу фірму, калькулятор ціни з PDF, розбір вхідної пошти та сповіщення в Telegram.'),
+      proof: t('Beleg: <a href="{{path:kernbohr-expert}}">Kernbohr-Expert</a>, ein unentgeltliches Pilotprojekt in Dresden.', 'Proof: <a href="{{path:kernbohr-expert}}">Kernbohr-Expert</a>, an unpaid pilot project in Dresden.', 'Подтверждение: <a href="{{path:kernbohr-expert}}">Kernbohr-Expert</a>, бесплатный пилотный проект в Дрездене.', 'Підтвердження: <a href="{{path:kernbohr-expert}}">Kernbohr-Expert</a>, безкоштовний пілотний проєкт у Дрездені.'),
+    },
+    {
+      title: t('Schnelle Websites und Relaunch', 'Fast websites and relaunch', 'Быстрые сайты и перезапуск', 'Швидкі сайти та перезапуск'),
+      text: t('Neubau oder Modernisierung: schnelle Ladezeit auf dem Handy, klare Wege zu Anruf, WhatsApp oder Formular und eine saubere Seitenstruktur.', 'New build or modernisation: fast loading on phones, clear routes to call, WhatsApp or form and a clean page structure.', 'Новый сайт или модернизация: быстрая загрузка на телефоне, понятный путь к звонку, WhatsApp или форме и чистая структура.', 'Новий сайт або модернізація: швидке завантаження на телефоні, зрозумілий шлях до дзвінка, WhatsApp чи форми та чиста структура.'),
+      proof: t('Beleg: <a href="{{path:kernbohr-expert}}">Kernbohr-Expert</a>, ein unentgeltliches Pilotprojekt in Dresden.', 'Proof: <a href="{{path:kernbohr-expert}}">Kernbohr-Expert</a>, an unpaid pilot project in Dresden.', 'Подтверждение: <a href="{{path:kernbohr-expert}}">Kernbohr-Expert</a>, бесплатный пилотный проект в Дрездене.', 'Підтвердження: <a href="{{path:kernbohr-expert}}">Kernbohr-Expert</a>, безкоштовний пілотний проєкт у Дрездені.'),
+    },
     {
       title: t('KI-Prototyp und MVP', 'AI prototype and MVP', 'ИИ-прототип и MVP', 'ШІ-прототип і MVP'),
       text: t(
@@ -62,21 +57,6 @@ export const SERVICES = {
       ),
     },
     {
-      title: t('Web-Produkt mit Backend und SEO', 'Web product with backend and SEO', 'Веб-продукт с бэкендом и SEO', 'Веб-продукт із бекендом і SEO'),
-      text: t(
-        'Landingpages, UX-Abläufe, Datenbank und Backend, lokale Suchmaschinenoptimierung, Zahlungslogik und ein sinnvoll geschnittener MVP-Umfang aus einer Hand.',
-        'Landing pages, UX flows, database and backend, local search engine optimisation, payment logic and a sensibly cut MVP scope from one pair of hands.',
-        'Лендинги, UX-сценарии, база данных и бэкенд, локальное SEO, платёжная логика и разумно очерченный объём MVP — из одних рук.',
-        'Лендинги, UX-сценарії, база даних і бекенд, локальне SEO, платіжна логіка та розумно окреслений обсяг MVP — з одних рук.'
-      ),
-      proof: t(
-        'Beleg: diese Website mit <a href="{{path:ci-cd-nextjs-vps}}">automatischem Deployment</a> und die Produkte <a href="{{path:meistermeld}}">MeisterMeld</a> und <a href="{{path:pflegeoasis}}">PflegeOasis</a>.',
-        'Proof: this website with <a href="{{path:ci-cd-nextjs-vps}}">automatic deployment</a> and the products <a href="{{path:meistermeld}}">MeisterMeld</a> and <a href="{{path:pflegeoasis}}">PflegeOasis</a>.',
-        'Подтверждение: этот сайт с <a href="{{path:ci-cd-nextjs-vps}}">автоматическим деплоем</a> и продукты <a href="{{path:meistermeld}}">MeisterMeld</a> и <a href="{{path:pflegeoasis}}">PflegeOasis</a>.',
-        'Підтвердження: цей сайт з <a href="{{path:ci-cd-nextjs-vps}}">автоматичним деплоєм</a> і продукти <a href="{{path:meistermeld}}">MeisterMeld</a> та <a href="{{path:pflegeoasis}}">PflegeOasis</a>.'
-      ),
-    },
-    {
       title: t('Server, Deployment und Betrieb', 'Servers, deployment and operations', 'Серверы, деплой и эксплуатация', 'Сервери, деплой та експлуатація'),
       text: t(
         'Eigener Server oder VPS mit CI/CD, sicherem Zugriff und Backups, deren Wiederherstellung getestet ist. Wer nicht alles in die Cloud großer Anbieter legen will, findet hier einen praktischen Weg.',
@@ -91,25 +71,10 @@ export const SERVICES = {
         'Підтвердження: <a href="{{path:homeserver-statt-cloud}}">вихід із хмари</a>, <a href="{{path:zero-trust-homelab}}">Zero Trust для homelab</a> і <a href="{{path:backup-3-2-1-restore-test-homelab}}">бекап за 3-2-1</a>.'
       ),
     },
-    {
-      title: t('Website-Modernisierung', 'Website modernisation', 'Модернизация сайта', 'Модернізація сайту'),
-      text: t(
-        'Bestehende Websites kleiner Betriebe aufwerten: Preisrechner oder Anfrage-Weg, schnelle Ladezeit und eine saubere Struktur für Suchmaschinen und KI-Assistenten (FAQ- und HowTo-Markup, llms.txt). Ich messe vorher und nachher und zeige beides.',
-        'Upgrading the existing websites of small businesses: a price calculator or enquiry route, fast loading and a clean structure for search engines and AI assistants (FAQ and HowTo markup, llms.txt). I measure before and after and show both.',
-        'Улучшение существующих сайтов малых компаний: калькулятор цены или путь для заявки, быстрая загрузка и чистая структура для поисковиков и ИИ-ассистентов (разметка FAQ и HowTo, llms.txt). Я измеряю до и после и показываю оба результата.',
-        'Покращення наявних сайтів малих компаній: калькулятор ціни або шлях для заявки, швидке завантаження й чиста структура для пошуковиків і ШІ-асистентів (розмітка FAQ і HowTo, llms.txt). Я вимірюю до і після та показую обидва результати.'
-      ),
-      proof: t(
-        'Beleg: <a href="{{path:kernbohr-expert}}">Kernbohr-Expert</a>, ein Pilotprojekt für einen Dresdner Betrieb.',
-        'Proof: <a href="{{path:kernbohr-expert}}">Kernbohr-Expert</a>, a pilot project for a Dresden company.',
-        'Подтверждение: <a href="{{path:kernbohr-expert}}">Kernbohr-Expert</a>, пилотный проект для дрезденской компании.',
-        'Підтвердження: <a href="{{path:kernbohr-expert}}">Kernbohr-Expert</a>, пілотний проєкт для дрезденської компанії.'
-      ),
-    },
   ],
   processH: t('So läuft die Zusammenarbeit', 'How working together goes', 'Как проходит работа', 'Як проходить робота'),
   process: [
-    t('<strong>Erstgespräch (30 Minuten):</strong> Ziel, Nutzer, Rahmen. Einen Termin können Sie direkt auf der Startseite buchen.', '<strong>First call (30 minutes):</strong> goal, users, constraints. You can book a slot directly on the home page.', '<strong>Первый разговор (30 минут):</strong> цель, пользователи, рамки. Время можно выбрать прямо на главной странице.', '<strong>Перша розмова (30 хвилин):</strong> мета, користувачі, рамки. Час можна обрати просто на головній сторінці.'),
+    t('<strong>Kurz-Check (15 Minuten):</strong> Sie schicken Ihre Website, ich zeige, was auffällt. Kostenlos und unverbindlich.', '<strong>Quick check (15 minutes):</strong> you send your website, I show what stands out. Free and without obligation.', '<strong>Экспресс-аудит (15 минут):</strong> вы присылаете сайт, я показываю, что бросается в глаза. Бесплатно и без обязательств.', '<strong>Експрес-аудит (15 хвилин):</strong> ви надсилаєте сайт, я показую, що впадає в очі. Безкоштовно та без зобов’язань.'),
     t('<strong>Umfang festlegen:</strong> Was gehört in die erste Version, was bewusst nicht? Schriftlich und knapp.', '<strong>Fix the scope:</strong> what goes into the first version and what deliberately does not? In writing and short.', '<strong>Определить объём:</strong> что входит в первую версию, а что сознательно нет? Письменно и кратко.', '<strong>Визначити обсяг:</strong> що входить у першу версію, а що свідомо ні? Письмово й коротко.'),
     t('<strong>Prototyp bauen und zeigen:</strong> in kurzen Schritten, damit Sie früh sehen, ob die Richtung stimmt.', '<strong>Build and show a prototype:</strong> in short steps, so you see early whether the direction is right.', '<strong>Собрать и показать прототип:</strong> короткими шагами, чтобы вы рано увидели, верно ли направление.', '<strong>Зібрати й показати прототип:</strong> короткими кроками, щоб ви рано побачили, чи правильний напрямок.'),
     t('<strong>Live schalten und betreiben:</strong> Deployment, Backups, Überwachung; auf Wunsch mit Dokumentation der Abläufe.', '<strong>Go live and operate:</strong> deployment, backups, monitoring; documentation of the processes on request.', '<strong>Запуск и эксплуатация:</strong> деплой, бэкапы, мониторинг; по желанию с документацией процессов.', '<strong>Запуск і експлуатація:</strong> деплой, бекапи, моніторинг; за бажанням із документацією процесів.'),
@@ -127,7 +92,7 @@ export const SERVICES = {
     'Дополнительно я ищу постоянную работу в ИТ, лучше всего подходят DevOps и Platform Engineering. Путь, пробелы и подтверждения собраны в заметке <a href="{{path:quereinstieg-devops-deutschland}}">Переход в DevOps в Германии</a>; резюме доступно в виде <a href="/resume-en.pdf">PDF (на английском)</a>.',
     'Додатково я шукаю постійну роботу в ІТ, найкраще підходять DevOps і Platform Engineering. Шлях, прогалини й підтвердження зібрано в нотатці <a href="{{path:quereinstieg-devops-deutschland}}">Перехід у DevOps у Німеччині</a>; резюме доступне як <a href="/resume-en.pdf">PDF (англійською)</a>.'
   ),
-  ctaH: t('Projekt besprechen', 'Discuss a project', 'Обсудить проект', 'Обговорити проєкт'),
-  ctaP: t('Schreiben Sie mir kurz, worum es geht, oder buchen Sie ein 30-Minuten-Gespräch.', 'Send me a short note on what it is about, or book a 30-minute call.', 'Коротко напишите, о чём речь, или запишитесь на 30-минутный разговор.', 'Коротко напишіть, про що йдеться, або запишіться на 30-хвилинну розмову.'),
-  ctaBtn: t('Kontakt und Termin', 'Contact and booking', 'Контакт и запись', 'Контакт і запис'),
+  ctaH: t('Kostenlosen Kurz-Check anfragen', 'Request a free quick check', 'Запросить бесплатный экспресс-аудит', 'Замовити безкоштовний експрес-аудит'),
+  ctaP: t('Schicken Sie mir Ihre Website und kurz, was Sie verbessern möchten.', 'Send me your website and briefly what you would like to improve.', 'Пришлите адрес сайта и коротко, что хотите улучшить.', 'Надішліть адресу сайту й коротко, що хочете покращити.'),
+  ctaBtn: t('Zum Kurz-Check', 'To the quick check', 'К экспресс-аудиту', 'До експрес-аудиту'),
 };

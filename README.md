@@ -1,20 +1,24 @@
 # zabolotny.de
 
-Personal portfolio of Serge Zabolotny — static HTML/CSS/JS, deployed on Vercel.
+Website of Serge Zabolotny (GEO, local SEO, AI automation, Dresden). Static HTML/CSS/JS, deployed on Vercel.
 
-## Languages
+## Pages and languages
 
-- `index.html` — German source page (`/`). Edit markup here.
-- `js/i18n.js` — texts for DE / EN / RU / UA (`translations` object).
-- `en/`, `ru/`, `ua/` — **generated** pages. Do not edit by hand.
+German at the root, English `/en/`, Russian `/ru/`, Ukrainian `/ua/`. Files marked `GENERATED` are not edited by hand.
 
-After changing `index.html` or `js/i18n.js`, regenerate and commit:
+| Pages | Source | Generator |
+|---|---|---|
+| Home, `/projekte/` | `content/home.mjs`, `scripts/home.mjs`, `css/home.css`, `js/home.js` | `build-pages.mjs` |
+| Cases, notes, services, feeds, sitemap block | `content/*.mjs` | `build-pages.mjs` |
+| About (`/ueber-mich/`, `/{en,ru,ua}/about/`) | `ueber-mich/index.html`, `js/i18n.js` | `build-i18n.mjs` |
+
+After changing a source, regenerate and commit:
 
 ```bash
-node scripts/build-i18n.mjs
+node scripts/build-i18n.mjs && node scripts/build-pages.mjs
 ```
 
-A GitHub Action (`.github/workflows/i18n-check.yml`) fails if the generated pages are out of date.
+`llms.txt` is maintained by hand. A GitHub Action (`.github/workflows/i18n-check.yml`) fails if generated pages are out of date.
 
 ## AI chat (Cloudflare Worker)
 

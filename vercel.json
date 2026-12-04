@@ -44,6 +44,8 @@
     }
   ],
   "redirects": [
+    { "source": "/blog", "destination": "/notizen/", "permanent": false },
+    { "source": "/blog/", "destination": "/notizen/", "permanent": false },
     {
       "source": "/notizen/weg-von-macos/",
       "destination": "/notizen/macos-verlassen-imac-2013/",

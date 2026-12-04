@@ -417,35 +417,15 @@ export const CASES = [
   // ───────────────────────────────────────────────────────── Kernbohr-Expert
   {
     slug: 'kernbohr-expert',
-    tags: ['Website-Modernisierung', 'Preisrechner', 'Assistent Kerni', 'FAQ- & HowTo-Markup', 'llms.txt', 'Lighthouse', 'Lokale SEO'],
+    tags: ['Astro', 'Website-Modernisierung', 'Preisrechner', 'KI-Assistent', 'Telegram', 'FAQ- & HowTo-Markup', 'llms.txt', 'Lighthouse', 'Lokale SEO'],
     liveUrl: 'https://kernbohr-expert.de/',
     liveLabel: t('Kernbohr-Expert live ansehen', 'View Kernbohr-Expert live', 'Открыть Kernbohr-Expert', 'Відкрити Kernbohr-Expert'),
     related: ['pflegeoasis', 'meistermeld'],
-    title: t(
-      'Kernbohr-Expert – Website-Modernisierung mit Richtpreis-Rechner | Case Study',
-      'Kernbohr-Expert – website modernisation with a price calculator | Case study',
-      'Kernbohr-Expert — модернизация сайта с калькулятором цены | Кейс',
-      'Kernbohr-Expert — модернізація сайту з калькулятором ціни | Кейс'
-    ),
-    description: t(
-      'Case Study: Modernisierung der Website von Kernbohr-Expert (Dresden) mit Richtpreis-Rechner, Assistent Kerni, FAQ- und HowTo-Markup und llms.txt. Pilotprojekt.',
-      'Case study: modernisation of the Kernbohr-Expert website (Dresden) with a price calculator, the Kerni assistant, FAQ and HowTo markup and llms.txt. Pilot project.',
-      'Кейс: модернизация сайта Kernbohr-Expert (Дрезден) — калькулятор ориентировочной цены, помощник Kerni, разметка FAQ и HowTo, llms.txt. Пилотный проект.',
-      'Кейс: модернізація сайту Kernbohr-Expert (Дрезден) — калькулятор орієнтовної ціни, помічник Kerni, розмітка FAQ і HowTo, llms.txt. Пілотний проєкт.'
-    ),
+    title: t('Kernbohr-Expert Dresden: Website, Preisrechner, KI-Assistent | Case Study', 'Kernbohr-Expert Dresden: website, price calculator, AI assistant | Case study', 'Kernbohr-Expert, Дрезден: сайт, калькулятор цены, ИИ-ассистент | Кейс', 'Kernbohr-Expert, Дрезден: сайт, калькулятор ціни, ШІ-асистент | Кейс'),
+    description: t('Case Study aus Dresden: Astro-Website, Richtpreis-Rechner mit PDF, Chat-Assistent Kerni, KI-Sortierung der E-Mails mit Telegram-Hinweis und lokale Sichtbarkeit.', 'Case study from Dresden: Astro website, price calculator with PDF, Kerni chat assistant, AI email triage with Telegram alerts and local visibility.', 'Кейс из Дрездена: сайт на Astro, калькулятор цены с PDF, чат-ассистент Kerni, ИИ-разбор почты с уведомлениями в Telegram и локальная видимость.', 'Кейс із Дрездена: сайт на Astro, калькулятор ціни з PDF, чат-асистент Kerni, ШІ-розбір пошти зі сповіщеннями в Telegram і локальна видимість.'),
     kicker: t('Case Study · Website-Modernisierung · Handwerk', 'Case study · Website modernisation · Trades', 'Кейс · Модернизация сайта · Ремесло', 'Кейс · Модернізація сайту · Ремесло'),
-    h1: t(
-      'Kernbohr-Expert: Website-Modernisierung mit Richtpreis-Rechner und KI-Readiness',
-      'Kernbohr-Expert: website modernisation with a price calculator and AI readiness',
-      'Kernbohr-Expert: модернизация сайта с калькулятором цены и готовностью к ИИ-поиску',
-      'Kernbohr-Expert: модернізація сайту з калькулятором ціни та готовністю до ШІ-пошуку'
-    ),
-    lead: t(
-      'Die Website eines Dresdner Kernbohr-Betriebs bekam einen Richtpreis-Rechner, den Assistenten Kerni und eine Struktur, die Suchmaschinen und KI-Assistenten gut lesen können.',
-      'The website of a core-drilling company in Dresden gained a price calculator, the Kerni assistant and a structure that search engines and AI assistants can read well.',
-      'Сайт дрезденской компании по алмазному бурению получил калькулятор ориентировочной цены, помощника Kerni и структуру, которую хорошо читают поисковики и ИИ-ассистенты.',
-      'Сайт дрезденської компанії з алмазного буріння отримав калькулятор орієнтовної ціни, помічника Kerni та структуру, яку добре читають пошуковики й ШІ-асистенти.'
-    ),
+    h1: t('Kernbohr-Expert Dresden: von der Preisfrage zur Anfrage', 'Kernbohr-Expert Dresden: from the price question to the enquiry', 'Kernbohr-Expert, Дрезден: от вопроса о цене к заявке', 'Kernbohr-Expert, Дрезден: від запитання про ціну до заявки'),
+    lead: t('Für einen Dresdner Kernbohr-Betrieb entstanden eine schnelle Website, ein Richtpreis-Rechner, der KI-Assistent Kerni und eine automatische Sortierung der E-Mails.', 'A Dresden core-drilling company got a fast website, a price calculator, the Kerni AI assistant and automatic email triage.', 'Для дрезденской компании по алмазному бурению сделаны быстрый сайт, калькулятор цены, ИИ-ассистент Kerni и автоматический разбор почты.', 'Для дрезденської компанії з алмазного буріння зроблено швидкий сайт, калькулятор ціни, ШІ-асистента Kerni та автоматичний розбір пошти.'),
     facts: [
       [
         t('Rolle', 'Role', 'Роль', 'Роль'),
@@ -459,12 +439,7 @@ export const CASES = [
       [t('Status', 'Status', 'Статус', 'Статус'), t('Live', 'Live', 'Запущен', 'Запущено')],
       [
         t('Umfang', 'Scope', 'Масштаб', 'Масштаб'),
-        t(
-          'Richtpreis-Rechner mit PDF-Angebot, Assistent Kerni, FAQ mit 6 Fragen, HowTo-Anleitung, llms.txt und ai.txt',
-          'Price calculator with PDF quote, Kerni assistant, FAQ with 6 questions, HowTo guide, llms.txt and ai.txt',
-          'Калькулятор ориентировочной цены с PDF-предложением, помощник Kerni, FAQ из 6 вопросов, инструкция HowTo, llms.txt и ai.txt',
-          'Калькулятор орієнтовної ціни з PDF-пропозицією, помічник Kerni, FAQ із 6 питань, інструкція HowTo, llms.txt і ai.txt'
-        ),
+        t('Astro-Website, Richtpreis-Rechner mit PDF, KI-Assistent Kerni, E-Mail-Sortierung mit Telegram-Hinweis, Google-Unternehmensprofil, YouTube-Kanal, Branchenverzeichnisse', 'Astro website, price calculator with PDF, Kerni AI assistant, email triage with Telegram alerts, Google Business Profile, YouTube channel, trade directories', 'Сайт на Astro, калькулятор цены с PDF, ИИ-ассистент Kerni, разбор почты с уведомлениями в Telegram, карточка Google, YouTube-канал, отраслевые каталоги', 'Сайт на Astro, калькулятор ціни з PDF, ШІ-асистент Kerni, розбір пошти зі сповіщеннями в Telegram, картка Google, YouTube-канал, галузеві каталоги'),
       ],
       [
         t('Messung', 'Measurement', 'Измерение', 'Вимірювання'),
@@ -525,15 +500,14 @@ export const CASES = [
           'Результат — необов’язкова орієнтовна ціна брутто з видимим розрахунком. Звідси відвідувач може одразу написати у WhatsApp чи на e-mail або завантажити PDF-пропозицію. PDF створюється в браузері, дані при цьому не передаються. Основа — прайс-лист 2026 року; арматурна сталь від 1,5 см і час очікування рахуються окремо.'
         ),
       },
-      { h2: t('Assistent Kerni', 'The Kerni assistant', 'Помощник Kerni', 'Помічник Kerni') },
-      {
-        p: t(
-          'Am Seitenende bietet „Kerni fragen“ drei direkte Wege: anrufen, per WhatsApp schreiben oder zum Angebot im Rechner springen.',
-          'At the end of the page, “Kerni fragen” (ask Kerni) offers three direct routes: call, write by WhatsApp or jump to the quote in the calculator.',
-          'В конце страницы блок «Kerni fragen» (спросить Kerni) предлагает три прямых пути: позвонить, написать в WhatsApp или перейти к предложению в калькуляторе.',
-          'Наприкінці сторінки блок «Kerni fragen» (запитати Kerni) пропонує три прямі шляхи: зателефонувати, написати у WhatsApp або перейти до пропозиції в калькуляторі.'
-        ),
-      },
+      { h2: t('Der KI-Assistent Kerni', 'The Kerni AI assistant', 'ИИ-ассистент Kerni', 'ШІ-асистент Kerni') },
+      { p: t('Kerni ist ein Chat-Assistent auf der Website von Kernbohr-Expert. Er beantwortet Fragen zu Kernbohrungen, Preisen und Ablauf, auch außerhalb der Geschäftszeiten, und nimmt Anfragen nur mit Einwilligung auf. Verbindliche Angebote macht weiterhin der Betrieb.', 'Kerni is a chat assistant on the Kernbohr-Expert website. It answers questions about core drilling, prices and procedure, outside business hours too, and takes enquiries only with consent. Binding quotes still come from the company.', 'Kerni — чат-ассистент на сайте Kernbohr-Expert. Он отвечает на вопросы о бурении, ценах и порядке работ, в том числе в нерабочее время, и принимает заявки только с согласия клиента. Обязывающие предложения по-прежнему делает фирма.', 'Kerni — чат-асистент на сайті Kernbohr-Expert. Він відповідає на запитання про буріння, ціни та порядок робіт, зокрема в неробочий час, і приймає заявки лише за згодою клієнта. Обов’язкові пропозиції, як і раніше, робить фірма.') },
+      { h2: t('E-Mails sortieren, nichts verpassen', 'Sorting email, missing nothing', 'Разбор почты: ничего не упустить', 'Розбір пошти: нічого не пропустити') },
+      { p: t('Rückruf-Anfragen kommen per E-Mail an. Eine KI sortiert das Firmenpostfach und meldet nur Kundenanfragen und wichtige Nachrichten per Telegram. Spam, SEO-Angebote und Newsletter bleiben im Postfach.', 'Callback requests arrive by email. An AI sorts the company inbox and reports only customer enquiries and important messages via Telegram. Spam, SEO offers and newsletters stay in the inbox.', 'Заявки на обратный звонок приходят на e-mail. ИИ разбирает почту фирмы и присылает в Telegram только запросы клиентов и важные письма. Спам, SEO-предложения и рассылки остаются в ящике.', 'Заявки на зворотний дзвінок надходять на e-mail. ШІ розбирає пошту фірми й надсилає в Telegram лише запити клієнтів і важливі листи. Спам, SEO-пропозиції та розсилки залишаються в скриньці.') },
+      { h2: t('Lokale Sichtbarkeit', 'Local visibility', 'Локальная видимость', 'Локальна видимість') },
+      { p: t('Außerhalb der Website kamen ein Google-Unternehmensprofil, ein YouTube-Kanal und Einträge in Gelbe Seiten und weiteren Branchenverzeichnissen dazu.', 'Beyond the website, a Google Business Profile, a YouTube channel and listings in Gelbe Seiten and other trade directories were added.', 'Помимо сайта созданы карточка в Google, YouTube-канал и записи в Gelbe Seiten и других отраслевых каталогах.', 'Крім сайту створено картку в Google, YouTube-канал і записи в Gelbe Seiten та інших галузевих каталогах.') },
+      { h2: t('Rückmeldung des Inhabers', 'Feedback from the owner', 'Отзыв владельца', 'Відгук власника') },
+      { p: t('Nach Aussage des Inhabers (Dezember 2026) gefallen ihm besonders der Rechner, der Assistent und die E-Mail-Sortierung. Er berichtet von ersten Kundenreaktionen, darunter eine Anfrage zur Teilnahme an einer Ausschreibung, und von wachsenden Besucherzahlen. Welchen Anteil einzelne Maßnahmen daran haben, ist nicht gemessen.', 'According to the owner (December 2026), he particularly likes the calculator, the assistant and the email triage. He reports first customer responses, including a request to take part in a tender, and growing visitor numbers. How much each measure contributed has not been measured.', 'По словам владельца (декабрь 2026), ему особенно нравятся калькулятор, ассистент и разбор почты. Он сообщает о первых откликах клиентов, включая приглашение участвовать в тендере, и о росте посещаемости. Вклад отдельных мер не измерялся.', 'За словами власника (грудень 2026), йому особливо подобаються калькулятор, асистент і розбір пошти. Він повідомляє про перші відгуки клієнтів, зокрема запрошення взяти участь у тендері, і про зростання відвідуваності. Внесок окремих заходів не вимірювався.') },
       {
         h2: t(
           'Struktur für Suchmaschinen und KI-Assistenten',

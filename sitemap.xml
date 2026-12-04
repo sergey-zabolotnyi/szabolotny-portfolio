@@ -3,7 +3,7 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://zabolotny.de/</loc>
-    <lastmod>2026-10-25</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="de" href="https://zabolotny.de/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://zabolotny.de/en/"/>
@@ -13,7 +13,7 @@
   </url>
   <url>
     <loc>https://zabolotny.de/en/</loc>
-    <lastmod>2026-10-25</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="de" href="https://zabolotny.de/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://zabolotny.de/en/"/>
@@ -23,7 +23,7 @@
   </url>
   <url>
     <loc>https://zabolotny.de/ru/</loc>
-    <lastmod>2026-10-25</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="de" href="https://zabolotny.de/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://zabolotny.de/en/"/>
@@ -33,7 +33,7 @@
   </url>
   <url>
     <loc>https://zabolotny.de/ua/</loc>
-    <lastmod>2026-10-25</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="de" href="https://zabolotny.de/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://zabolotny.de/en/"/>
@@ -41,10 +41,90 @@
     <xhtml:link rel="alternate" hreflang="uk" href="https://zabolotny.de/ua/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://zabolotny.de/"/>
   </url>
+  <url>
+    <loc>https://zabolotny.de/ueber-mich/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zabolotny.de/ueber-mich/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zabolotny.de/en/about/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zabolotny.de/ru/about/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://zabolotny.de/ua/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zabolotny.de/ueber-mich/"/>
+  </url>
+  <url>
+    <loc>https://zabolotny.de/en/about/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zabolotny.de/ueber-mich/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zabolotny.de/en/about/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zabolotny.de/ru/about/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://zabolotny.de/ua/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zabolotny.de/ueber-mich/"/>
+  </url>
+  <url>
+    <loc>https://zabolotny.de/ru/about/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zabolotny.de/ueber-mich/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zabolotny.de/en/about/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zabolotny.de/ru/about/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://zabolotny.de/ua/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zabolotny.de/ueber-mich/"/>
+  </url>
+  <url>
+    <loc>https://zabolotny.de/ua/about/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zabolotny.de/ueber-mich/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zabolotny.de/en/about/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zabolotny.de/ru/about/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://zabolotny.de/ua/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zabolotny.de/ueber-mich/"/>
+  </url>
 <!-- generated-pages:start -->
   <url>
+    <loc>https://zabolotny.de/projekte/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zabolotny.de/projekte/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zabolotny.de/en/projects/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zabolotny.de/ru/projects/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://zabolotny.de/ua/projects/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zabolotny.de/projekte/"/>
+  </url>
+  <url>
+    <loc>https://zabolotny.de/en/projects/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zabolotny.de/projekte/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zabolotny.de/en/projects/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zabolotny.de/ru/projects/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://zabolotny.de/ua/projects/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zabolotny.de/projekte/"/>
+  </url>
+  <url>
+    <loc>https://zabolotny.de/ru/projects/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zabolotny.de/projekte/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zabolotny.de/en/projects/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zabolotny.de/ru/projects/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://zabolotny.de/ua/projects/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zabolotny.de/projekte/"/>
+  </url>
+  <url>
+    <loc>https://zabolotny.de/ua/projects/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zabolotny.de/projekte/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zabolotny.de/en/projects/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zabolotny.de/ru/projects/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://zabolotny.de/ua/projects/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zabolotny.de/projekte/"/>
+  </url>
+  <url>
     <loc>https://zabolotny.de/leistungen/</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="de" href="https://zabolotny.de/leistungen/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://zabolotny.de/en/services/"/>
@@ -54,7 +134,7 @@
   </url>
   <url>
     <loc>https://zabolotny.de/en/services/</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="de" href="https://zabolotny.de/leistungen/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://zabolotny.de/en/services/"/>
@@ -64,7 +144,7 @@
   </url>
   <url>
     <loc>https://zabolotny.de/ru/services/</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="de" href="https://zabolotny.de/leistungen/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://zabolotny.de/en/services/"/>
@@ -74,7 +154,7 @@
   </url>
   <url>
     <loc>https://zabolotny.de/ua/services/</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="de" href="https://zabolotny.de/leistungen/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://zabolotny.de/en/services/"/>
