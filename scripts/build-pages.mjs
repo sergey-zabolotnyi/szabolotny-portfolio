@@ -20,6 +20,7 @@ import { SERIES } from '../content/series.mjs';
 import { DIAGRAMS, DIAGRAM_SIZE } from '../content/diagrams.mjs';
 import { SECTORS, SCENARIOS, CALC_UI } from '../content/calculator.mjs';
 import { SERVICES } from '../content/services.mjs';
+import { SERVICE_PAGES } from '../content/service-pages.mjs';
 import { tourHtml, scoresHtml } from './tour.mjs';
 import { createHome, homePath, projectsPath, aboutPath } from './home.mjs';
 import { HOME } from '../content/home.mjs';
@@ -122,10 +123,12 @@ const banded = (html) => {
 const seriesPath = (slug, lang) => (lang === 'de' ? `/notizen/${slug}/` : `/${lang}/notes/${slug}/`); // series + notes
 const casePath = (slug, lang) => (lang === 'de' ? `/projekte/${slug}/` : `/${lang}/projects/${slug}/`);
 const servicesPath = (lang) => SERVICES.slugs[lang];
+const servicePagePath = (slug, lang) => `${SERVICES.slugs[lang]}${slug}/`;
 const indexPath = (lang) => (lang === 'de' ? '/notizen/' : `/${lang}/notes/`);
 const bySlug = (slug) => SERIES.find((s) => s.slug === slug) ?? NOTES.find((n) => n.slug === slug) ?? CASES.find((c) => c.slug === slug);
 const pathFor = (slug, lang) => {
   if (CASES.some((c) => c.slug === slug)) return casePath(slug, lang);
+  if (SERVICE_PAGES.some((p) => p.slug === slug)) return servicePagePath(slug, lang);
   if (SERIES.some((s) => s.slug === slug) || NOTES.some((n) => n.slug === slug)) return seriesPath(slug, lang);
   return undefined;
 };
@@ -535,7 +538,7 @@ function servicesPage(lang) {
 <p class="lead">${esc(tr(S.lead, lang))}</p>
 <h2>${tr(S.packagesH, lang)}</h2>
 <div class="cards">
-${S.packages.map((p) => `  <div class="card">\n    <h3>${esc(tr(p.title, lang))}</h3>\n    <p>${x(p.text)}</p>\n    <p>${x(p.proof)}</p>\n  </div>`).join('\n')}
+${S.packages.map((p) => `  <div class="card">\n    <h3>${esc(tr(p.title, lang))}</h3>\n    <p>${x(p.text)}</p>\n    <p>${x(p.proof)}</p>${(p.more || []).map((m) => `\n    <p><a href="${servicePagePath(m, lang)}">${esc(tr(SERVICE_PAGES.find((o) => o.slug === m).name, lang))} →</a></p>`).join('')}\n  </div>`).join('\n')}
 </div>
 <h2>${tr(S.processH, lang)}</h2>
 <ol>
@@ -554,6 +557,57 @@ ${S.faq.map(([q, a]) => `<h3>${esc(tr(q, lang))}</h3>\n<p>${x(a)}</p>`).join('\n
   <p>${tr(S.ctaP, lang)}</p>
   <a class="btn primary" href="${L.home}#check">${tr(S.ctaBtn, lang)}</a>
   ${CASES.map((c) => `<a class="btn" href="${casePath(c.slug, lang)}">${U.caseBtn} ${esc(c.jsonld.name)}</a>`).join('\n  ')}
+</section>
+` +
+    foot(lang)
+  );
+}
+
+// ---------- single service pages (/leistungen/<slug>/) ----------
+function servicePage(sp, lang) {
+  const L = LANG[lang], U = UI[lang], S = SERVICES;
+  const path = servicePagePath(sp.slug, lang);
+  const x = (v) => tr(v, lang).replace(/\{\{path:([a-z0-9-]+)\}\}/g, (_, slug) => {
+    const p = pathFor(slug, lang);
+    if (!p) throw new Error(`build-pages: unknown {{path:${slug}}}`);
+    return p;
+  });
+  const plain = (v) => x(v).replace(/<[^>]+>/g, '');
+  const name = tr(sp.name, lang);
+  const crumbs = [[U.start, L.home], [U.services, servicesPath(lang)], [name, path]];
+  const svcLd = {
+    '@context': 'https://schema.org', '@type': 'Service', '@id': SITE + path + '#service',
+    name, serviceType: sp.serviceType, description: plain(sp.lead), url: SITE + path, inLanguage: L.ld,
+    provider: { '@type': 'ProfessionalService', '@id': SITE + '/#service', name: L.name, url: SITE + '/' },
+    areaServed: [{ '@type': 'City', name: 'Dresden' }, { '@type': 'State', name: 'Sachsen' }, { '@type': 'Country', name: 'Deutschland' }],
+  };
+  const faqLd = {
+    '@context': 'https://schema.org', '@type': 'FAQPage', inLanguage: L.ld,
+    mainEntity: sp.faq.map(([q, a]) => ({ '@type': 'Question', name: tr(q, lang), acceptedAnswer: { '@type': 'Answer', text: plain(a) } })),
+  };
+  const others = SERVICE_PAGES.filter((o) => o.slug !== sp.slug);
+  return (
+    head({
+      lang, title: tr(sp.title, lang), description: tr(sp.description, lang), path, type: 'website', ogSlug: 'leistungen',
+      langPaths: pathsByLang((l) => servicePagePath(sp.slug, l)), extra: ld(svcLd) + '\n' + ld(faqLd) + '\n' + ld(breadcrumbLd(crumbs)),
+    }) +
+    `
+<p class="crumbs"><a href="${L.home}">${U.start}</a> / <a href="${servicesPath(lang)}">${U.services}</a> / ${esc(name)}</p>
+<p class="kicker">${esc(tr(S.kicker, lang))}</p>
+<h1>${esc(tr(sp.h1, lang))}</h1>
+<p class="lead">${esc(tr(sp.lead, lang))}</p>
+${renderBody(sp.body, lang)}
+<h2>${tr(S.processH, lang)}</h2>
+<ol>
+${S.process.map((p) => `  <li>${x(p)}</li>`).join('\n')}
+</ol>
+<h2>${tr(S.faqH, lang)}</h2>
+${sp.faq.map(([q, a]) => `<h3>${esc(tr(q, lang))}</h3>\n<p>${x(a)}</p>`).join('\n')}
+<p>${others.map((o) => `<a href="${servicePagePath(o.slug, lang)}">${esc(tr(o.name, lang))}</a>`).join(' · ')}</p>
+<section class="cta">
+  <h2>${tr(S.ctaH, lang)}</h2>
+  <p>${tr(S.ctaP, lang)}</p>
+  <a class="btn primary" href="${L.home}#check">${tr(S.ctaBtn, lang)}</a>
 </section>
 ` +
     foot(lang)
@@ -593,6 +647,7 @@ const site = createHome({ ROOT, SITE, BANNER, LANGS, LANG, SERVICES, CASES, NOTE
 const outputs = [
   ...LANGS.map((l) => [feedPath(l).slice(1), feedFor(l)]),
   ...LANGS.map((l) => [`${servicesPath(l).slice(1)}index.html`, banded(servicesPage(l))]),
+  ...SERVICE_PAGES.flatMap((sp) => LANGS.map((l) => [`${servicePagePath(sp.slug, l).slice(1)}index.html`, banded(servicePage(sp, l))])),
   ...LANGS.map((l) => [`${homePath(l).slice(1)}index.html`, site.homePage(l)]),
   ...LANGS.map((l) => [`${projectsPath(l).slice(1)}index.html`, site.projectsPage(l)]),
   ...LANGS.map((l) => [`${indexPath(l).slice(1)}index.html`, banded(indexPageFor(l))]),
@@ -610,6 +665,7 @@ function sitemapBlock() {
   let out = '';
   for (const l of LANGS) out += entry(projectsPath(l), l === 'de' ? '0.8' : '0.7', HOME.date, altList(pathsByLang(projectsPath)));
   for (const l of LANGS) out += entry(servicesPath(l), l === 'de' ? '0.8' : '0.7', SERVICES.date, altList(pathsByLang(servicesPath)));
+  for (const sp of SERVICE_PAGES) for (const l of LANGS) out += entry(servicePagePath(sp.slug, l), l === 'de' ? '0.8' : '0.7', SERVICES.date, altList(pathsByLang((x) => servicePagePath(sp.slug, x))));
   for (const c of CASES) for (const l of LANGS) out += entry(casePath(c.slug, l), l === 'de' ? '0.8' : '0.7', '2026-10-25', altList(pathsByLang((x) => casePath(c.slug, x))));
   for (const l of LANGS) out += entry(indexPath(l), l === 'de' ? '0.7' : '0.6', '2026-10-25', altList(pathsByLang(indexPath)));
   for (const s of [...SERIES, ...NOTES]) for (const l of LANGS) out += entry(seriesPath(s.slug, l), l === 'de' ? '0.7' : '0.6', s.date, altList(pathsByLang((x) => seriesPath(s.slug, x))));
