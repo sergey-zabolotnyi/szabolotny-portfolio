@@ -346,7 +346,7 @@ function renderBody(blocks, lang) {
       if (b.table) {
         const head = b.table.head.map((h) => `<th scope="col">${x(h)}</th>`).join('');
         const rows = b.table.rows.map((r) => `    <tr>${r.map((c) => `<td>${x(c)}</td>`).join('')}</tr>`).join('\n');
-        return `<div class="table-wrap">\n<table>\n  <thead><tr>${head}</tr></thead>\n  <tbody>\n${rows}\n  </tbody>\n</table>\n</div>`;
+        return `<div class="table-wrap">\n<table${b.table.narrow ? ' class="narrow"' : ''}>\n  <thead><tr>${head}</tr></thead>\n  <tbody>\n${rows}\n  </tbody>\n</table>\n</div>`;
       }
       throw new Error('build-pages: unknown block ' + Object.keys(b));
     })
@@ -519,10 +519,14 @@ function servicesPage(lang) {
       item: { '@type': 'Service', name: tr(p.title, lang), description: tr(p.text, lang).replace(/<[^>]+>/g, ''), provider: authorLd(lang), areaServed: ['Dresden', 'DE', 'Remote'] },
     })),
   };
+  const faqLd = {
+    '@context': 'https://schema.org', '@type': 'FAQPage', inLanguage: L.ld,
+    mainEntity: S.faq.map(([q, a]) => ({ '@type': 'Question', name: tr(q, lang), acceptedAnswer: { '@type': 'Answer', text: x(a).replace(/<[^>]+>/g, '') } })),
+  };
   return (
     head({
       lang, title: tr(S.title, lang), description: tr(S.description, lang), path, type: 'website', ogSlug: 'leistungen',
-      langPaths: pathsByLang(servicesPath), extra: ld(svcLd) + '\n' + ld(breadcrumbLd(crumbs)),
+      langPaths: pathsByLang(servicesPath), extra: ld(svcLd) + '\n' + ld(faqLd) + '\n' + ld(breadcrumbLd(crumbs)),
     }) +
     `
 <p class="crumbs"><a href="${L.home}">${U.start}</a> / ${U.services}</p>
@@ -541,6 +545,8 @@ ${S.process.map((p) => `  <li>${x(p)}</li>`).join('\n')}
 <ul>
 ${S.fit.map((p) => `  <li>${x(p)}</li>`).join('\n')}
 </ul>
+<h2>${tr(S.faqH, lang)}</h2>
+${S.faq.map(([q, a]) => `<h3>${esc(tr(q, lang))}</h3>\n<p>${x(a)}</p>`).join('\n')}
 <h2>${tr(S.employersH, lang)}</h2>
 <p>${x(S.employers)}</p>
 <section class="cta">
