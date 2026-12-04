@@ -181,7 +181,7 @@ ${alt}<link rel="icon" href="/favicon.ico" sizes="48x48">
 <meta name="twitter:description" content="${escAttr(description)}">
 <meta name="twitter:image" content="${OG}">
 <link rel="alternate" type="application/rss+xml" title="${escAttr(INDEX_TEXT[lang].h1)}" href="${feedPath(lang)}">
-<meta name="theme-color" content="#1646c0">
+<meta name="theme-color" content="#101113">
 <link rel="stylesheet" href="/css/fonts.css">
 <link rel="stylesheet" href="/css/page.css">
 ${extra}

@@ -61,10 +61,10 @@ const stars2 = mkStars(Math.round(150 * starScale), 0.5, 1.2, 0.75);
 const stars3 = mkStars(Math.round(55 * starScale), 1, 2.2, 1);
 
 const nebulae = [
-  { x: 0.15, y: 0.22, rx: 280, ry: 190, color: 'rgba(75,141,235,', a: 0.042 },
-  { x: 0.78, y: 0.14, rx: 210, ry: 250, color: 'rgba(77,255,180,', a: 0.028 },
+  { x: 0.15, y: 0.22, rx: 280, ry: 190, color: 'rgba(255,197,61,', a: 0.042 },
+  { x: 0.78, y: 0.14, rx: 210, ry: 250, color: 'rgba(255,197,61,', a: 0.028 },
   { x: 0.52, y: 0.75, rx: 310, ry: 175, color: 'rgba(255,107,107,', a: 0.026 },
-  { x: 0.9, y: 0.58, rx: 175, ry: 210, color: 'rgba(75,141,235,', a: 0.03 }
+  { x: 0.9, y: 0.58, rx: 175, ry: 210, color: 'rgba(255,197,61,', a: 0.03 }
 ];
 
 function drawNebula(n) {
@@ -116,8 +116,8 @@ function mkGalaxy(cxf, cyf, radius, angle, color, arms, density) {
 }
 
 const galaxies = isSmallScreen ? [] : [
-  mkGalaxy(0.83, 0.17, 105, 0.4, 'rgba(180,170,255,', 3, 50),
-  mkGalaxy(0.11, 0.66, 78, 1.2, 'rgba(140,220,190,', 2, 38),
+  mkGalaxy(0.83, 0.17, 105, 0.4, 'rgba(200,203,210,', 3, 50),
+  mkGalaxy(0.11, 0.66, 78, 1.2, 'rgba(230,200,120,', 2, 38),
   mkGalaxy(0.6, 0.9, 62, 2.5, 'rgba(255,175,155,', 3, 32)
 ];
 
@@ -189,8 +189,8 @@ function drawFrame(timestamp) {
       const a = s.a * tw;
       if (li === 2) {
         const g = ctx.createRadialGradient(sx, sy, 0, sx, sy, s.r * 4);
-        g.addColorStop(0, `rgba(200,195,255,${a * 0.35})`);
-        g.addColorStop(1, 'rgba(200,195,255,0)');
+        g.addColorStop(0, `rgba(225,227,232,${a * 0.35})`);
+        g.addColorStop(1, 'rgba(225,227,232,0)');
         ctx.beginPath();
         ctx.arc(sx, sy, s.r * 4, 0, Math.PI * 2);
         ctx.fillStyle = g;
@@ -198,7 +198,7 @@ function drawFrame(timestamp) {
       }
       ctx.beginPath();
       ctx.arc(sx, sy, s.r * tw, 0, Math.PI * 2);
-      ctx.fillStyle = `rgba(220,215,255,${a})`;
+      ctx.fillStyle = `rgba(232,233,236,${a})`;
       ctx.fill();
     });
   });
@@ -213,7 +213,7 @@ function drawFrame(timestamp) {
     const ty = m.y - Math.sin(m.angle) * m.len;
     const g = ctx.createLinearGradient(tx, ty, m.x, m.y);
     g.addColorStop(0, 'rgba(255,255,255,0)');
-    g.addColorStop(0.7, `rgba(200,195,255,${m.a * 0.6})`);
+    g.addColorStop(0.7, `rgba(225,227,232,${m.a * 0.6})`);
     g.addColorStop(1, `rgba(255,255,255,${m.a})`);
     ctx.beginPath();
     ctx.moveTo(tx, ty);

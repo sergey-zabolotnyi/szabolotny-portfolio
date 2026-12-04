@@ -1,14 +1,14 @@
 /* Shared styles for generated content pages (case studies + engineering notes).
    Same tokens as the legal pages / main site. */
 :root {
-  --bg: #f2f5f7;
-  --fg: #0f212d;
-  --accent: #1646c0;
-  --accent-hi: #1646c0;
-  --accent3: #1646c0;
-  --muted: #3d5564;
-  --border: #d3dde3;
-  --card: #ffffff;
+  --bg: #101113;
+  --fg: #f4f4f1;
+  --accent: #ffc53d;
+  --accent-hi: #ffc53d;
+  --accent3: #ffc53d;
+  --muted: #bcc0c7;
+  --border: #343840;
+  --card: #1a1c20;
   --sun: #ffc53d;
 }
 * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -62,7 +62,7 @@ strong { color: var(--fg); }
   display: grid; grid-template-columns: repeat(2, 1fr); gap: 1px;
   background: var(--border); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; margin: 28px 0;
 }
-.facts div { background: #ffffff; padding: 14px 18px; }
+.facts div { background: var(--card); padding: 14px 18px; }
 .facts dt { font-family: Golos, system-ui, sans-serif; font-size: 0.7rem;  color: var(--muted); }
 .facts dd { color: var(--fg); font-size: 0.95rem; margin-top: 2px; }
 
@@ -73,12 +73,12 @@ strong { color: var(--fg); }
 }
 
 pre {
-  background: #ffffff; border: 1px solid var(--border); border-radius: 10px;
+  background: var(--card); border: 1px solid var(--border); border-radius: 10px;
   padding: 16px 18px; overflow-x: auto; margin: 0 0 18px;
   font-family: Golos, system-ui, sans-serif; font-size: 0.82rem; line-height: 1.6; color: var(--fg);
 }
 code { font-family: Golos, system-ui, sans-serif; font-size: 0.88em; color: var(--fg); }
-p code, li code { background: #e3eaf9; padding: 1px 6px; border-radius: 5px; }
+p code, li code { background: #2e2810; padding: 1px 6px; border-radius: 5px; }
 
 .callout {
   border-left: 3px solid var(--accent-hi); background: var(--card);
@@ -94,7 +94,7 @@ p code, li code { background: #e3eaf9; padding: 1px 6px; border-radius: 5px; }
   display: inline-block; padding: 10px 20px; border-radius: 8px; text-decoration: none; margin: 4px 8px 4px 0;
   font-family: Golos, system-ui, sans-serif; font-size: 0.95rem; font-weight: 600; border: 2px solid var(--fg); color: var(--fg);
 }
-.btn.primary { background: var(--sun); border-color: var(--sun); }
+.btn.primary, .btn.primary:hover { background: var(--sun); border-color: var(--sun); color: var(--bg); }
 .btn:hover { border-color: var(--fg); }
 
 .cards { display: grid; gap: 16px; margin-top: 24px; }
@@ -119,7 +119,7 @@ footer a { color: var(--accent); }
 .table-wrap { overflow-x: auto; margin: 0 0 20px; border: 1px solid var(--border); border-radius: 12px; }
 table { width: 100%; border-collapse: collapse; font-size: 0.92rem; min-width: 520px; }
 th, td { text-align: left; padding: 11px 16px; vertical-align: top; border-bottom: 1px solid var(--border); color: var(--muted); }
-th { font-family: Golos, system-ui, sans-serif; font-size: 0.72rem;  color: var(--fg); background: #ffffff; }
+th { font-family: Golos, system-ui, sans-serif; font-size: 0.72rem;  color: var(--fg); background: var(--card); }
 tbody tr:last-child td { border-bottom: 0; }
 td:first-child { color: var(--fg); }
 .more { margin-top: 22px; }
@@ -130,9 +130,9 @@ td:first-child { color: var(--fg); }
   display: flex; align-items: center; gap: 5px; padding: 5px 9px 5px 5px; border-radius: 3px;
   border: 1px solid transparent; color: var(--muted); font-size: 12px; text-decoration: none;
 }
-.topbar a.lang-btn:hover { border-color: #b9c8ee; color: var(--fg); background: #fff; }
-.topbar a.lang-btn.active { border-color: var(--accent-hi); color: var(--accent-hi); background: #e3eaf9; }
-.flag { width: 18px; height: 13px; border-radius: 2px; flex-shrink: 0; display: block; box-shadow: 0 0 0 1px rgba(15, 33, 45, 0.18); }
+.topbar a.lang-btn:hover { border-color: #6b5820; color: var(--fg); background: var(--card); }
+.topbar a.lang-btn.active { border-color: var(--accent-hi); color: var(--accent-hi); background: #2e2810; }
+.flag { width: 18px; height: 13px; border-radius: 2px; flex-shrink: 0; display: block; box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.12); }
 @media (max-width: 560px) { .topbar { justify-content: flex-start; } .lang-switch { order: -1; width: 100%; } }
 
 .comments { margin-top: 48px; padding-top: 8px; }
@@ -141,13 +141,13 @@ td:first-child { color: var(--fg); }
 
 /* architecture diagrams */
 .diagram { margin: 8px 0 28px; }
-.diagram-scroll { overflow-x: auto; border: 1px solid var(--border); border-radius: 12px; background: #ffffff; padding: 8px; }
+.diagram-scroll { overflow-x: auto; border: 1px solid var(--border); border-radius: 12px; background: var(--card); padding: 8px; }
 .diagram svg { display: block; width: 100%; min-width: 620px; height: auto; }
 .diagram figcaption { font-family: Golos, system-ui, sans-serif; font-size: 0.72rem; color: var(--muted); margin-top: 8px; }
 .dg-edges line { stroke: var(--accent-hi); stroke-width: 1.6; }
 .dg-edges + defs, .diagram marker path { fill: var(--accent-hi); }
-.dg-node rect { fill: #f2f5f7; stroke: var(--border); stroke-width: 1.2; }
-.dg-node.hi rect { fill: #dbe4fa; stroke: var(--accent-hi); }
+.dg-node rect { fill: #17191d; stroke: var(--border); stroke-width: 1.2; }
+.dg-node.hi rect { fill: #3a3112; stroke: var(--accent-hi); }
 .dg-node text { fill: var(--muted); font-family: Golos, system-ui, sans-serif; font-size: 11.5px; }
 .dg-node text.t1 { fill: var(--fg); font-weight: 500; }
 
@@ -155,7 +155,7 @@ td:first-child { color: var(--fg); }
 .calc { margin: 8px 0 28px; }
 .calc-form { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; padding: 20px; border: 1px solid var(--border); border-radius: 14px; background: var(--card); margin-bottom: 8px; }
 .cf label { display: block; font-family: Golos, system-ui, sans-serif; font-size: 0.72rem;  color: var(--muted); margin-bottom: 6px; }
-.cf input, .cf select { width: 100%; padding: 10px 12px; border-radius: 8px; border: 1px solid var(--border); background: #ffffff; color: var(--fg); font: inherit; font-size: 1rem; }
+.cf input, .cf select { width: 100%; padding: 10px 12px; border-radius: 8px; border: 1px solid var(--border); background: var(--card); color: var(--fg); font: inherit; font-size: 1rem; }
 .cf input:focus, .cf select:focus { outline: 2px solid var(--accent-hi); outline-offset: 1px; }
 .cf small { display: block; color: var(--muted); font-size: 0.78rem; margin-top: 4px; line-height: 1.4; }
 .calc h3 { margin-top: 24px; }
@@ -185,3 +185,6 @@ h3 { font-size: 1.35rem; line-height: 1.2; }
   .topbar > a { display: none; }
   .topbar nav a { font-size: 0.9rem; }
 }
+h2 { color: var(--accent3); }
+.card h2, .card h3, .cta h2 { color: var(--fg); }
+.cf input, .cf select { background: var(--bg); }

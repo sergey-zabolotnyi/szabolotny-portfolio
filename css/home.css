@@ -1,4 +1,4 @@
-:root{--bg:#f2f5f7;--white:#fff;--ink:#0f212d;--soft:#47606f;--blue:#1646c0;--sun:#ffc53d;--line:#d3dde3}
+:root{--bg:#17191d;--white:#101113;--card:#1f2227;--ink:#f4f4f1;--black:#101113;--soft:#bcc0c7;--blue:#ffc53d;--sun:#ffc53d;--line:#343840}
 *{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
 body{font:400 1.0625rem/1.6 Golos,system-ui,sans-serif;background:var(--bg);color:var(--ink)}
 h1,h2,h3{font-family:Sofia,Golos,sans-serif;font-weight:800;line-height:1.04;text-wrap:balance}
@@ -64,3 +64,18 @@ header nav a,.lang a,footer a,footer button,summary,.notes>a{min-height:44px;dis
 .btn{min-height:44px}
 @media(max-width:900px){.profile{grid-template-columns:1fr;gap:20px}summary{line-height:1.5;padding:8px 0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* black and yellow */
+.mono{background:var(--sun);color:var(--black)}
+.btn.sun,.case .btn.sun,header .btn.sun{color:var(--black)}
+.case{background:#000;color:var(--ink)}.case p,.case li{color:var(--soft)}.case h3{color:var(--ink)}
+.path li,.path li{border-color:var(--line)}.path li:before{color:var(--black)}
+.phone{background:#2c3037;border-color:#2c3037;box-shadow:0 24px 50px #000a}
+.proj a,.cards3 a{background:var(--card);border-color:var(--line);color:var(--soft)}
+.proj a:hover,.cards3 a:hover{border-color:var(--sun)}
+.proj a:first-child{background:var(--sun);border-color:var(--sun);color:var(--black)}.proj a:first-child h3{color:var(--black)}
+input,textarea{background:var(--black);color:var(--ink);border-color:#5a606b}
+form{background:var(--black);color:var(--ink)}form .btn{background:var(--sun);border-color:var(--sun);color:var(--black)}form a{color:var(--sun)}
+.check{color:var(--black)}.check h2,.check>.w>div>p,.check a{color:var(--black)}.check form a{color:var(--sun)}.check :focus-visible{outline-color:var(--black)}.check form :focus-visible{outline-color:var(--sun)}
+footer{background:#000;color:var(--soft)}footer a,footer button{color:var(--ink)}
+.cookie-consent{background:var(--card);border-color:var(--sun)}
