@@ -95,13 +95,10 @@ export const HOME = {
     msg: t('Was möchten Sie verbessern? (optional)', 'What would you like to improve? (optional)', 'Что хотите улучшить? (необязательно)', 'Що хочете покращити? (необов’язково)'),
     send: t('Kurz-Check anfragen', 'Request quick check', 'Запросить аудит', 'Замовити аудит'),
     note: t('Ihre Angaben nutze ich nur für die Antwort.', 'I use your details only to reply.', 'Данные использую только для ответа.', 'Дані використовую лише для відповіді.'),
+    privacy: t('Datenschutz', 'Privacy', 'Конфиденциальность', 'Конфіденційність'),
     sending: t('Wird gesendet …', 'Sending …', 'Отправляется …', 'Надсилається …'),
     ok: t('Anfrage gesendet. Ich melde mich per E-Mail.', 'Request sent. I will reply by email.', 'Заявка отправлена. Отвечу на e-mail.', 'Заявку надіслано. Відповім на e-mail.'),
     fail: t('Senden hat nicht geklappt. Bitte schreiben Sie an die E-Mail-Adresse auf dieser Seite.', 'Sending failed. Please write to the email address on this page.', 'Отправить не удалось. Напишите на e-mail, указанный на этой странице.', 'Надіслати не вдалося. Напишіть на e-mail, указаний на цій сторінці.'),
-  },
-  cookie: {
-    text: t('Diese Website nutzt Google Analytics nur mit Ihrer Zustimmung.', 'This website uses Google Analytics only with your consent.', 'Сайт использует Google Analytics только с вашего согласия.', 'Сайт використовує Google Analytics лише за вашою згодою.'),
-    privacy: t('Datenschutz', 'Privacy', 'Конфиденциальность', 'Конфіденційність'), no: t('Ablehnen', 'Decline', 'Отклонить', 'Відхилити'), yes: t('Akzeptieren', 'Accept', 'Принять', 'Прийняти'), settings: t('Cookie-Einstellungen', 'Cookie settings', 'Настройки cookie', 'Налаштування cookie'),
   },
 };
 

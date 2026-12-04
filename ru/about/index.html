@@ -170,25 +170,11 @@
 .footer-visitors { display: flex; align-items: center; gap: 8px; margin-top: 0; justify-content: flex-start; opacity: .7; margin-right: auto; padding-left: 24px; border-left: 1px solid var(--border, #d8e1e3); }
 .visitor-dot { width: 6px; height: 6px; border-radius: 50%; background: #172226; animation: pulse 2s ease-in-out infinite; }
 
-/* === COOKIE CONSENT === */
-.cookie-consent { position: fixed; left: 0; right: 0; bottom: 0; z-index: 10000; padding: 16px; display: none; justify-content: center; pointer-events: none; }
-.cookie-consent.is-visible { display: flex; }
-.cookie-consent-inner { pointer-events: auto; max-width: 720px; width: 100%; background: rgba(255,255,255,0.97); border: 1px solid rgba(15,58,68,0.3); border-radius: 14px; padding: 20px 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 16px; backdrop-filter: blur(12px); box-shadow: 0 10px 40px rgba(0,0,0,0.4); }
-.cookie-consent-inner p { flex: 1 1 320px; font-size: 0.85rem; line-height: 1.6; color: rgba(23,34,38,0.8); margin: 0; }
-.cookie-actions { display: flex; gap: 10px; flex-shrink: 0; }
-.cookie-actions button { padding: 10px 18px; font-size: 0.85rem; border-radius: 8px; cursor: pointer; }
 .footer-legal { margin-top: 8px; }
 .footer-link-btn { background: none; border: none; color: #4f5d62; font-size: 0.8rem; cursor: pointer; text-decoration: underline; padding: 0; font-family: inherit; }
 .footer-link-btn:hover { color: rgba(23,34,38,0.85); }
-@media (max-width: 600px) {
-  .cookie-consent-inner { flex-direction: column; align-items: stretch; }
-  .cookie-consent-inner p { flex: none; }
-  .cookie-actions { justify-content: stretch; }
-  .cookie-actions button { flex: 1; }
-}
 </style>
 <link rel="stylesheet" href="/css/about.css">
-<script src="/js/consent.js" defer></script>
 </head>
 <body>
 <a href="#main" class="skip-link" data-i18n="skip_link">Перейти к содержимому</a>
@@ -891,7 +877,6 @@
     <span class="footer-sep">|</span>
     <a href="/datenschutz.html" class="footer-link-btn" data-i18n="footer_datenschutz">Конфиденциальность</a>
     <span class="footer-sep">|</span>
-    <button type="button" class="footer-link-btn" onclick="window.reopenCookieBanner && window.reopenCookieBanner()" data-i18n="footer_cookie_settings">Настройки cookie</button>
   </p>
   <div class="footer-visitors footer-infra">
     <span class="visitor-dot"></span>
@@ -900,15 +885,6 @@
 </footer>
 
 <!-- COOKIE CONSENT -->
-<div id="cookieConsent" class="cookie-consent" role="dialog" aria-live="polite" aria-label="Cookie consent">
-  <div class="cookie-consent-inner">
-    <p><span data-i18n="cookie_text">Этот сайт использует Google Analytics, чтобы понимать, как посетители им пользуются. IP-адрес передаётся Google только с вашего согласия.</span> <a href="/datenschutz.html" data-i18n="cookie_privacy_link" style="color:var(--accent3,#172226);">Подробнее →</a></p>
-    <div class="cookie-actions">
-      <button id="cookieDecline" class="btn-outline" type="button" data-i18n="cookie_decline">Отклонить</button>
-      <button id="cookieAccept" class="btn-glow" type="button" data-i18n="cookie_accept">Принять</button>
-    </div>
-  </div>
-</div>
 
 <!-- AI CHAT -->
 <div id="ai-chat" class="collapsed">
