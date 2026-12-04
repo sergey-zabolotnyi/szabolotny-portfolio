@@ -6,7 +6,14 @@
   <atom:link href="https://zabolotny.de/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Praxisnotizen von Serge Zabolotny, Fullstack- &amp; KI-Entwickler in Dresden: Home-Server statt Cloud (Proxmox, LXC, Nextcloud), Zero Trust mit Cloudflare, CI/CD für Next.js, KI-Content mit Human-in-the-Loop.</description>
   <language>de</language>
-  <lastBuildDate>Tue, 27 Oct 2026 08:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 08:00:00 GMT</lastBuildDate>
+  <item>
+    <title>GEO-Audit eines Handwerksbetriebs: sieben Fehler und was wir geändert haben</title>
+    <link>https://zabolotny.de/notizen/geo-audit-handwerksbetrieb/</link>
+    <guid isPermaLink="true">https://zabolotny.de/notizen/geo-audit-handwerksbetrieb/</guid>
+    <pubDate>Fri, 04 Dec 2026 08:00:00 GMT</pubDate>
+    <description>Eine neue Website bringt Besucher, aber KI-Suchen empfehlen einen Betrieb erst, wenn Angaben stimmig und überprüfbar sind. Am Beispiel von Kernbohr-Expert in Dresden zeige ich, was ein Audit am 04.12.2026 gefunden hat.</description>
+  </item>
   <item>
     <title>Backup nach 3-2-1 und der Restore-Test: Ein Backup zählt erst, wenn es zurückgespielt wurde</title>
     <link>https://zabolotny.de/notizen/backup-3-2-1-restore-test-homelab/</link>

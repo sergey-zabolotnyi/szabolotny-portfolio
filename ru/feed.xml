@@ -6,7 +6,14 @@
   <atom:link href="https://zabolotny.de/ru/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Практические заметки Сергея Заболотного, fullstack- и AI-разработчика из Дрездена: уход из облака с домашним сервером — Proxmox, LXC, Nextcloud, Immich — а также доступ, Tailscale, Cloudflare Tunnel и бэкапы.</description>
   <language>ru</language>
-  <lastBuildDate>Tue, 27 Oct 2026 08:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 08:00:00 GMT</lastBuildDate>
+  <item>
+    <title>GEO-аудит ремесленной компании: семь ошибок и что мы изменили</title>
+    <link>https://zabolotny.de/ru/notes/geo-audit-handwerksbetrieb/</link>
+    <guid isPermaLink="true">https://zabolotny.de/ru/notes/geo-audit-handwerksbetrieb/</guid>
+    <pubDate>Fri, 04 Dec 2026 08:00:00 GMT</pubDate>
+    <description>Новый сайт приводит посетителей, но ИИ-поиск рекомендует фирму, только когда её данные согласованы и проверяемы. На примере Kernbohr-Expert в Дрездене показываю, что нашёл аудит 04.12.2026.</description>
+  </item>
   <item>
     <title>Бэкап по 3-2-1 и тест восстановления: бэкап считается бэкапом, только если его удалось восстановить</title>
     <link>https://zabolotny.de/ru/notes/backup-3-2-1-restore-test-homelab/</link>

@@ -85,6 +85,45 @@ export const SERVICES = {
     t('Preise nenne ich nach dem Erstgespräch, weil sie vom Umfang abhängen. Keine Pauschalangebote ohne Kenntnis des Projekts.', 'I quote prices after the first call because they depend on scope. No flat offers without knowing the project.', 'Цену называю после первого разговора, так как она зависит от объёма. Никаких типовых предложений, не зная проекта.', 'Ціну називаю після першої розмови, бо вона залежить від обсягу. Жодних типових пропозицій, не знаючи проєкту.'),
     t('Rechtliche Fragen (etwa zu CRA, NIS2 oder KI-Verordnung) beantwortet eine Rechtsberatung; ich zeige, was technisch dazugehört.', 'Legal questions (for example on the CRA, NIS2 or the AI Act) are for legal counsel; I show what belongs on the technical side.', 'Юридические вопросы (например, по CRA, NIS2 или регламенту об ИИ) — к юристу; я показываю, что относится к технической стороне.', 'Юридичні питання (наприклад, щодо CRA, NIS2 чи регламенту про ШІ) — до юриста; я показую, що належить до технічного боку.'),
   ],
+  faqH: t('Häufige Fragen zur Zusammenarbeit', 'Frequently asked questions about working together', 'Частые вопросы о сотрудничестве', 'Часті запитання про співпрацю'),
+  faq: [
+    [
+      t('Was ist der Unterschied zwischen SEO und GEO?', 'What is the difference between SEO and GEO?', 'Чем SEO отличается от GEO?', 'Чим SEO відрізняється від GEO?'),
+      t(
+        'SEO sorgt dafür, dass Ihre Seiten in der Google-Suche gefunden werden. GEO (Generative Engine Optimization) sorgt dafür, dass KI-Suchen wie ChatGPT, Perplexity oder Google AI Overviews Ihre Angaben verstehen und als Quelle nennen können. Beides baut auf derselben Grundlage auf: klare Seiten zu Leistungen und Orten, strukturierte Daten und überall gleiche Firmendaten.',
+        'SEO makes sure your pages are found in Google Search. GEO (Generative Engine Optimization) makes sure AI search tools such as ChatGPT, Perplexity or Google AI Overviews understand your information and can cite it as a source. Both rest on the same foundation: clear pages on services and locations, structured data and the same company details everywhere.',
+        'SEO отвечает за то, чтобы ваши страницы находились в поиске Google. GEO (Generative Engine Optimization) — за то, чтобы ИИ-поиск вроде ChatGPT, Perplexity или Google AI Overviews понимал ваши данные и мог ссылаться на них как на источник. Основа у обоих одна: понятные страницы об услугах и местах работы, структурированные данные и везде одинаковые данные компании.',
+        'SEO відповідає за те, щоб ваші сторінки знаходилися в пошуку Google. GEO (Generative Engine Optimization) — за те, щоб ШІ-пошук на кшталт ChatGPT, Perplexity чи Google AI Overviews розумів ваші дані й міг посилатися на них як на джерело. Основа в обох одна: зрозумілі сторінки про послуги та місця роботи, структуровані дані й скрізь однакові дані компанії.'
+      ),
+    ],
+    [
+      t('Wie schnell sieht man Ergebnisse in der Google-Suche?', 'How quickly do results show in Google Search?', 'Как быстро виден результат в поиске Google?', 'Як швидко видно результат у пошуку Google?'),
+      t(
+        'Das hängt von Branche, Wettbewerb und Ausgangslage ab, eine Garantie gibt es nicht. Beim <a href="{{path:kernbohr-expert}}">Pilotprojekt Kernbohr-Expert</a> stiegen die Klicks aus der Google-Suche in den ersten Wochen nach dem Relaunch deutlich: 7 Klicks in den 28 Tagen davor, 318 in den 28 Tagen danach (Search Console).',
+        'It depends on the industry, the competition and the starting point; there is no guarantee. In the <a href="{{path:kernbohr-expert}}">Kernbohr-Expert pilot project</a>, clicks from Google Search rose clearly in the first weeks after the relaunch: 7 clicks in the 28 days before, 318 in the 28 days after (Search Console).',
+        'Зависит от отрасли, конкуренции и исходной ситуации, гарантий нет. В <a href="{{path:kernbohr-expert}}">пилотном проекте Kernbohr-Expert</a> клики из поиска Google заметно выросли в первые недели после перезапуска: 7 кликов за 28 дней до и 318 за 28 дней после (Search Console).',
+        'Залежить від галузі, конкуренції та вихідної ситуації, гарантій немає. У <a href="{{path:kernbohr-expert}}">пілотному проєкті Kernbohr-Expert</a> кліки з пошуку Google помітно зросли в перші тижні після перезапуску: 7 кліків за 28 днів до і 318 за 28 днів після (Search Console).'
+      ),
+    ],
+    [
+      t('Was kostet die Zusammenarbeit?', 'What does working together cost?', 'Сколько стоит сотрудничество?', 'Скільки коштує співпраця?'),
+      t(
+        'Der Kurz-Check ist kostenlos. Danach legen wir den Umfang schriftlich fest, und Sie bekommen ein Angebot für genau diesen Umfang. Den Preis nenne ich erst dann, weil er davon abhängt, ob nur das Google-Profil und die Struktur angepasst werden oder eine neue Website mit Rechner und Assistent entsteht.',
+        'The quick check is free. Then we put the scope in writing, and you get a quote for exactly that scope. I only name the price at that point, because it depends on whether only the Google profile and structure are adjusted or a new website with calculator and assistant is built.',
+        'Экспресс-аудит бесплатный. Затем мы письменно фиксируем объём работ, и вы получаете предложение ровно на этот объём. Цену я называю только тогда, потому что она зависит от того, нужно ли поправить только карточку Google и структуру или сделать новый сайт с калькулятором и ассистентом.',
+        'Експрес-аудит безкоштовний. Потім ми письмово фіксуємо обсяг робіт, і ви отримуєте пропозицію саме на цей обсяг. Ціну я називаю лише тоді, бо вона залежить від того, чи треба поправити тільки картку Google і структуру, чи зробити новий сайт із калькулятором та асистентом.'
+      ),
+    ],
+    [
+      t('Was brauche ich dafür von meiner Seite?', 'What do I need to provide?', 'Что для этого нужно от меня?', 'Що для цього потрібно від мене?'),
+      t(
+        'Zugang zu Website, Domain und Google-Unternehmensprofil, Ihre Preisliste oder Preisspanne, echte Fotos von Ihrer Arbeit und eine Stunde für Fragen zu Leistungen und Einsatzgebiet. Texte schreibe ich, Sie prüfen sie auf fachliche Richtigkeit.',
+        'Access to your website, domain and Google Business Profile, your price list or price range, real photos of your work and an hour for questions about services and service area. I write the texts; you check them for technical accuracy.',
+        'Доступ к сайту, домену и карточке Google, ваш прайс-лист или диапазон цен, настоящие фото ваших работ и час на вопросы об услугах и районе работы. Тексты пишу я, вы проверяете их по существу.',
+        'Доступ до сайту, домену та картки Google, ваш прайс-лист або діапазон цін, справжні фото ваших робіт і година на запитання про послуги та район роботи. Тексти пишу я, ви перевіряєте їх по суті.'
+      ),
+    ],
+  ],
   employersH: t('Für Arbeitgeber', 'For employers', 'Для работодателей', 'Для роботодавців'),
   employers: t(
     'Ich suche zusätzlich eine Festanstellung in der IT, mit DevOps und Platform Engineering als bestem Fit. Meinen Werdegang, offene Lücken und meine Belege habe ich in <a href="{{path:quereinstieg-devops-deutschland}}">Quereinstieg DevOps in Deutschland</a> zusammengefasst; den Lebenslauf gibt es als <a href="/resume-de.pdf">PDF (Deutsch)</a>.',

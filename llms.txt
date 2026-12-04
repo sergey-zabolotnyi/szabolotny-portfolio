@@ -7,11 +7,11 @@ Weitere Schreibweisen des Namens: Sergii Zabolotnyi, Sergey Zabolotnyi, Серг
 ## Leistungen
 
 - [Startseite](https://zabolotny.de/): Angebot, Praxisbeispiel, häufige Fragen zu GEO und KI-Automatisierung, Anfrage zum kostenlosen Kurz-Check
-- [Leistungen](https://zabolotny.de/leistungen/): GEO und lokales SEO, KI-Assistenten, Websites, MVP und Serverbetrieb mit Ablauf der Zusammenarbeit
+- [Leistungen](https://zabolotny.de/leistungen/): GEO und lokales SEO, KI-Assistenten, Websites, MVP und Serverbetrieb mit Ablauf der Zusammenarbeit und häufigen Fragen (SEO vs. GEO, Dauer bis zu Ergebnissen, Kosten)
 
 ## Projekte
 
-- [Kernbohr-Expert](https://zabolotny.de/projekte/kernbohr-expert/): Astro-Website, Richtpreis-Rechner mit PDF, Chat-Assistent Kerni, KI-Sortierung der E-Mails; unentgeltliches Pilotprojekt
+- [Kernbohr-Expert](https://zabolotny.de/projekte/kernbohr-expert/): Astro-Website, Richtpreis-Rechner mit PDF, Chat-Assistent Kerni, KI-Sortierung der E-Mails; unentgeltliches Pilotprojekt. Google Search Console, je 28 Tage: 7 Klicks vor dem Relaunch (05.10.–01.11.2026), 318 Klicks danach (05.11.–02.12.2026)
 - [MeisterMeld](https://zabolotny.de/projekte/meistermeld/): App für Handwerksbetriebe mit Berichten per Sprache und Foto und Auftragsverwaltung
 - [PflegeOasis](https://zabolotny.de/projekte/pflegeoasis/): Pflege-Portal mit Rechnern, Widerspruch-Generator und Ratgeber-Artikeln
 - [Alle Projekte](https://zabolotny.de/projekte/): Fallstudien, eigene Produkte und Lernprojekte
@@ -19,6 +19,7 @@ Weitere Schreibweisen des Namens: Sergii Zabolotnyi, Sergey Zabolotnyi, Серг
 ## Engineering Notes
 
 - [Alle Notizen](https://zabolotny.de/notizen/)
+- [GEO-Audit eines Handwerksbetriebs](https://zabolotny.de/notizen/geo-audit-handwerksbetrieb/): sieben konkrete Fehler einer Kernbohr-Website (Preise, Ortsseiten, NAP, Bing, YouTube) und Checkliste
 - [CI/CD für Next.js 15 auf dem VPS](https://zabolotny.de/notizen/ci-cd-nextjs-vps/): GitHub Actions, PM2-Reload, Caddy
 - [KI-Content mit Human-in-the-Loop](https://zabolotny.de/notizen/ki-content-human-in-the-loop/)
 - [Raus aus der Cloud: Homeserver mit Proxmox](https://zabolotny.de/notizen/homeserver-statt-cloud/)
@@ -34,6 +35,7 @@ Weitere Schreibweisen des Namens: Sergii Zabolotnyi, Sergey Zabolotnyi, Серг
 
 - Standort: Dresden, Sachsen, Deutschland
 - Sprachen der Website: Deutsch, Englisch, Russisch, Ukrainisch
+- Besucherstatistik ohne Cookies, kein Google Analytics
 - Keine Garantie für Platzierungen in Suchmaschinen oder Empfehlungen durch KI-Assistenten
 
 ## Contact

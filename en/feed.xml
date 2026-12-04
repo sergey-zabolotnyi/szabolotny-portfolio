@@ -6,7 +6,14 @@
   <atom:link href="https://zabolotny.de/en/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Practical notes by Serge Zabolotny, fullstack &amp; AI developer in Dresden: leaving the cloud with a home server – Proxmox, LXC containers, Nextcloud, Immich – plus access, Tailscale, Cloudflare Tunnel and backups.</description>
   <language>en</language>
-  <lastBuildDate>Tue, 27 Oct 2026 08:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 08:00:00 GMT</lastBuildDate>
+  <item>
+    <title>GEO audit of a trades business: seven errors and what we changed</title>
+    <link>https://zabolotny.de/en/notes/geo-audit-handwerksbetrieb/</link>
+    <guid isPermaLink="true">https://zabolotny.de/en/notes/geo-audit-handwerksbetrieb/</guid>
+    <pubDate>Fri, 04 Dec 2026 08:00:00 GMT</pubDate>
+    <description>A new website brings visitors, but AI search tools only recommend a business once its details are consistent and verifiable. Using Kernbohr-Expert in Dresden as an example, I show what an audit found on 4 December 2026.</description>
+  </item>
   <item>
     <title>Backup the 3-2-1 way and the restore test: a backup only counts once it has been restored</title>
     <link>https://zabolotny.de/en/notes/backup-3-2-1-restore-test-homelab/</link>

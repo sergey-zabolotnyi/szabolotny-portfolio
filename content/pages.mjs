@@ -422,7 +422,7 @@ export const CASES = [
     liveLabel: t('Kernbohr-Expert live ansehen', 'View Kernbohr-Expert live', 'Открыть Kernbohr-Expert', 'Відкрити Kernbohr-Expert'),
     related: ['pflegeoasis', 'meistermeld'],
     title: t('Kernbohr-Expert Dresden: Website, Preisrechner, KI-Assistent | Case Study', 'Kernbohr-Expert Dresden: website, price calculator, AI assistant | Case study', 'Kernbohr-Expert, Дрезден: сайт, калькулятор цены, ИИ-ассистент | Кейс', 'Kernbohr-Expert, Дрезден: сайт, калькулятор ціни, ШІ-асистент | Кейс'),
-    description: t('Case Study aus Dresden: Astro-Website, Richtpreis-Rechner mit PDF, Chat-Assistent Kerni, KI-Sortierung der E-Mails mit Telegram-Hinweis und lokale Sichtbarkeit.', 'Case study from Dresden: Astro website, price calculator with PDF, Kerni chat assistant, AI email triage with Telegram alerts and local visibility.', 'Кейс из Дрездена: сайт на Astro, калькулятор цены с PDF, чат-ассистент Kerni, ИИ-разбор почты с уведомлениями в Telegram и локальная видимость.', 'Кейс із Дрездена: сайт на Astro, калькулятор ціни з PDF, чат-асистент Kerni, ШІ-розбір пошти зі сповіщеннями в Telegram і локальна видимість.'),
+    description: t('Case Study aus Dresden: neue Website, Preisrechner mit PDF, KI-Assistent und lokale Sichtbarkeit. Google-Klicks in 28 Tagen: 7 vorher, 318 danach.', 'Case study from Dresden: Astro website, price calculator with PDF, Kerni chat assistant, AI email triage with Telegram alerts and local visibility.', 'Кейс из Дрездена: сайт на Astro, калькулятор цены с PDF, чат-ассистент Kerni, ИИ-разбор почты с уведомлениями в Telegram и локальная видимость.', 'Кейс із Дрездена: сайт на Astro, калькулятор ціни з PDF, чат-асистент Kerni, ШІ-розбір пошти зі сповіщеннями в Telegram і локальна видимість.'),
     kicker: t('Case Study · Website-Modernisierung · Handwerk', 'Case study · Website modernisation · Trades', 'Кейс · Модернизация сайта · Ремесло', 'Кейс · Модернізація сайту · Ремесло'),
     h1: t('Kernbohr-Expert Dresden: von der Preisfrage zur Anfrage', 'Kernbohr-Expert Dresden: from the price question to the enquiry', 'Kernbohr-Expert, Дрезден: от вопроса о цене к заявке', 'Kernbohr-Expert, Дрезден: від запитання про ціну до заявки'),
     lead: t('Für einen Dresdner Kernbohr-Betrieb entstanden eine schnelle Website, ein Richtpreis-Rechner, der KI-Assistent Kerni und eine automatische Sortierung der E-Mails.', 'A Dresden core-drilling company got a fast website, a price calculator, the Kerni AI assistant and automatic email triage.', 'Для дрезденской компании по алмазному бурению сделаны быстрый сайт, калькулятор цены, ИИ-ассистент Kerni и автоматический разбор почты.', 'Для дрезденської компанії з алмазного буріння зроблено швидкий сайт, калькулятор ціни, ШІ-асистента Kerni та автоматичний розбір пошти.'),
@@ -440,6 +440,15 @@ export const CASES = [
       [
         t('Umfang', 'Scope', 'Масштаб', 'Масштаб'),
         t('Astro-Website, Richtpreis-Rechner mit PDF, KI-Assistent Kerni, E-Mail-Sortierung mit Telegram-Hinweis, Google-Unternehmensprofil, YouTube-Kanal, Branchenverzeichnisse', 'Astro website, price calculator with PDF, Kerni AI assistant, email triage with Telegram alerts, Google Business Profile, YouTube channel, trade directories', 'Сайт на Astro, калькулятор цены с PDF, ИИ-ассистент Kerni, разбор почты с уведомлениями в Telegram, карточка Google, YouTube-канал, отраслевые каталоги', 'Сайт на Astro, калькулятор ціни з PDF, ШІ-асистент Kerni, розбір пошти зі сповіщеннями в Telegram, картка Google, YouTube-канал, галузеві каталоги'),
+      ],
+      [
+        t('Google-Suche', 'Google Search', 'Поиск Google', 'Пошук Google'),
+        t(
+          'Search Console, je 28 Tage: 7 Klicks vor dem Relaunch, 318 Klicks danach',
+          'Search Console, 28 days each: 7 clicks before the relaunch, 318 clicks after',
+          'Search Console, по 28 дней: 7 кликов до перезапуска, 318 кликов после',
+          'Search Console, по 28 днів: 7 кліків до перезапуску, 318 кліків після'
+        ),
       ],
       [
         t('Messung', 'Measurement', 'Измерение', 'Вимірювання'),
@@ -469,10 +478,10 @@ export const CASES = [
       { h2: t('Das Unternehmen', 'The company', 'Компания', 'Компанія') },
       {
         p: t(
-          'Kernbohr-Expert ist ein Dresdner Betrieb für Kernbohrungen und Wanddurchbrüche in Beton, Stahlbeton und Mauerwerk, mit Durchmessern von 14 bis 500 mm und Tiefen bis 2 m. Vor einem Auftrag steht meist die Preisfrage – dort setzt die Modernisierung an.',
-          'Kernbohr-Expert is a Dresden company for core drilling and wall openings in concrete, reinforced concrete and masonry, with diameters from 14 to 500 mm and depths up to 2 m. Before a job, the question is usually the price – that is where the modernisation starts.',
-          'Kernbohr-Expert — дрезденская компания по алмазному бурению и проёмам в стенах из бетона, железобетона и кирпичной кладки, диаметры от 14 до 500 мм, глубина до 2 м. Перед заказом обычно встаёт вопрос цены — с него и началась модернизация.',
-          'Kernbohr-Expert — дрезденська компанія з алмазного буріння та отворів у стінах із бетону, залізобетону й мурування, діаметри від 14 до 500 мм, глибина до 2 м. Перед замовленням зазвичай постає питання ціни — з нього й почалася модернізація.'
+          'Kernbohr-Expert ist ein Dresdner Betrieb für Kernbohrungen und Wanddurchbrüche in Beton, Stahlbeton und Mauerwerk, mit Durchmessern von 14 bis 500 mm und Tiefen bis 2 m (bis Ø 250 mm). Vor einem Auftrag steht meist die Preisfrage – dort setzt die Modernisierung an.',
+          'Kernbohr-Expert is a Dresden company for core drilling and wall openings in concrete, reinforced concrete and masonry, with diameters from 14 to 500 mm and depths up to 2 m (up to Ø 250 mm). Before a job, the question is usually the price – that is where the modernisation starts.',
+          'Kernbohr-Expert — дрезденская компания по алмазному бурению и проёмам в стенах из бетона, железобетона и кирпичной кладки, диаметры от 14 до 500 мм, глубина до 2 м (до Ø 250 мм). Перед заказом обычно встаёт вопрос цены — с него и началась модернизация.',
+          'Kernbohr-Expert — дрезденська компанія з алмазного буріння та отворів у стінах із бетону, залізобетону й мурування, діаметри від 14 до 500 мм, глибина до 2 м (до Ø 250 мм). Перед замовленням зазвичай постає питання ціни — з нього й почалася модернізація.'
         ),
       },
       { h2: t('Der Richtpreis-Rechner', 'The price calculator', 'Калькулятор ориентировочной цены', 'Калькулятор орієнтовної ціни') },
@@ -509,6 +518,61 @@ export const CASES = [
       { p: t('Außerhalb der Website kamen ein Google-Unternehmensprofil, ein YouTube-Kanal und Einträge in Gelbe Seiten und weiteren Branchenverzeichnissen dazu.', 'Beyond the website, a Google Business Profile, a YouTube channel and listings in Gelbe Seiten and other trade directories were added.', 'Помимо сайта созданы карточка в Google, YouTube-канал и записи в Gelbe Seiten и других отраслевых каталогах.', 'Крім сайту створено картку в Google, YouTube-канал і записи в Gelbe Seiten та інших галузевих каталогах.') },
       { h2: t('Rückmeldung des Inhabers', 'Feedback from the owner', 'Отзыв владельца', 'Відгук власника') },
       { p: t('Nach Aussage des Inhabers (Dezember 2026) gefallen ihm besonders der Rechner, der Assistent und die E-Mail-Sortierung. Er berichtet von ersten Kundenreaktionen, darunter eine Anfrage zur Teilnahme an einer Ausschreibung, und von wachsenden Besucherzahlen. Welchen Anteil einzelne Maßnahmen daran haben, ist nicht gemessen.', 'According to the owner (December 2026), he particularly likes the calculator, the assistant and the email triage. He reports first customer responses, including a request to take part in a tender, and growing visitor numbers. How much each measure contributed has not been measured.', 'По словам владельца (декабрь 2026), ему особенно нравятся калькулятор, ассистент и разбор почты. Он сообщает о первых откликах клиентов, включая приглашение участвовать в тендере, и о росте посещаемости. Вклад отдельных мер не измерялся.', 'За словами власника (грудень 2026), йому особливо подобаються калькулятор, асистент і розбір пошти. Він повідомляє про перші відгуки клієнтів, зокрема запрошення взяти участь у тендері, і про зростання відвідуваності. Внесок окремих заходів не вимірювався.') },
+      { h2: t('Ergebnis in der Google-Suche', 'Result in Google Search', 'Результат в поиске Google', 'Результат у пошуку Google') },
+      {
+        p: t(
+          'Vorher lief eine WordPress-Seite, die über Google kaum Besucher brachte. Die neue Website ist seit Anfang November 2026 online. Zahlen aus der Google Search Console (Websuche), jeweils 28 Tage:',
+          'Before, a WordPress site brought almost no visitors through Google. The new website has been online since early November 2026. Figures from Google Search Console (web search), 28 days each:',
+          'Раньше работал сайт на WordPress, который почти не приводил посетителей из Google. Новый сайт работает с начала ноября 2026. Данные Google Search Console (веб-поиск), по 28 дней:',
+          'Раніше працював сайт на WordPress, який майже не приводив відвідувачів із Google. Новий сайт працює з початку листопада 2026. Дані Google Search Console (вебпошук), по 28 днів:'
+        ),
+      },
+      {
+        table: {
+          narrow: true,
+          head: [t('Zeitraum', 'Period', 'Период', 'Період'), t('Klicks', 'Clicks', 'Клики', 'Кліки'), t('Impressionen', 'Impressions', 'Показы', 'Покази')],
+          rows: [
+            [t('05.10.–01.11.2026 (alte Seite)', '5 Oct – 1 Nov 2026 (old site)', '05.10–01.11.2026 (старый сайт)', '05.10–01.11.2026 (старий сайт)'), '7', '309'],
+            [t('05.11.–02.12.2026 (neue Seite)', '5 Nov – 2 Dec 2026 (new site)', '05.11–02.12.2026 (новый сайт)', '05.11–02.12.2026 (новий сайт)'), '318', t('18.702', '18,702', '18 702', '18 702')],
+          ],
+        },
+      },
+      {
+        ul: [
+          t(
+            'Suchanfrage „kernbohrung dresden“: durchschnittliche Position 1,6 in den letzten 28 Tagen (Search Console, Stand 04.12.2026)',
+            'Search query “kernbohrung dresden”: average position 1.6 over the last 28 days (Search Console, as of 4 Dec 2026)',
+            'Запрос «kernbohrung dresden»: средняя позиция 1,6 за последние 28 дней (Search Console, на 04.12.2026)',
+            'Запит «kernbohrung dresden»: середня позиція 1,6 за останні 28 днів (Search Console, станом на 04.12.2026)'
+          ),
+          t(
+            'Meiste Klicks nach der Startseite: Ratgeber-Artikel, vor allem „Kernbohrung für die Wärmepumpe“ (57 Klicks in 3 Monaten), danach die Seite zu Bohrdurchmessern (36)',
+            'Most clicks after the home page: guide articles, above all “core drilling for a heat pump” (57 clicks in 3 months), then the page on drilling diameters (36)',
+            'Больше всего кликов после главной — статьи-руководства, прежде всего «бурение под тепловой насос» (57 кликов за 3 месяца), затем страница о диаметрах (36)',
+            'Найбільше кліків після головної — статті-поради, передусім «буріння під тепловий насос» (57 кліків за 3 місяці), далі сторінка про діаметри (36)'
+          ),
+          t(
+            'Besucherstatistik ohne Cookies (Umami), 30 Tage bis 04.12.2026: 433 Besucher, 553 Besuche, 87 % aus Deutschland, 90 % der verweisenden Besuche von google.com',
+            'Cookieless visitor statistics (Umami), 30 days to 4 Dec 2026: 433 visitors, 553 visits, 87 % from Germany, 90 % of referred visits from google.com',
+            'Статистика без cookies (Umami), 30 дней до 04.12.2026: 433 посетителя, 553 визита, 87 % из Германии, 90 % переходов с google.com',
+            'Статистика без cookies (Umami), 30 днів до 04.12.2026: 433 відвідувачі, 553 візити, 87 % з Німеччини, 90 % переходів із google.com'
+          ),
+          t(
+            'Das Google-Unternehmensprofil wurde parallel überarbeitet und mit regelmäßigen Beiträgen gepflegt; bei der Suche „kernbohrung“ in Dresden erscheint der Betrieb im Kartenbereich',
+            'The Google Business Profile was revised in parallel and kept up with regular posts; for the search “kernbohrung” in Dresden the company appears in the map section',
+            'Параллельно приведена в порядок карточка Google с регулярными публикациями; по запросу «kernbohrung» в Дрездене компания показывается в блоке с картой',
+            'Паралельно впорядковано картку Google з регулярними публікаціями; за запитом «kernbohrung» у Дрездені компанія показується в блоці з картою'
+          ),
+        ],
+      },
+      {
+        callout: t(
+          '<strong>Einordnung:</strong> Website, Google-Profil und Verzeichnisse wurden gleichzeitig verbessert. Welchen Anteil jede einzelne Maßnahme hat, lässt sich nicht trennen. Ein Teil des Anstiegs ist auch normal, weil Google eine neue Seite erst nach und nach einordnet. Zahlen zu Aufträgen oder Umsatz nenne ich nicht, weil sie nicht gemessen werden.',
+          '<strong>Context:</strong> the website, the Google profile and the directories were improved at the same time. The share of each measure cannot be separated. Part of the rise is also normal, because Google only gradually ranks a new site. I give no figures on orders or revenue because they are not measured.',
+          '<strong>Оговорка:</strong> сайт, карточка Google и каталоги улучшались одновременно, вклад каждой меры отдельно не выделить. Часть роста — обычное дело: Google постепенно оценивает новый сайт. Цифр по заказам и выручке я не привожу, потому что они не измеряются.',
+          '<strong>Застереження:</strong> сайт, картку Google і каталоги покращували одночасно, внесок кожного заходу окремо не виділити. Частина зростання — звичайна річ: Google поступово оцінює новий сайт. Цифр щодо замовлень і виручки я не наводжу, бо вони не вимірюються.'
+        ),
+      },
       {
         h2: t(
           'Struktur für Suchmaschinen und KI-Assistenten',
@@ -567,10 +631,10 @@ export const CASES = [
       },
       {
         callout: t(
-          '<strong>Ehrlicher Hinweis:</strong> Das ist ein Pilotprojekt, und der Test stammt von einem Drittanbieter. Messwerte vor der Modernisierung liegen nicht vor, deshalb zeige ich nur den Stand danach. Offen sind laut Bericht Absätze mit Zahlen und Fakten sowie Links zu „Über uns“ und „Kontakt“. Gemessene Zahlen zu Anfragen oder Umsatz nennt diese Seite nicht.',
-          '<strong>Honest note:</strong> this is a pilot project, and the test comes from a third-party provider. There are no measurements from before the modernisation, so I only show the state afterwards. According to the report, paragraphs with numbers and facts and links to “About” and “Contact” are still open. This page gives no measured figures on enquiries or revenue.',
-          '<strong>Честная оговорка:</strong> это пилотный проект, а тест сделан сторонним сервисом. Измерений до модернизации нет, поэтому я показываю только состояние после. По отчёту остаются открытыми абзацы с цифрами и фактами, а также ссылки «О нас» и «Контакты». Измеренных цифр по заявкам или выручке эта страница не приводит.',
-          '<strong>Чесне застереження:</strong> це пілотний проєкт, а тест зроблено сторонньою службою. Вимірювань до модернізації немає, тому я показую лише стан після. За звітом лишаються відкритими абзаци з цифрами та фактами, а також посилання «Про нас» і «Контакти». Виміряних цифр щодо заявок чи виручки ця сторінка не наводить.'
+          '<strong>Ehrlicher Hinweis:</strong> Das ist ein Pilotprojekt, und der Test stammt von einem Drittanbieter. Für diesen Test gibt es keinen Wert vor der Modernisierung. Offen sind laut Bericht Absätze mit Zahlen und Fakten sowie Links zu „Über uns“ und „Kontakt“. Gemessene Zahlen zu Anfragen oder Umsatz nennt diese Seite nicht.',
+          '<strong>Honest note:</strong> this is a pilot project, and the test comes from a third-party provider. There is no score for this test from before the modernisation. According to the report, paragraphs with numbers and facts and links to “About” and “Contact” are still open. This page gives no measured figures on enquiries or revenue.',
+          '<strong>Честная оговорка:</strong> это пилотный проект, а тест сделан сторонним сервисом. Результата этого теста до модернизации нет. По отчёту остаются открытыми абзацы с цифрами и фактами, а также ссылки «О нас» и «Контакты». Измеренных цифр по заявкам или выручке эта страница не приводит.',
+          '<strong>Чесне застереження:</strong> це пілотний проєкт, а тест зроблено сторонньою службою. Результату цього тесту до модернізації немає. За звітом лишаються відкритими абзаци з цифрами та фактами, а також посилання «Про нас» і «Контакти». Виміряних цифр щодо заявок чи виручки ця сторінка не наводить.'
         ),
       },
     ],

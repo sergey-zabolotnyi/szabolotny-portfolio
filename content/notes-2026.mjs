@@ -14,6 +14,147 @@ const NOT_LEGAL = t(
 );
 
 export const NOTES_2026 = [
+  // ───────────────────────────────────────────────────────── GEO-Audit Handwerk
+  {
+    slug: 'geo-audit-handwerksbetrieb',
+    date: '2026-12-04',
+    tags: ['GEO', 'Lokales SEO', 'Handwerk', 'Schema.org', 'llms.txt', 'Bing', 'Google-Unternehmensprofil'],
+    related: ['ki-content-human-in-the-loop', 'ki-rechner-routinearbeit'],
+    title: t(
+      'GEO-Audit eines Handwerksbetriebs: was wir gefunden und behoben haben',
+      'GEO audit of a trades business: what we found and fixed',
+      'GEO-аудит ремесленной компании: что нашли и исправили',
+      'GEO-аудит ремісничої компанії: що знайшли та виправили'
+    ),
+    description: t(
+      'Praxisbericht aus Dresden: GEO-Audit einer Kernbohr-Website mit 62 von 100 Punkten, sieben konkrete Fehler, die Korrekturen und eine Checkliste für Ihren Betrieb.',
+      'Field report from Dresden: GEO audit of a core-drilling website scoring 62 out of 100, seven concrete errors, the fixes and a checklist for your business.',
+      'Отчёт из практики в Дрездене: GEO-аудит сайта компании по алмазному бурению на 62 из 100, семь конкретных ошибок, исправления и чек-лист для вашей фирмы.',
+      'Звіт із практики в Дрездені: GEO-аудит сайту компанії з алмазного буріння на 62 зі 100, сім конкретних помилок, виправлення й чек-лист для вашої фірми.'
+    ),
+    kicker: t('GEO · Lokales SEO · Praxis', 'GEO · Local SEO · Practice', 'GEO · Локальное SEO · Практика', 'GEO · Локальне SEO · Практика'),
+    h1: t(
+      'GEO-Audit eines Handwerksbetriebs: sieben Fehler und was wir geändert haben',
+      'GEO audit of a trades business: seven errors and what we changed',
+      'GEO-аудит ремесленной компании: семь ошибок и что мы изменили',
+      'GEO-аудит ремісничої компанії: сім помилок і що ми змінили'
+    ),
+    lead: t(
+      'Eine neue Website bringt Besucher, aber KI-Suchen empfehlen einen Betrieb erst, wenn Angaben stimmig und überprüfbar sind. Am Beispiel von Kernbohr-Expert in Dresden zeige ich, was ein Audit am 04.12.2026 gefunden hat.',
+      'A new website brings visitors, but AI search tools only recommend a business once its details are consistent and verifiable. Using Kernbohr-Expert in Dresden as an example, I show what an audit found on 4 December 2026.',
+      'Новый сайт приводит посетителей, но ИИ-поиск рекомендует фирму, только когда её данные согласованы и проверяемы. На примере Kernbohr-Expert в Дрездене показываю, что нашёл аудит 04.12.2026.',
+      'Новий сайт приводить відвідувачів, але ШІ-пошук рекомендує фірму, лише коли її дані узгоджені й перевірювані. На прикладі Kernbohr-Expert у Дрездені показую, що знайшов аудит 04.12.2026.'
+    ),
+    body: [
+      H('Ausgangslage', 'Starting point', 'Исходная ситуация', 'Вихідна ситуація'),
+      P(
+        'Kernbohr-Expert ist ein Dresdner Betrieb für Kernbohrungen und Wanddurchbrüche. Die alte WordPress-Seite brachte über Google kaum Besucher. Seit Anfang November 2026 läuft eine neue Website mit Preisrechner, Ratgeber-Artikeln und Chat-Assistent (<a href="{{path:kernbohr-expert}}">Fallstudie</a>). Laut Google Search Console kamen in den 28 Tagen vor dem Relaunch 7 Klicks aus der Websuche, in den 28 Tagen danach 318.',
+        'Kernbohr-Expert is a Dresden company for core drilling and wall openings. The old WordPress site brought almost no visitors through Google. Since early November 2026 a new website with a price calculator, guide articles and a chat assistant has been running (<a href="{{path:kernbohr-expert}}">case study</a>). According to Google Search Console, web search brought 7 clicks in the 28 days before the relaunch and 318 in the 28 days after.',
+        'Kernbohr-Expert — дрезденская компания по алмазному бурению и проёмам в стенах. Старый сайт на WordPress почти не приводил посетителей из Google. С начала ноября 2026 работает новый сайт с калькулятором цены, статьями-руководствами и чат-ассистентом (<a href="{{path:kernbohr-expert}}">кейс</a>). По данным Google Search Console, за 28 дней до перезапуска из веб-поиска пришло 7 кликов, за 28 дней после — 318.',
+        'Kernbohr-Expert — дрезденська компанія з алмазного буріння та отворів у стінах. Старий сайт на WordPress майже не приводив відвідувачів із Google. З початку листопада 2026 працює новий сайт із калькулятором ціни, статтями-порадами та чат-асистентом (<a href="{{path:kernbohr-expert}}">кейс</a>). За даними Google Search Console, за 28 днів до перезапуску з вебпошуку прийшло 7 кліків, за 28 днів після — 318.'
+      ),
+      P(
+        'Mehr Klicks heißen aber noch nicht, dass ChatGPT, Perplexity oder Google AI Overviews den Betrieb nennen. Deshalb folgte ein GEO-Audit: 73 Seiten, sechs Bereiche, jeweils 0 bis 100 Punkte. Die Gewichtung ist meine Arbeitsmethode, kein offizieller Standard.',
+        'More clicks do not yet mean that ChatGPT, Perplexity or Google AI Overviews name the business. So a GEO audit followed: 73 pages, six areas, 0 to 100 points each. The weighting is my working method, not an official standard.',
+        'Но больше кликов ещё не значит, что ChatGPT, Perplexity или Google AI Overviews называют фирму. Поэтому следом был GEO-аудит: 73 страницы, шесть областей, в каждой от 0 до 100 баллов. Веса — мой рабочий метод, а не официальный стандарт.',
+        'Але більше кліків ще не означає, що ChatGPT, Perplexity чи Google AI Overviews називають фірму. Тому далі був GEO-аудит: 73 сторінки, шість напрямів, у кожному від 0 до 100 балів. Ваги — мій робочий метод, а не офіційний стандарт.'
+      ),
+      {
+        table: {
+          narrow: true,
+          head: [t('Bereich', 'Area', 'Область', 'Напрям'), t('Punkte', 'Points', 'Баллы', 'Бали'), t('Gewicht', 'Weight', 'Вес', 'Вага')],
+          rows: [
+            [t('Zitierfähigkeit für KI', 'Citability for AI', 'Цитируемость для ИИ', 'Цитованість для ШІ'), '74', '25 %'],
+            [t('Bekanntheit außerhalb der Website', 'Presence beyond the website', 'Известность вне сайта', 'Відомість поза сайтом'), '14', '20 %'],
+            [t('Inhalt und Vertrauen (E-E-A-T)', 'Content and trust (E-E-A-T)', 'Контент и доверие (E-E-A-T)', 'Контент і довіра (E-E-A-T)'), '68', '20 %'],
+            [t('Technik', 'Technical', 'Техника', 'Техніка'), '88', '15 %'],
+            [t('Strukturierte Daten', 'Structured data', 'Структурированные данные', 'Структуровані дані'), '80', '10 %'],
+            [t('Plattformen (YouTube, Verzeichnisse)', 'Platforms (YouTube, directories)', 'Платформы (YouTube, каталоги)', 'Платформи (YouTube, каталоги)'), '56', '10 %'],
+            [t('<strong>Gesamt</strong>', '<strong>Total</strong>', '<strong>Итого</strong>', '<strong>Разом</strong>'), '<strong>62</strong>', ''],
+          ],
+        },
+      },
+      H('Die sieben Fehler', 'The seven errors', 'Семь ошибок', 'Сім помилок'),
+      {
+        ol: [
+          t(
+            '<strong>Falsche Preisbeispiele.</strong> In drei Texten stand „36 cm Mauerwerk kostet …“, die Zahl war aber der Preis für Beton. Für Mauerwerk gibt es in der Preisliste keinen eigenen Satz. Korrigiert auf „Beton“.',
+            '<strong>Wrong price examples.</strong> Three texts said “36 cm of masonry costs …”, but the figure was the price for concrete. The price list has no separate rate for masonry. Corrected to “concrete”.',
+            '<strong>Неверные примеры цен.</strong> В трёх текстах было «36 см кладки стоит …», но цифра была ценой для бетона. Отдельной ставки для кладки в прайсе нет. Исправлено на «бетон».',
+            '<strong>Неправильні приклади цін.</strong> У трьох текстах було «36 см мурування коштує …», але цифра була ціною для бетону. Окремої ставки для мурування в прайсі немає. Виправлено на «бетон».'
+          ),
+          t(
+            '<strong>Ein Versprechen ohne Einschränkung.</strong> „Ø 20–500 mm, bis 2 m Tiefe“ klang, als gelte die Tiefe für jeden Durchmesser. Laut Preisliste gilt sie bis Ø 250 mm. Ergänzt an 32 Stellen.',
+            '<strong>A promise without a limit.</strong> “Ø 20–500 mm, up to 2 m deep” sounded as if the depth applied to every diameter. According to the price list it applies up to Ø 250 mm. Added in 32 places.',
+            '<strong>Обещание без оговорки.</strong> «Ø 20–500 мм, до 2 м глубины» звучало так, будто глубина действует для любого диаметра. По прайсу — до Ø 250 мм. Дополнено в 32 местах.',
+            '<strong>Обіцянка без застереження.</strong> «Ø 20–500 мм, до 2 м глибини» звучало так, ніби глибина діє для будь-якого діаметра. За прайсом — до Ø 250 мм. Доповнено у 32 місцях.'
+          ),
+          t(
+            '<strong>Falscher Preis in den Daten für Suchmaschinen.</strong> Die strukturierten Daten nannten einen anderen Mindestpreis als die sichtbare Preisliste. Jetzt werden sie aus derselben Preisliste erzeugt wie die Seite.',
+            '<strong>Wrong price in the data for search engines.</strong> The structured data stated a different minimum price than the visible price list. Now it is generated from the same price list as the page.',
+            '<strong>Неверная цена в данных для поисковиков.</strong> В структурированных данных была другая минимальная цена, чем в видимом прайсе. Теперь они строятся из того же прайса, что и страница.',
+            '<strong>Неправильна ціна в даних для пошуковиків.</strong> У структурованих даних була інша мінімальна ціна, ніж у видимому прайсі. Тепер вони будуються з того самого прайсу, що й сторінка.'
+          ),
+          t(
+            '<strong>Sechs fast gleiche Ortsseiten.</strong> Die Seiten für Chemnitz, Zwickau, Bautzen, Görlitz, Cottbus und Berlin unterschieden sich fast nur im Ortsnamen; der Text war zu 78 % gleich. Solche Seiten wertet Google leicht als „Doorway Pages“. Neu geschrieben mit Entfernung, typischen Aufträgen und eigenen Fragen: 46 % Ähnlichkeit.',
+            '<strong>Six almost identical location pages.</strong> The pages for Chemnitz, Zwickau, Bautzen, Görlitz, Cottbus and Berlin differed almost only in the place name; 78 % of the text was the same. Google easily treats such pages as doorway pages. Rewritten with distance, typical jobs and their own questions: 46 % similarity.',
+            '<strong>Шесть почти одинаковых страниц городов.</strong> Страницы Chemnitz, Zwickau, Bautzen, Görlitz, Cottbus и Berlin отличались почти только названием; текст совпадал на 78 %. Такие страницы Google легко считает дорвеями. Переписаны с расстоянием, типичными заказами и своими вопросами: 46 % сходства.',
+            '<strong>Шість майже однакових сторінок міст.</strong> Сторінки Chemnitz, Zwickau, Bautzen, Görlitz, Cottbus і Berlin відрізнялися майже лише назвою; текст збігався на 78 %. Такі сторінки Google легко вважає дорвеями. Переписано з відстанню, типовими замовленнями та власними запитаннями: 46 % схожості.'
+          ),
+          t(
+            '<strong>Zwei E-Mail-Adressen.</strong> Auf der Website stand neben der Firmenadresse eine Gmail-Adresse, und genau diese tauchte in einem Branchenverzeichnis auf. Für KI-Systeme sehen abweichende Kontaktdaten wie zwei verschiedene Firmen aus. Jetzt gibt es überall nur noch eine Adresse.',
+            '<strong>Two email addresses.</strong> Next to the company address, the website showed a Gmail address, and exactly that one appeared in a trade directory. To AI systems, differing contact details look like two different companies. Now there is only one address everywhere.',
+            '<strong>Два e-mail.</strong> На сайте рядом с адресом фирмы был Gmail, и именно он попал в отраслевой каталог. Для ИИ-систем разные контакты выглядят как две разные фирмы. Теперь везде один адрес.',
+            '<strong>Два e-mail.</strong> На сайті поруч з адресою фірми був Gmail, і саме він потрапив до галузевого каталогу. Для ШІ-систем різні контакти виглядають як дві різні фірми. Тепер скрізь одна адреса.'
+          ),
+          t(
+            '<strong>Bing fehlte.</strong> Die Website war bei Google angemeldet, aber nicht bei Bing. ChatGPT-Suche und Microsoft Copilot greifen unter anderem auf den Bing-Index zurück. Jetzt: Bing Webmaster Tools und IndexNow, damit neue Seiten sofort gemeldet werden.',
+            '<strong>Bing was missing.</strong> The website was registered with Google, but not with Bing. ChatGPT search and Microsoft Copilot draw on the Bing index, among other sources. Now: Bing Webmaster Tools and IndexNow, so new pages are reported immediately.',
+            '<strong>Не было Bing.</strong> Сайт был подключён к Google, но не к Bing. Поиск ChatGPT и Microsoft Copilot опираются в том числе на индекс Bing. Теперь: Bing Webmaster Tools и IndexNow, чтобы новые страницы сразу отправлялись в индекс.',
+            '<strong>Не було Bing.</strong> Сайт був підключений до Google, але не до Bing. Пошук ChatGPT і Microsoft Copilot спираються зокрема на індекс Bing. Тепер: Bing Webmaster Tools і IndexNow, щоб нові сторінки одразу надсилалися до індексу.'
+          ),
+          t(
+            '<strong>YouTube ohne Verbindung zur Website.</strong> Der Betrieb hatte Videos von echten Baustellen, aber Website und Kanal verwiesen nicht aufeinander. Jetzt sind die Videos auf den passenden Seiten eingebunden (erst nach Klick, ohne Verbindung zu Google beim Seitenaufruf), mit Videodaten für Suchmaschinen; der Kanal ist in den Firmendaten der Website verknüpft.',
+            '<strong>YouTube without a link to the website.</strong> The company had videos from real job sites, but website and channel did not point to each other. Now the videos are embedded on the matching pages (only after a click, with no connection to Google on page load), with video data for search engines and the channel linked in the company data.',
+            '<strong>YouTube без связи с сайтом.</strong> У фирмы были видео с реальных объектов, но сайт и канал не ссылались друг на друга. Теперь видео встроены на подходящих страницах (загружаются только по клику, без соединения с Google при открытии страницы), с данными о видео для поисковиков и ссылкой на канал в данных о компании.',
+            '<strong>YouTube без зв’язку із сайтом.</strong> Фірма мала відео з реальних об’єктів, але сайт і канал не посилалися одне на одного. Тепер відео вбудовано на відповідних сторінках (завантажуються лише після кліку, без з’єднання з Google під час відкриття сторінки), з даними про відео для пошуковиків і посиланням на канал у даних про компанію.'
+          ),
+        ],
+      },
+      H('Der größte Hebel liegt außerhalb der Website', 'The biggest lever lies outside the website', 'Главный рычаг — за пределами сайта', 'Головний важіль — поза сайтом'),
+      P(
+        'Die niedrigste Punktzahl hatte nicht die Website, sondern die Bekanntheit außerhalb: 14 von 100. KI-Systeme empfehlen eher Betriebe, die sie an mehreren unabhängigen Stellen mit denselben Angaben finden. Deshalb pflegt der Inhaber jetzt das Google-Unternehmensprofil mit regelmäßigen Beiträgen und trägt den Betrieb in Branchenverzeichnisse ein, überall mit demselben Namen, derselben Adresse, Telefonnummer und E-Mail.',
+        'The lowest score was not for the website but for presence beyond it: 14 out of 100. AI systems tend to recommend businesses they find in several independent places with the same details. So the owner now maintains the Google Business Profile with regular posts and lists the company in trade directories, everywhere with the same name, address, phone number and email.',
+        'Самый низкий балл получил не сайт, а известность вне его: 14 из 100. ИИ-системы охотнее рекомендуют фирмы, которые находят в нескольких независимых местах с одинаковыми данными. Поэтому владелец теперь ведёт карточку Google с регулярными публикациями и регистрирует фирму в отраслевых каталогах — везде с одним названием, адресом, телефоном и e-mail.',
+        'Найнижчий бал отримав не сайт, а відомість поза ним: 14 зі 100. ШІ-системи охочіше рекомендують фірми, які знаходять у кількох незалежних місцях з однаковими даними. Тому власник тепер веде картку Google з регулярними публікаціями та реєструє фірму в галузевих каталогах — скрізь з однаковою назвою, адресою, телефоном і e-mail.'
+      ),
+      H('Checkliste für Ihren Betrieb', 'Checklist for your business', 'Чек-лист для вашей фирмы', 'Чек-лист для вашої фірми'),
+      {
+        ol: [
+          t('Stimmen alle Preise und Beispiele in Texten mit Ihrer aktuellen Preisliste überein?', 'Do all prices and examples in your texts match your current price list?', 'Совпадают ли все цены и примеры в текстах с вашим актуальным прайсом?', 'Чи збігаються всі ціни та приклади в текстах із вашим актуальним прайсом?'),
+          t('Haben Leistungsversprechen die Einschränkungen, die im Angebot gelten?', 'Do service promises carry the limits that apply in your quotes?', 'Есть ли у обещаний те же оговорки, что и в ваших предложениях?', 'Чи мають обіцянки ті самі застереження, що й ваші пропозиції?'),
+          t('Sind Name, Adresse, Telefon und E-Mail auf Website, Google-Profil und in allen Verzeichnissen identisch?', 'Are name, address, phone and email identical on the website, Google profile and in all directories?', 'Одинаковы ли название, адрес, телефон и e-mail на сайте, в карточке Google и во всех каталогах?', 'Чи однакові назва, адреса, телефон і e-mail на сайті, у картці Google та в усіх каталогах?'),
+          t('Hat jede Ortsseite einen eigenen Inhalt, der nur für diesen Ort stimmt?', 'Does each location page have its own content that is true only for that place?', 'Есть ли у каждой страницы города свой текст, верный только для этого места?', 'Чи має кожна сторінка міста власний текст, правдивий лише для цього місця?'),
+          t('Ist die Website bei Google Search Console und Bing Webmaster Tools angemeldet?', 'Is the website registered with Google Search Console and Bing Webmaster Tools?', 'Подключён ли сайт к Google Search Console и Bing Webmaster Tools?', 'Чи підключено сайт до Google Search Console і Bing Webmaster Tools?'),
+          t('Verweisen Website, Google-Profil und YouTube-Kanal aufeinander?', 'Do the website, Google profile and YouTube channel point to each other?', 'Ссылаются ли сайт, карточка Google и YouTube-канал друг на друга?', 'Чи посилаються сайт, картка Google і YouTube-канал одне на одного?'),
+        ],
+      },
+      {
+        callout: t(
+          '<strong>Einordnung:</strong> Ein Audit zeigt Schwachstellen, es garantiert keine Platzierung bei Google und keine Empfehlung durch KI-Assistenten. Die Wirkung der Korrekturen vom 04.12.2026 lässt sich frühestens in einigen Wochen beurteilen; ich ergänze diese Notiz dann mit Zahlen.',
+          '<strong>Context:</strong> an audit shows weaknesses; it guarantees neither a ranking on Google nor a recommendation by AI assistants. The effect of the fixes from 4 December 2026 can be judged in a few weeks at the earliest; I will then update this note with figures.',
+          '<strong>Оговорка:</strong> аудит показывает слабые места, но не гарантирует ни позиций в Google, ни рекомендаций ИИ-ассистентов. Эффект исправлений от 04.12.2026 можно оценить не раньше чем через несколько недель; тогда я дополню эту заметку цифрами.',
+          '<strong>Застереження:</strong> аудит показує слабкі місця, але не гарантує ні позицій у Google, ні рекомендацій ШІ-асистентів. Ефект виправлень від 04.12.2026 можна оцінити не раніше ніж за кілька тижнів; тоді я доповню цю нотатку цифрами.'
+        ),
+      },
+      P(
+        'Sie möchten wissen, wie Ihr Betrieb dasteht? Der <a href="/#check">kostenlose Kurz-Check</a> dauert 15 Minuten.',
+        'Want to know where your business stands? The <a href="/en/#check">free quick check</a> takes 15 minutes.',
+        'Хотите узнать, как обстоят дела у вашей фирмы? <a href="/ru/#check">Бесплатный экспресс-аудит</a> занимает 15 минут.',
+        'Хочете дізнатися, як справи у вашої фірми? <a href="/ua/#check">Безкоштовний експрес-аудит</a> триває 15 хвилин.'
+      ),
+    ],
+  },
   // ───────────────────────────────────────────────────────── CRA
   {
     slug: 'cra-meldepflicht-11-september-2026',
