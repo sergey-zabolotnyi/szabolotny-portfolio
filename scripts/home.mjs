@@ -113,6 +113,18 @@ ${body}
         hasOfferCatalog: { '@type': 'OfferCatalog', name: H.servicesH[l], itemListElement: H.services.map(([n, d]) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name: n[l], description: d[l], provider: { '@id': `${SITE}/#service` } } })) } },
       { '@type': 'FAQPage', '@id': `${url}#faq`, inLanguage: LANG[l].ld, mainEntity: H.faq.map(([q, a]) => ({ '@type': 'Question', name: q[l], acceptedAnswer: { '@type': 'Answer', text: a[l] } })) },
     ];
+    const X = H.xray;
+    const zstyle = (z) => `left:${z.box[0]}%;top:${z.box[1]}%;width:${z.box[2]}%;height:${z.box[3]}%`;
+    const xray = `<section class="white xray-sec" id="roentgen"><div class="w">
+<h2>${x(X.h)}</h2><p class="lead">${x(X.lead)}</p>
+<div class="xray" data-xray>
+<img src="/assets/home/kernbohr-xray.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="${escAttr(X.alt[l])}">
+<div class="bp" aria-hidden="true">${X.zones.map((z) => `<div class="z" data-z="${z.id}" style="${zstyle(z)}"><b>${esc(z.key)}</b><span>${esc(z.val)}</span></div>`).join('')}</div>
+<div class="ring" aria-hidden="true"></div>
+</div>
+<div class="xray-ui"><div class="chips" role="group" aria-label="${escAttr(X.group[l])}">${X.zones.map((z, i) => `<button type="button" data-go="${z.id}" aria-pressed="${i === 2}">${x(z.name)}</button>`).join('')}</div>
+<div class="xray-info" aria-live="polite">${X.zones.map((z, i) => `<div data-info="${z.id}"${i === 2 ? '' : ' class="off"'}><p>${x(z.text)}</p><dl>${z.data.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl></div>`).join('')}</div>
+<p class="note">${x(X.note)}</p></div></div></section>`;
     const body = `<section class="hero"><div class="w"><div class="copy">
 <h1>${x(H.h1)}</h1>
 <p>${x(H.lead)}</p>
@@ -122,6 +134,7 @@ ${body}
 <div class="stage"><svg viewBox="0 0 600 600" aria-hidden="true" fill="none"><circle cx="300" cy="300" r="270" stroke="#d8e1e3" stroke-width="2"/><circle cx="300" cy="300" r="222" stroke="#e3eef0" stroke-width="64"/><circle cx="300" cy="300" r="150" stroke="#f2b08a" stroke-width="2" stroke-dasharray="3 9"/></svg>
 <div class="phone p1"><img fetchpriority="high" src="/assets/home/kernbohr-rechner.webp" width="780" height="1328" alt="${escAttr(H.altCalc[l])}"></div>
 <div class="phone p2"><img src="/assets/home/kernbohr-kerni.webp" width="780" height="1328" alt="${escAttr(H.altChat[l])}"></div></div></div></section>
+${xray}
 <section class="case" id="praxis"><div class="w"><h2>${x(H.caseH)}</h2>
 <p class="intro">${x(H.caseLead)}</p>
 <ol class="path">${H.steps.map(([h, p]) => `<li><h3>${x(h)}</h3><p>${x(p)}</p></li>`).join('\n')}</ol>${photos}
