@@ -895,53 +895,59 @@
 
 <!-- CAL.COM SCRIPT -->
 <script>
-(function (C, A, L) {
-  let p = function (a, ar) { a.q.push(ar); };
-  let d = C.document;
-  C.Cal = C.Cal || function () {
-    let cal = C.Cal;
-    let ar = arguments;
-    if (!cal.loaded) {
-      cal.ns = {};
-      cal.q = cal.q || [];
-      d.head.appendChild(d.createElement("script")).src = A;
-      cal.loaded = true;
-    }
-    if (ar[0] === L) { return; }
-    if (typeof ar[0] === "function") { p(cal, ar); return; }
-    let api = cal.ns[ar[0]];
-    if (!api) {
-      api = cal.ns[ar[0]] = function () { p(api, arguments); };
-      api.q = [];
-      p(cal, ["initNamespace", ar[0]]);
-    }
-    api.apply(this, Array.from(ar).slice(1));
-  };
-})(window, "https://app.cal.com/embed/embed.js", "init");
+// Cal.com wird erst nach Klick auf "Termin buchen" geladen: vorher keine Verbindung zu cal.com, kein Cookie.
+function loadCal() {
+  (function (C, A, L) {
+    let p = function (a, ar) { a.q.push(ar); };
+    let d = C.document;
+    C.Cal = C.Cal || function () {
+      let cal = C.Cal;
+      let ar = arguments;
+      if (!cal.loaded) {
+        cal.ns = {};
+        cal.q = cal.q || [];
+        d.head.appendChild(d.createElement("script")).src = A;
+        cal.loaded = true;
+      }
+      if (ar[0] === L) { return; }
+      if (typeof ar[0] === "function") { p(cal, ar); return; }
+      let api = cal.ns[ar[0]];
+      if (!api) {
+        api = cal.ns[ar[0]] = function () { p(api, arguments); };
+        api.q = [];
+        p(cal, ["initNamespace", ar[0]]);
+      }
+      api.apply(this, Array.from(ar).slice(1));
+    };
+  })(window, "https://app.cal.com/embed/embed.js", "init");
 
-Cal("init", "serge", { origin: "https://cal.com" });
-Cal("serge", "ui", {
-  theme: "dark",
-  cssVarsPerTheme: {
-    dark: {
-      "cal-brand": "#f2b08a",
-      "cal-brand-emphasis": "#f8cdb5",
-      "cal-brand-text": "#0f3a44",
-      "cal-bg": "#0f3a44",
-      "cal-bg-emphasis": "#174953",
-      "cal-text": "#f3f6f6",
-      "cal-border": "rgba(242,176,138,0.35)"
+  Cal("init", "serge", { origin: "https://cal.com" });
+  Cal("serge", "ui", {
+    theme: "dark",
+    cssVarsPerTheme: {
+      dark: {
+        "cal-brand": "#f2b08a",
+        "cal-brand-emphasis": "#f8cdb5",
+        "cal-brand-text": "#0f3a44",
+        "cal-bg": "#0f3a44",
+        "cal-bg-emphasis": "#174953",
+        "cal-text": "#f3f6f6",
+        "cal-border": "rgba(242,176,138,0.35)"
+      }
     }
-  }
+  });
+}
+document.addEventListener('click', function (e) {
+  if (!e.target.closest('#calFloatBtn')) return;
+  if (!window.Cal) loadCal();
+  Cal.ns.serge('modal', { calLink: 'serge-zabolotny/30min', config: { layout: 'month_view' } });
 });
 </script>
 
 <!-- FLOATING BUTTON -->
 <button
   id="calFloatBtn"
-  data-cal-namespace="serge"
-  data-cal-link="serge-zabolotny/30min"
-  data-cal-config='{"layout":"month_view"}'
+  type="button"
 >
   <span class="cal-pulse"></span>
   <span class="cal-icon">
