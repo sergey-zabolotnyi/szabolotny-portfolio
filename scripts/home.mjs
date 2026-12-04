@@ -118,7 +118,7 @@ ${body}
     const xray = `<section class="white xray-sec" id="roentgen"><div class="w">
 <h2>${x(X.h)}</h2><p class="lead">${x(X.lead)}</p>
 <div class="xray" data-xray>
-<img src="/assets/home/kernbohr-xray.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="${escAttr(X.alt[l])}">
+<img src="/assets/home/kernbohr-xray.webp" width="1600" height="854" loading="lazy" decoding="async" alt="${escAttr(X.alt[l])}">
 <div class="bp" aria-hidden="true">${X.zones.map((z) => `<div class="z" data-z="${z.id}" style="${zstyle(z)}"><b>${esc(z.key)}</b><span>${esc(z.val)}</span></div>`).join('')}</div>
 <div class="ring" aria-hidden="true"></div>
 </div>
