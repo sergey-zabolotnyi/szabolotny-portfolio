@@ -45,3 +45,16 @@ Content lives in the `CONTENT` dict of `scripts/build-cv.py`. The German page li
 ## Project thumbnails
 
 `assets/thumbs/*.webp` (800×500) are screenshots of the project sites, taken from local builds of their repositories. They are listed in `SHOTS` (content/home.mjs) and in the project cards of `ueber-mich/index.html`. Entries without a screenshot show a name tile.
+
+## Photos on the home page (optional slots)
+
+A slot is rendered only when its file exists. Add the file, then run `node scripts/build-pages.mjs` and commit.
+
+| File | Size | Where |
+|---|---|---|
+| `assets/photos/kernbohr-baustelle.webp` | 1200×800 | Kernbohr case block on the home page (only with permission, no faces) |
+| `assets/photos/telegram-hinweis.webp` | 1200×800 | same block; hide all personal data first |
+| `assets/thumbs/dreamdeck.webp` | 800×500 | DreamDeck card on the projects page (replaces the name tile) |
+| `assets/thumbs/salcutan.webp` | 800×500 | Trockenbauservice Salcutan card |
+
+Captions and alt texts for photos: `content/media.mjs`. Icons: `content/icons.mjs`.
