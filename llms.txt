@@ -39,6 +39,13 @@ Weitere Schreibweisen des Namens: Sergii Zabolotnyi, Sergey Zabolotnyi, Серг
 - [Raus aus der Cloud: Homeserver mit Proxmox](https://zabolotny.de/notizen/homeserver-statt-cloud/)
 - [Zero Trust fürs Homelab](https://zabolotny.de/notizen/zero-trust-homelab/): Cloudflare Tunnel und Access, Tailscale
 
+## Ratgeber für Handwerker (Russisch)
+
+Kostenlose Schritt-für-Schritt-Anleitungen auf Russisch für russischsprachige Handwerker und kleine Betriebe in Deutschland.
+
+- [Полезное для мастеров](https://zabolotny.de/ru/poleznoe/): Übersicht
+- [Карточка фирмы в Google Maps](https://zabolotny.de/ru/poleznoe/kartochka-google-maps/): Google-Unternehmensprofil anlegen, Kategorie, Servicegebiet, Bestätigung per Video, Bewertungen, einheitliche Firmendaten
+
 ## Über Serge Zabolotny
 
 - [Über mich](https://zabolotny.de/ueber-mich/): Arbeitsweise, Fähigkeiten, eigene Produkte, Kundenstimme

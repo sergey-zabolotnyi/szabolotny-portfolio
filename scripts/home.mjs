@@ -68,7 +68,7 @@ ${ld({ '@context': 'https://schema.org', '@graph': graph })}
 <body>
 <a class="skip" href="#main">${x(H.skip)}</a>
 <header><div class="w"><a class="logo" href="${home}"><span class="mono" aria-hidden="true">SZ</span>${esc(LANG[l].name)}</a>
-<nav aria-label="Navigation"><a href="${home}#praxis">${x(H.nav.case)}</a><a href="${SERVICES.slugs[l]}">${x(H.nav.services)}</a><a href="${projectsPath(l)}">${x(H.nav.projects)}</a><a href="${indexPath(l)}">${x(H.nav.blog)}</a><a href="${aboutPath(l)}">${x(H.nav.about)}</a></nav>
+<nav aria-label="Navigation"><a href="${home}#praxis">${x(H.nav.case)}</a><a href="${SERVICES.slugs[l]}">${x(H.nav.services)}</a><a href="${projectsPath(l)}">${x(H.nav.projects)}</a><a href="${indexPath(l)}">${x(H.nav.blog)}</a>${l === 'ru' ? '<a href="/ru/poleznoe/">Полезное</a>' : ''}<a href="${aboutPath(l)}">${x(H.nav.about)}</a></nav>
 <div class="lang">${LANGS.map((o) => `<a href="${paths[o]}" hreflang="${LANG[o].hreflang}"${o === l ? ' aria-current="true"' : ''}>${o.toUpperCase()}</a>`).join('')}</div>
 <a class="btn sun" href="${home}#check">${x(H.nav.check)}</a></div></header>
 <main id="main">
