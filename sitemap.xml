@@ -1082,5 +1082,23 @@
     <xhtml:link rel="alternate" hreflang="uk" href="https://zabolotny.de/ua/notes/quereinstieg-devops-deutschland/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://zabolotny.de/notizen/quereinstieg-devops-deutschland/"/>
   </url>
+  <url>
+    <loc>https://zabolotny.de/ru/poleznoe/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zabolotny.de/ru/poleznoe/"/>
+  </url>
+  <url>
+    <loc>https://zabolotny.de/ru/poleznoe/kartochka-google-maps/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zabolotny.de/ru/poleznoe/kartochka-google-maps/"/>
+  </url>
+  <url>
+    <loc>https://zabolotny.de/ru/poleznoe/angebot-pismo-chatgpt/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zabolotny.de/ru/poleznoe/angebot-pismo-chatgpt/"/>
+  </url>
 <!-- generated-pages:end -->
 </urlset>

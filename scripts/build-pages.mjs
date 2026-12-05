@@ -4,6 +4,7 @@
 //   - notes          /notizen/<slug>/,  /en|ru|ua/notes/<slug>/     (4 languages) content/pages.mjs
 //   - series         /notizen/<slug>/,  /en|ru|ua/notes/<slug>/     (4 languages) content/series.mjs
 //   - note indexes   /notizen/, /en|ru|ua/notes/
+//   - guides         /ru/poleznoe/, /ru/poleznoe/<slug>/          (Russian only)  content/guides-ru.mjs
 // Every generated page has a language switcher (flags) and hreflang alternates.
 // and the generated block in sitemap.xml (with hreflang alternates for translated pages).
 //
@@ -24,6 +25,7 @@ import { SERVICE_PAGES } from '../content/service-pages.mjs';
 import { tourHtml, scoresHtml } from './tour.mjs';
 import { createHome, homePath, projectsPath, aboutPath } from './home.mjs';
 import { HOME } from '../content/home.mjs';
+import { GUIDES_RU, GUIDES_INDEX } from '../content/guides-ru.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const SITE = 'https://zabolotny.de';
@@ -125,8 +127,13 @@ const casePath = (slug, lang) => (lang === 'de' ? `/projekte/${slug}/` : `/${lan
 const servicesPath = (lang) => SERVICES.slugs[lang];
 const servicePagePath = (slug, lang) => `${SERVICES.slugs[lang]}${slug}/`;
 const indexPath = (lang) => (lang === 'de' ? '/notizen/' : `/${lang}/notes/`);
+const guidesPath = '/ru/poleznoe/';
+const guidePath = (slug) => `${guidesPath}${slug}/`;
+// Russian-only pages: the switcher sends other languages to their home page, hreflang lists only ru.
+const ruOnlyLangPaths = (path) => Object.fromEntries(LANGS.map((l) => [l, l === 'ru' ? path : LANG[l].home]));
 const bySlug = (slug) => SERIES.find((s) => s.slug === slug) ?? NOTES.find((n) => n.slug === slug) ?? CASES.find((c) => c.slug === slug);
 const pathFor = (slug, lang) => {
+  if (GUIDES_RU.some((g) => g.slug === slug)) return guidePath(slug);
   if (CASES.some((c) => c.slug === slug)) return casePath(slug, lang);
   if (SERVICE_PAGES.some((p) => p.slug === slug)) return servicePagePath(slug, lang);
   if (SERIES.some((s) => s.slug === slug) || NOTES.some((n) => n.slug === slug)) return seriesPath(slug, lang);
@@ -153,12 +160,12 @@ const langSwitch = (lang, paths) =>
 const ogFor = (slug, lang) => (slug && existsSync(join(ROOT, 'assets/og', `${slug}.${lang}.jpg`)) ? `${SITE}/assets/og/${slug}.${lang}.jpg` : OG_IMAGE);
 const feedPath = (lang) => (lang === 'de' ? '/feed.xml' : `/${lang}/feed.xml`);
 
-function head({ lang = 'de', title, description, path, type = 'article', extra = '', langPaths, ogSlug }) {
+function head({ lang = 'de', title, description, path, type = 'article', extra = '', langPaths, ogSlug, alts }) {
   const L = LANG[lang];
   const OG = ogFor(ogSlug, lang);
   const U = UI[lang];
   const url = SITE + path;
-  const alt = altList(langPaths)
+  const alt = (alts ?? altList(langPaths))
     .map((a) => `<link rel="alternate" hreflang="${a.hreflang}" href="${SITE + a.path}">`)
     .join('\n') + '\n';
   return `<!DOCTYPE html>
@@ -199,7 +206,7 @@ ${extra}
     <a href="${projectsPath(lang)}">${U.projects}</a>
     <a href="${servicesPath(lang)}">${U.services}</a>
     <a href="${indexPath(lang)}">${U.notes}</a>
-    <a href="${aboutPath(lang)}">${HOME.nav.about[lang]}</a>
+    ${lang === 'ru' ? `<a href="${guidesPath}">${GUIDES_INDEX.navLabel}</a>\n    ` : ''}<a href="${aboutPath(lang)}">${HOME.nav.about[lang]}</a>
   </nav>
   ${langSwitch(lang, langPaths)}
   <a class="btn primary" href="${L.home}#check">${esc(HOME.nav.check[lang])}</a>
@@ -633,6 +640,81 @@ ${sp.faq.map(([q, a]) => `<h3>${esc(tr(q, lang))}</h3>\n<p>${x(a)}</p>`).join('\
   );
 }
 
+// ---------- guides for tradespeople (Russian only) ----------
+function guidesIndexPage() {
+  const lang = 'ru', L = LANG.ru, U = UI.ru, T = GUIDES_INDEX;
+  const path = guidesPath;
+  const list = {
+    '@context': 'https://schema.org', '@type': 'CollectionPage', name: T.h1, description: T.description,
+    url: SITE + path, inLanguage: L.ld, author: authorLd(lang),
+    hasPart: GUIDES_RU.map((g) => ({ '@type': 'Article', headline: g.h1, url: SITE + guidePath(g.slug), datePublished: g.date })),
+  };
+  const crumbs = [[U.start, L.home], [T.navLabel, path]];
+  return (
+    head({
+      lang, title: T.title, description: T.description, path, type: 'website',
+      langPaths: ruOnlyLangPaths(path), alts: [{ hreflang: 'ru', path }], extra: ld(list) + '\n' + ld(breadcrumbLd(crumbs)),
+    }) +
+    `
+<p class="crumbs"><a href="${L.home}">${U.start}</a> / ${esc(T.navLabel)}</p>
+<p class="kicker">${esc(T.kicker)}</p>
+<h1>${esc(T.h1)}</h1>
+<p class="lead">${esc(T.lead)}</p>
+<div class="cards">
+${GUIDES_RU.map((g) => card(guidePath(g.slug), `${g.kicker} · ${g.steps}`, g.h1, g.lead)).join('\n')}
+</div>
+<h2>${esc(T.soonH)}</h2>
+<ul>
+${T.soon.map((x) => `  <li>${esc(x)}</li>`).join('\n')}
+</ul>
+<section class="cta">
+  <h2>${esc(T.ctaH)}</h2>
+  <p>${esc(T.ctaP)}</p>
+  <a class="btn primary" href="${L.home}#check">${U.contactBtn}</a>
+</section>
+` +
+    foot(lang)
+  );
+}
+
+function guidePage(g) {
+  const lang = 'ru', L = LANG.ru, U = UI.ru, T = GUIDES_INDEX;
+  const path = guidePath(g.slug);
+  const crumbs = [[U.start, L.home], [T.navLabel, guidesPath], [g.h1, path]];
+  const art = {
+    '@context': 'https://schema.org', '@type': 'Article', headline: g.h1, description: g.description,
+    datePublished: g.date, dateModified: g.date, inLanguage: L.ld, image: OG_IMAGE, keywords: g.tags.join(', '),
+    author: authorLd(lang), mainEntityOfPage: SITE + path,
+    isPartOf: { '@type': 'CollectionPage', name: T.h1, url: SITE + guidesPath },
+  };
+  const others = GUIDES_RU.filter((o) => o.slug !== g.slug);
+  return (
+    head({
+      lang, title: `${g.title} | ${L.name}`, description: g.description, path,
+      langPaths: ruOnlyLangPaths(path), alts: [{ hreflang: 'ru', path }], extra: ld(art) + '\n' + ld(breadcrumbLd(crumbs)),
+    }) +
+    `
+<p class="crumbs"><a href="${L.home}">${U.start}</a> / <a href="${guidesPath}">${esc(T.navLabel)}</a></p>
+<p class="kicker">${esc(g.kicker)}</p>
+<h1>${esc(g.h1)}</h1>
+<p class="lead">${esc(g.lead)}</p>
+<p class="byline">${L.name} · <time datetime="${g.date}">${fmtDate(g.date, lang)}</time> · ${esc(g.steps)}</p>
+${tagsHtml(g.tags)}
+<div class="guide">
+${renderBody(g.body, lang)}
+</div>
+${others.length ? `<h2>${U.related}</h2>\n<div class="cards">\n${others.map((o) => card(guidePath(o.slug), o.kicker, o.h1, o.lead)).join('\n')}\n</div>` : ''}
+<section class="cta">
+  <h2>Застряли на каком-то шаге?</h2>
+  <p>Напишите, на каком именно, и пришлите ссылку на свою карточку или сайт. Посмотрю и подскажу бесплатно.</p>
+  <a class="btn primary" href="${L.home}#check">${U.contactBtn}</a>
+  <a class="btn" href="${guidesPath}">Все инструкции</a>
+</section>
+` +
+    foot(lang)
+  );
+}
+
 // ---------- RSS feeds (one per language) ----------
 const xmlEsc = (x) => String(x).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 function feedFor(lang) {
@@ -673,6 +755,8 @@ const outputs = [
   ...CASES.flatMap((c) => LANGS.map((l) => [`${casePath(c.slug, l).slice(1)}index.html`, banded(casePage(c, l))])),
   ...NOTES.flatMap((n) => LANGS.map((l) => [`${seriesPath(n.slug, l).slice(1)}index.html`, banded(articlePage(n, l, { series: false }))])),
   ...SERIES.flatMap((s) => LANGS.map((l) => [`${seriesPath(s.slug, l).slice(1)}index.html`, banded(articlePage(s, l, { series: true }))])),
+  [`${guidesPath.slice(1)}index.html`, banded(guidesIndexPage())],
+  ...GUIDES_RU.map((g) => [`${guidePath(g.slug).slice(1)}index.html`, banded(guidePage(g))]),
 ];
 
 // ---------- sitemap block ----------
@@ -688,6 +772,8 @@ function sitemapBlock() {
   for (const c of CASES) for (const l of LANGS) out += entry(casePath(c.slug, l), l === 'de' ? '0.8' : '0.7', '2026-10-25', altList(pathsByLang((x) => casePath(c.slug, x))));
   for (const l of LANGS) out += entry(indexPath(l), l === 'de' ? '0.7' : '0.6', '2026-10-25', altList(pathsByLang(indexPath)));
   for (const s of [...SERIES, ...NOTES]) for (const l of LANGS) out += entry(seriesPath(s.slug, l), l === 'de' ? '0.7' : '0.6', s.date, altList(pathsByLang((x) => seriesPath(s.slug, x))));
+  out += entry(guidesPath, '0.7', GUIDES_INDEX.date, [{ hreflang: 'ru', path: guidesPath }]);
+  for (const g of GUIDES_RU) out += entry(guidePath(g.slug), '0.7', g.date, [{ hreflang: 'ru', path: guidePath(g.slug) }]);
   return `${SM_START}\n${out}${SM_END}\n`;
 }
 function sitemapFile() {
