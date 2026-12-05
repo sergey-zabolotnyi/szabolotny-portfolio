@@ -700,7 +700,9 @@ function guidePage(g) {
 <p class="lead">${esc(g.lead)}</p>
 <p class="byline">${L.name} · <time datetime="${g.date}">${fmtDate(g.date, lang)}</time> · ${esc(g.steps)}</p>
 ${tagsHtml(g.tags)}
+<div class="guide">
 ${renderBody(g.body, lang)}
+</div>
 ${others.length ? `<h2>${U.related}</h2>\n<div class="cards">\n${others.map((o) => card(guidePath(o.slug), o.kicker, o.h1, o.lead)).join('\n')}\n</div>` : ''}
 <section class="cta">
   <h2>Застряли на каком-то шаге?</h2>

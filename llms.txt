@@ -45,6 +45,7 @@ Kostenlose Schritt-für-Schritt-Anleitungen auf Russisch für russischsprachige 
 
 - [Полезное для мастеров](https://zabolotny.de/ru/poleznoe/): Übersicht
 - [Карточка фирмы в Google Maps](https://zabolotny.de/ru/poleznoe/kartochka-google-maps/): Google-Unternehmensprofil anlegen, Kategorie, Servicegebiet, Bestätigung per Video, Bewertungen, einheitliche Firmendaten
+- [Angebot и письмо на немецком с ChatGPT](https://zabolotny.de/ru/poleznoe/angebot-pismo-chatgpt/): fertige Prompts auf Russisch für Angebote und Kundenbriefe auf Deutsch, Beispiel, Prüfung, Datenschutz
 
 ## Über Serge Zabolotny
 

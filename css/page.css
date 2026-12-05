@@ -54,6 +54,7 @@ strong { color: var(--fg); }
 .tags li { font-size: .8rem; padding: 4px 12px; margin: 0; border: 1px solid var(--border); border-radius: 30px; background: var(--white); }
 
 pre { background: var(--band); color: #e8f0f1; border-radius: 10px; padding: 16px 18px; overflow-x: auto; margin: 0 0 18px; font: .82rem/1.6 'DM Mono', monospace; }
+.guide pre { white-space: pre-wrap; overflow-wrap: anywhere; } /* prompts to copy: wrap on phones */
 code { font-family: 'DM Mono', monospace; font-size: .88em; }
 p code, li code { background: #e8f0f1; color: var(--fg); padding: 1px 6px; border-radius: 5px; }
 .callout { border-left: 4px solid var(--sun); background: var(--white); padding: 16px 20px; border-radius: 0 10px 10px 0; margin: 22px 0; }
