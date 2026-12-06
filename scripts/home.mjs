@@ -4,7 +4,7 @@ import vm from 'node:vm';
 import { HOME as H, PROJECTS_PAGE as P, SHOTS } from '../content/home.mjs';
 import { SLOTS } from '../content/media.mjs';
 import { icon } from '../content/icons.mjs';
-import { RU_HOME as RU, WHATSAPP } from '../content/home-ru.mjs';
+import { NATIVE, WHATSAPP } from '../content/home-native.mjs';
 
 export const homePath = (l) => (l === 'de' ? '/' : `/${l}/`);
 export const projectsPath = (l) => (l === 'de' ? '/projekte/' : `/${l}/projects/`);
@@ -150,10 +150,11 @@ ${profile}
 <div class="notes"><h2>${x(H.blogH)}</h2>${posts}<p class="more"><a href="${indexPath(l)}">${x(H.allPosts)}</a></p></div></div></section>
 <section class="white"><div class="w two faq"><div><h2>${x(H.faqH)}</h2>${flow}<a class="btn" href="#check">${x(H.flow.cta)}</a></div><div>
 ${H.faq.map(([q, a], i) => `<details${i ? '' : ' open'}><summary>${x(q)}</summary><p>${x(a)}</p></details>`).join('\n')}</div></div></section>
-<section class="check" id="check"><span id="contact"></span><div class="w two"><div><h2>${x(H.checkH)}</h2><p>${x(H.checkText)}</p><p class="mail">${x(H.direct)} <a id="mail" href="/impressum.html">Impressum</a></p></div>
+<section class="check" id="check"><span id="contact"></span><div class="w two"><div><h2>${x(H.checkH)}</h2><p>${x(H.checkText)}</p><p class="mail"><a class="btn sun" href="${WHATSAPP.href}" target="_blank" rel="noopener">${esc(WHATSAPP.label)}</a></p><p class="mail">${x(H.direct)} <a id="mail" href="/impressum.html">Impressum</a></p></div>
 <form id="checkForm" data-lang="${l}" data-sending="${escAttr(F.sending[l])}" data-ok="${escAttr(F.ok[l])}" data-fail="${escAttr(F.fail[l])}"><label>${x(F.site)}<input name="website" inputmode="url" placeholder="www.…" required></label><label>${x(F.name)}<input name="name" autocomplete="name" required></label><label>${x(F.email)}<input name="email" type="email" autocomplete="email" required></label><label>${x(F.msg)}<textarea name="message" rows="3"></textarea></label><button class="btn" type="submit">${x(F.send)}</button><small id="formStatus" role="status"></small><small>${x(F.note)} <a href="/datenschutz.html">${x(F.privacy)}</a></small></form></div></section>
 <script defer src="/js/home.js"></script>`;
-    if (l === 'ru') {
+    if (NATIVE[l]) {
+      const RU = NATIVE[l];
       graph[2].description = RU.description;
       graph[2].hasOfferCatalog = { '@type': 'OfferCatalog', name: RU.formatsH, itemListElement: RU.formats.map(([, n, , d]) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name: n, description: d, provider: { '@id': `${SITE}/#service` } } })) };
       const e = esc;
@@ -170,7 +171,7 @@ ${H.faq.map(([q, a], i) => `<details${i ? '' : ' open'}><summary>${x(q)}</summar
 <div class="ru-grid">${RU.audience.map(([i, h, p]) => `<article><h3>${icon(i)}${e(h)}</h3><p>${e(p)}</p></article>`).join('')}</div></div></section>
 <section id="leistungen"><div class="w"><h2>${e(RU.formatsH)}</h2><p class="lead">${e(RU.formatsLead)}</p>
 <div class="ru-grid ru-fmt">${RU.formats.map(([i, h, price, p, items]) => `<article><h3>${icon(i)}${e(h)}</h3><p class="price">${e(price)}</p><p>${e(p)}</p><ul>${li(items)}</ul></article>`).join('')}</div>
-<p class="more"><a href="${SERVICES.slugs[l]}">${x(H.nav.services)}: ${e('подробнее и все цены')}</a></p></div></section>
+<p class="more"><a href="${SERVICES.slugs[l]}">${x(H.nav.services)}: ${e(RU.moreServices)}</a></p></div></section>
 <section class="case" id="praxis"><div class="w"><h2>${e(RU.caseH)}</h2>
 <div class="ru-case"><div><h3>${e(RU.caseTask)}</h3><p>${e(RU.caseTaskText)}</p></div>
 <div><h3>${e(RU.caseDone)}</h3><ul>${H.steps.map(([, p]) => `<li>${x(p)}</li>`).join('')}</ul></div>
@@ -189,7 +190,7 @@ ${xray}
 <section class="white"><div class="w faq ru-faq"><h2>${x(H.faqH)}</h2>
 ${H.faq.map(([q, a], i) => `<details${i ? '' : ' open'}><summary>${x(q)}</summary><p>${x(a)}</p></details>`).join('\n')}</div></section>
 <section class="check" id="check"><span id="contact"></span><div class="w two"><div><h2>${e(RU.contactH)}</h2><p>${e(RU.contactText)}</p><p class="mail"><a class="btn sun" href="${WHATSAPP.href}" target="_blank" rel="noopener">${e(WHATSAPP.label)}</a></p><p class="mail">${x(H.direct)} <a id="mail" href="/impressum.html">Impressum</a></p></div>
-<form id="checkForm" data-lang="${l}" data-kind="Anfrage (RU)" data-sending="${escAttr(F.sending[l])}" data-ok="${escAttr(RU.form.ok)}" data-fail="${escAttr(F.fail[l])}"><label>${x(F.name)}<input name="name" autocomplete="name" required></label><label>${x(F.email)}<input name="email" type="email" autocomplete="email" required></label><label>${e(RU.form.site)}<input name="website" inputmode="url" placeholder="www.…"></label><label>${e(RU.form.msg)}<textarea name="message" rows="4" required></textarea></label><button class="btn" type="submit">${e(RU.form.send)}</button><small id="formStatus" role="status"></small><small>${x(F.note)} <a href="/datenschutz.html">${x(F.privacy)}</a></small></form></div></section>
+<form id="checkForm" data-lang="${l}" data-kind="${RU.kind}" data-sending="${escAttr(F.sending[l])}" data-ok="${escAttr(RU.form.ok)}" data-fail="${escAttr(F.fail[l])}"><label>${x(F.name)}<input name="name" autocomplete="name" required></label><label>${x(F.email)}<input name="email" type="email" autocomplete="email" required></label><label>${e(RU.form.site)}<input name="website" inputmode="url" placeholder="www.…"></label><label>${e(RU.form.msg)}<textarea name="message" rows="4" required></textarea></label><button class="btn" type="submit">${e(RU.form.send)}</button><small id="formStatus" role="status"></small><small>${x(F.note)} <a href="/datenschutz.html">${x(F.privacy)}</a></small></form></div></section>
 <script defer src="/js/home.js"></script>`;
       return shell({ l, path, paths: all(homePath), title: RU.title, description: RU.description, graph, body: ruBody });
     }
