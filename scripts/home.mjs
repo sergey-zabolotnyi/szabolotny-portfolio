@@ -4,6 +4,7 @@ import vm from 'node:vm';
 import { HOME as H, PROJECTS_PAGE as P, SHOTS } from '../content/home.mjs';
 import { SLOTS } from '../content/media.mjs';
 import { icon } from '../content/icons.mjs';
+import { RU_HOME as RU, WHATSAPP } from '../content/home-ru.mjs';
 
 export const homePath = (l) => (l === 'de' ? '/' : `/${l}/`);
 export const projectsPath = (l) => (l === 'de' ? '/projekte/' : `/${l}/projects/`);
@@ -152,6 +153,46 @@ ${H.faq.map(([q, a], i) => `<details${i ? '' : ' open'}><summary>${x(q)}</summar
 <section class="check" id="check"><span id="contact"></span><div class="w two"><div><h2>${x(H.checkH)}</h2><p>${x(H.checkText)}</p><p class="mail">${x(H.direct)} <a id="mail" href="/impressum.html">Impressum</a></p></div>
 <form id="checkForm" data-lang="${l}" data-sending="${escAttr(F.sending[l])}" data-ok="${escAttr(F.ok[l])}" data-fail="${escAttr(F.fail[l])}"><label>${x(F.site)}<input name="website" inputmode="url" placeholder="www.…" required></label><label>${x(F.name)}<input name="name" autocomplete="name" required></label><label>${x(F.email)}<input name="email" type="email" autocomplete="email" required></label><label>${x(F.msg)}<textarea name="message" rows="3"></textarea></label><button class="btn" type="submit">${x(F.send)}</button><small id="formStatus" role="status"></small><small>${x(F.note)} <a href="/datenschutz.html">${x(F.privacy)}</a></small></form></div></section>
 <script defer src="/js/home.js"></script>`;
+    if (l === 'ru') {
+      graph[2].description = RU.description;
+      graph[2].hasOfferCatalog = { '@type': 'OfferCatalog', name: RU.formatsH, itemListElement: RU.formats.map(([, n, , d]) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name: n, description: d, provider: { '@id': `${SITE}/#service` } } })) };
+      const e = esc;
+      const li = (a) => a.map((i) => `<li>${icon('check')}${e(i)}</li>`).join('');
+      const ruBody = `<section class="hero"><div class="w"><div class="copy">
+<h1>${e(RU.h1)}</h1>
+<p>${e(RU.lead)}</p>
+<div class="btns"><a class="btn sun" href="#check">${e(RU.ctaWrite)}</a><a class="btn" href="#praxis">${e(RU.ctaCase)}</a></div>
+<a class="proof" href="#praxis"><strong>7 → 318</strong><span>${x(H.proofText)}</span></a>
+<small>${e(RU.region)}</small></div>
+<div class="stage"><div class="phone p1"><img fetchpriority="high" src="/assets/home/kernbohr-rechner.webp" width="780" height="1328" alt="${escAttr(H.altCalc[l])}"></div>
+<div class="phone p2"><img src="/assets/home/kernbohr-kerni.webp" width="780" height="1328" alt="${escAttr(H.altChat[l])}"></div></div></div></section>
+<section class="white" id="komu"><div class="w"><h2>${e(RU.audienceH)}</h2>
+<div class="ru-grid">${RU.audience.map(([i, h, p]) => `<article><h3>${icon(i)}${e(h)}</h3><p>${e(p)}</p></article>`).join('')}</div></div></section>
+<section id="leistungen"><div class="w"><h2>${e(RU.formatsH)}</h2><p class="lead">${e(RU.formatsLead)}</p>
+<div class="ru-grid ru-fmt">${RU.formats.map(([i, h, price, p, items]) => `<article><h3>${icon(i)}${e(h)}</h3><p class="price">${e(price)}</p><p>${e(p)}</p><ul>${li(items)}</ul></article>`).join('')}</div>
+<p class="more"><a href="${SERVICES.slugs[l]}">${x(H.nav.services)}: ${e('подробнее и все цены')}</a></p></div></section>
+<section class="case" id="praxis"><div class="w"><h2>${e(RU.caseH)}</h2>
+<div class="ru-case"><div><h3>${e(RU.caseTask)}</h3><p>${e(RU.caseTaskText)}</p></div>
+<div><h3>${e(RU.caseDone)}</h3><ul>${H.steps.map(([, p]) => `<li>${x(p)}</li>`).join('')}</ul></div>
+<div><h3>${e(RU.caseEffect)}</h3><p>${e(RU.caseEffectText)}</p></div></div>${photos}
+<div class="foot"><a class="btn sun" href="https://kernbohr-expert.de/" target="_blank" rel="noopener">${x(H.live)}</a><a href="${casePath('kernbohr-expert', l)}">${x(H.full)}</a><p>${x(H.pilot)}</p></div>
+<p class="ru-other">${e(RU.caseOther)}</p></div></section>
+${xray}
+<section id="process"><div class="w"><h2>${e(RU.processH)}</h2>
+<ol class="ru-steps">${RU.process.map(([h, p]) => `<li><h3>${e(h)}</h3><p>${e(p)}</p></li>`).join('')}</ol><p class="more">${e(RU.processNote)}</p></div></section>
+<section class="white" id="fit"><div class="w"><h2>${e(RU.fitH)}</h2><div class="two ru-fit">
+<div><h3>${e(RU.fitYesH)}</h3><ul>${li(RU.fitYes)}</ul></div>
+<div class="no"><h3>${e(RU.fitNoH)}</h3><ul>${RU.fitNo.map((i) => `<li>${e(i)}</li>`).join('')}</ul></div></div></div></section>
+<section id="featured-cases"><div class="w"><h2>${e(RU.labH)}</h2><p class="lead">${e(RU.labLead)}</p>
+<div class="work">${products}</div>
+<p class="more"><a href="${projectsPath(l)}">${x(H.allProjects)}</a></p></div></section>
+<section class="white"><div class="w faq ru-faq"><h2>${x(H.faqH)}</h2>
+${H.faq.map(([q, a], i) => `<details${i ? '' : ' open'}><summary>${x(q)}</summary><p>${x(a)}</p></details>`).join('\n')}</div></section>
+<section class="check" id="check"><span id="contact"></span><div class="w two"><div><h2>${e(RU.contactH)}</h2><p>${e(RU.contactText)}</p><p class="mail"><a class="btn sun" href="${WHATSAPP.href}" target="_blank" rel="noopener">${e(WHATSAPP.label)}</a></p><p class="mail">${x(H.direct)} <a id="mail" href="/impressum.html">Impressum</a></p></div>
+<form id="checkForm" data-lang="${l}" data-kind="Anfrage (RU)" data-sending="${escAttr(F.sending[l])}" data-ok="${escAttr(RU.form.ok)}" data-fail="${escAttr(F.fail[l])}"><label>${x(F.name)}<input name="name" autocomplete="name" required></label><label>${x(F.email)}<input name="email" type="email" autocomplete="email" required></label><label>${e(RU.form.site)}<input name="website" inputmode="url" placeholder="www.…"></label><label>${e(RU.form.msg)}<textarea name="message" rows="4" required></textarea></label><button class="btn" type="submit">${e(RU.form.send)}</button><small id="formStatus" role="status"></small><small>${x(F.note)} <a href="/datenschutz.html">${x(F.privacy)}</a></small></form></div></section>
+<script defer src="/js/home.js"></script>`;
+      return shell({ l, path, paths: all(homePath), title: RU.title, description: RU.description, graph, body: ruBody });
+    }
     const redirect = l === 'de' ? `<script>(function(){try{var s=localStorage.getItem('lang');if(['en','ru','ua'].indexOf(s)>-1)location.replace('/'+s+'/'+location.hash)}catch(e){}})();</script>\n` : '';
     return shell({ l, path, paths: all(homePath), title: H.title[l], description: H.description[l], graph, body, extraHead: redirect });
   }

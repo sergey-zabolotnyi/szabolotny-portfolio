@@ -28,7 +28,7 @@
         body: JSON.stringify({
           name: f.name.value,
           email: f.email.value,
-          message: 'Kurz-Check\nWebsite: ' + f.website.value + '\n\n' + f.message.value,
+          message: (form.dataset.kind || 'Kurz-Check') + '\nWebsite: ' + f.website.value + '\n\n' + f.message.value,
           lang: form.dataset.lang
         })
       });
