@@ -76,7 +76,7 @@ ${ld({ '@context': 'https://schema.org', '@graph': graph })}
 ${body}
 </main>
 <a class="mcta btn sun" href="${home}#check">${x(H.ctaCheck)}</a>
-<footer><div class="w"><a href="/impressum.html">Impressum</a><a href="/datenschutz.html">Datenschutz</a><span>© 2026 ${esc(LANG[l].name)}, Dresden</span></div></footer>
+<footer><div class="w"><a href="${aboutPath(l)}">${x(H.nav.about)}</a><a href="${home}#contact">${x(H.nav.contact)}</a><a href="/impressum.html">Impressum</a><a href="/datenschutz.html">Datenschutz</a><span>© 2026 ${esc(LANG[l].name)}, Dresden</span></div></footer>
 </body>
 </html>
 `;
@@ -125,7 +125,7 @@ ${body}
 </div>
 <div class="xray-ui"><div class="chips" role="group" aria-label="${escAttr(X.group[l])}">${X.zones.map((z, i) => `<button type="button" data-go="${z.id}" aria-pressed="${i === 2}">${x(z.name)}</button>`).join('')}</div>
 <div class="xray-info" aria-live="polite">${X.zones.map((z, i) => `<div data-info="${z.id}"${i === 2 ? '' : ' class="off"'}><p>${x(z.text)}</p><dl>${z.data.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl></div>`).join('')}</div>
-<p class="note">${x(X.note)}</p></div></div></section>`;
+<p class="note">${x(X.note).replace('Schema.org', '<a href="https://schema.org/LocalBusiness" target="_blank" rel="noopener">Schema.org</a>')}</p></div></div></section>`;
     const body = `<section class="hero"><div class="w"><div class="copy">
 <h1>${x(H.h1)}</h1>
 <p>${x(H.lead)}</p>
