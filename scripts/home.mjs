@@ -138,7 +138,6 @@ ${xray}
 <section class="case" id="praxis"><div class="w"><h2>${x(H.caseH)}</h2>
 <p class="intro">${x(H.caseLead)}</p>
 <ol class="path">${H.steps.map(([h, p]) => `<li><h3>${x(h)}</h3><p>${x(p)}</p></li>`).join('\n')}</ol>${photos}
-<figure class="quote"><blockquote><p>${esc(ctx.tr[l].testimonial_1_text)}</p></blockquote><figcaption><strong>Ion Salcutan</strong> · ${x(H.quoteRole)}</figcaption></figure>
 <div class="foot"><a class="btn sun" href="https://kernbohr-expert.de/" target="_blank" rel="noopener">${x(H.live)}</a><a href="${casePath('kernbohr-expert', l)}">${x(H.full)}</a><p>${x(H.pilot)}</p></div></div></section>
 <section id="leistungen"><div class="w"><h2>${x(H.servicesH)}</h2><p class="lead">${x(H.servicesLead)}</p>
 ${services}</div></section>

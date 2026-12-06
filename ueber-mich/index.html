@@ -132,8 +132,6 @@
 #blog { padding: 80px max(56px, calc((100vw - 1400px) / 2 + 56px)); }
 
 /* === TESTIMONIALS === */
-#testimonials { padding: 80px max(56px, calc((100vw - 1400px) / 2 + 56px)); }
-.testimonials-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 28px; margin-top: 40px; max-width: 1200px; }
 .tcard {
   background: rgba(15,58,68,0.03);
   border: 1px solid rgba(15,58,68,0.15);
@@ -185,7 +183,6 @@
   <ul class="nav-links" id="navLinks">
     <li><a href="#about" onclick="closeMob()"><span data-i18n="nav_about">Über mich</span></a></li>
     <li><a href="#projects" onclick="closeMob()"><span data-i18n="nav_projects">Projekte</span></a></li>
-    <li><a href="#testimonials" onclick="closeMob()"><span data-i18n="testimonials_title">Referenzen</span></a></li>
     <li><a href="#skills" onclick="closeMob()"><span data-i18n="nav_skills">Skills</span></a></li>
     <li><a href="#contact" onclick="closeMob()"><span data-i18n="nav_contact">Kontakt</span></a></li>
   </ul>
@@ -399,28 +396,9 @@
 </section>
 
 
-<!-- TESTIMONIALS -->
-<section id="testimonials">
-  <div class="sec-head reveal"><span class="sec-num">03 / <span data-i18n="testimonials_title">Referenzen</span></span><div class="sec-line"></div></div>
-  <div class="testimonials-grid">
-    <div class="tcard reveal">
-      <div class="tcard-quote">"</div>
-      <p class="tcard-text" data-i18n="testimonial_1_text">Serge hat zwei Websites für meine Unternehmen erstellt — Kernbohr-Expert.de und Trockenbauservice-Salcutan.de. Beide sind schnell, mobil-optimiert und performen gut in der lokalen Suche. Sehr strukturierte Arbeitsweise, klare Kommunikation. Kann ich nur empfehlen.</p>
-      <p class="tcard-note" data-i18n="testimonial_pilot_note">Kernbohr-Expert: unentgeltliches Pilotprojekt für ein befreundetes Unternehmen.</p>
-      <div class="tcard-author">
-        <div class="tcard-avatar">IS</div>
-        <div>
-          <div class="tcard-name">Ion Salcutan</div>
-          <div class="tcard-role" data-i18n="testimonial_role_client">Inhaber · Kernbohr-Expert.de &amp; Trockenbauservice-Salcutan.de</div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
 <!-- SKILLS -->
 <section id="skills">
-  <div class="sec-head reveal"><span class="sec-num">04 / <span data-i18n="nav_skills">Skills</span></span><div class="sec-line"></div></div>
+  <div class="sec-head reveal"><span class="sec-num">03 / <span data-i18n="nav_skills">Skills</span></span><div class="sec-line"></div></div>
   <div class="skills-wrap reveal-scale">
     <div class="skill-group"><div class="sg-head"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg><h3 class="sgt" data-i18n="skill_frontend">Frontend</h3></div><div class="skill-pills"><span class="pill">Next.js</span><span class="pill">React</span><span class="pill">SvelteKit</span><span class="pill">TypeScript</span><span class="pill">Tailwind CSS</span><span class="pill">JavaScript ES6+</span><span class="pill">HTML5/CSS3</span><span class="pill">Vite</span></div><p class="sg-use"><span data-i18n="skill_use">Im Einsatz bei:</span> <a href="/projekte/meistermeld/">MeisterMeld</a> <a href="/projekte/pflegeoasis/">PflegeOasis</a></p></div>
     <div class="skill-group"><div class="sg-head"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="4" y="4" width="16" height="7" rx="2"/><rect x="4" y="13" width="16" height="7" rx="2"/><path d="M8 7.5h.01M8 16.5h.01"/></svg><h3 class="sgt" data-i18n="skill_backend">Backend</h3></div><div class="skill-pills"><span class="pill">Python</span><span class="pill">FastAPI</span><span class="pill">Java</span><span class="pill">Spring Boot</span><span class="pill">REST API</span><span class="pill">Telegram Bot API</span><span class="pill">aiogram 3</span></div><p class="sg-use"><span data-i18n="skill_use">Im Einsatz bei:</span> <a href="https://remont-online.net" target="_blank" rel="noopener noreferrer">RenovAI</a></p></div>
@@ -432,7 +410,7 @@
 
 <!-- ENGINEERING PROOF -->
 <section id="proof">
-  <div class="sec-head reveal"><span class="sec-num">05 / <span data-i18n="proof_title">Engineering Proof</span></span><div class="sec-line"></div></div>
+  <div class="sec-head reveal"><span class="sec-num">04 / <span data-i18n="proof_title">Engineering Proof</span></span><div class="sec-line"></div></div>
   <div class="proof-grid">
     <div class="proof-card reveal">
       <div class="proof-kicker" data-i18n="proof_1_kicker">AI Pipelines</div>
@@ -516,7 +494,7 @@
 
 <!-- TIMELINE -->
 <section id="timeline">
-  <div class="sec-head reveal"><span class="sec-num">06 / <span data-i18n="timeline_title">Werdegang</span></span><div class="sec-line"></div></div>
+  <div class="sec-head reveal"><span class="sec-num">05 / <span data-i18n="timeline_title">Werdegang</span></span><div class="sec-line"></div></div>
   <div class="timeline-wrap">
     <div class="tl-item reveal">
       <div class="tl-dot"></div>
@@ -553,7 +531,7 @@
 
 <!-- BLOG / TIL -->
 <section id="blog">
-  <div class="sec-head reveal"><span class="sec-num">07 / <span data-i18n="blog_title">Engineering Notes</span></span><div class="sec-line"></div></div>
+  <div class="sec-head reveal"><span class="sec-num">06 / <span data-i18n="blog_title">Engineering Notes</span></span><div class="sec-line"></div></div>
   <div class="notes-head reveal">
     <p class="notes-intro" data-i18n="notes_intro">Konkrete Probleme, Entscheidungen und Ergebnisse aus meinen Projekten — kurz notiert.</p>
     <div class="notes-filters" role="group" aria-label="Filter"><button type="button" class="notes-filter active" data-cat="all" aria-pressed="true" data-i18n="notes_all">Alle</button><button type="button" class="notes-filter" data-cat="devops" aria-pressed="false">DevOps</button><button type="button" class="notes-filter" data-cat="ai" aria-pressed="false">AI</button><button type="button" class="notes-filter" data-cat="backend" aria-pressed="false">Backend</button><button type="button" class="notes-filter" data-cat="frontend" aria-pressed="false">Frontend</button></div>
@@ -765,7 +743,7 @@
 
 <!-- CONTACT -->
 <section id="contact">
-  <div class="sec-head reveal"><span class="sec-num">08 / <span data-i18n="nav_contact">Kontakt</span></span><div class="sec-line"></div></div>
+  <div class="sec-head reveal"><span class="sec-num">07 / <span data-i18n="nav_contact">Kontakt</span></span><div class="sec-line"></div></div>
   <div class="contact-layout">
     <div class="contact-left reveal-left">
       <h2><span data-i18n="contact_title1">Lassen Sie uns</span> <span class="grad" data-i18n="contact_title2">gemeinsam</span> <span data-i18n="contact_title3">etwas bauen.</span></h2>
