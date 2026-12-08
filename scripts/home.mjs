@@ -5,6 +5,7 @@ import { HOME as H, PROJECTS_PAGE as P, SHOTS } from '../content/home.mjs';
 import { SLOTS } from '../content/media.mjs';
 import { icon } from '../content/icons.mjs';
 import { NATIVE, WHATSAPP } from '../content/home-native.mjs';
+import { langDropdown, burger } from './header-parts.mjs';
 
 export const homePath = (l) => (l === 'de' ? '/' : `/${l}/`);
 export const projectsPath = (l) => (l === 'de' ? '/projekte/' : `/${l}/projects/`);
@@ -65,13 +66,14 @@ ${extraHead}<link rel="preload" href="/assets/fonts/onest-${l === 'ru' || l === 
 <link rel="alternate" type="application/rss+xml" title="Blog – Serge Zabolotny" href="${l === 'de' ? '/feed.xml' : `/${l}/feed.xml`}">
 ${ld({ '@context': 'https://schema.org', '@graph': graph })}
 <script defer src="/_vercel/insights/script.js"></script>
+<script defer src="/js/nav.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">${x(H.skip)}</a>
 <header><div class="w"><a class="logo" href="${home}"><span class="mono" aria-hidden="true">SZ</span>${esc(LANG[l].name)}</a>
-<nav aria-label="Navigation"><a href="${home}#praxis">${x(H.nav.case)}</a><a href="${SERVICES.slugs[l]}">${x(H.nav.services)}</a><a href="${projectsPath(l)}">${x(H.nav.projects)}</a><a href="${indexPath(l)}">${x(H.nav.blog)}</a>${l === 'ru' ? '<a href="/ru/poleznoe/">Полезное</a>' : ''}<a href="${aboutPath(l)}">${x(H.nav.about)}</a></nav>
-<div class="lang">${LANGS.map((o) => `<a href="${paths[o]}" hreflang="${LANG[o].hreflang}"${o === l ? ' aria-current="true"' : ''}>${o.toUpperCase()}</a>`).join('')}</div>
-<a class="btn sun" href="${home}#check">${x(H.nav.check)}</a></div></header>
+<nav id="sitenav" aria-label="Navigation"><a href="${home}#praxis">${x(H.nav.case)}</a><a href="${SERVICES.slugs[l]}">${x(H.nav.services)}</a><a href="${projectsPath(l)}">${x(H.nav.projects)}</a><a href="${indexPath(l)}">${x(H.nav.blog)}</a>${l === 'ru' ? '<a href="/ru/poleznoe/">Полезное</a>' : ''}<a href="${aboutPath(l)}">${x(H.nav.about)}</a><a class="nav-cta btn sun" href="${home}#check">${x(H.nav.check)}</a></nav>
+${langDropdown(l, paths, LANGS, (o) => LANG[o].hreflang)}
+<a class="btn sun" href="${home}#check">${x(H.nav.check)}</a>${burger(l)}</div></header>
 <main id="main">
 ${body}
 </main>

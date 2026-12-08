@@ -83,19 +83,21 @@
 }
 </script>
 <script defer src="/_vercel/insights/script.js"></script>
+<script defer src="/js/nav.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">Перейти к содержимому</a>
 <header class="site"><div class="bar"><a class="logo" href="/ru/"><span class="mono" aria-hidden="true">SZ</span>Сергей Заболотный</a>
-  <nav aria-label="Navigation">
+  <nav id="sitenav" aria-label="Navigation">
     <a href="/ru/projects/">Проекты</a>
     <a href="/ru/services/">Услуги</a>
     <a href="/ru/notes/">Заметки</a>
     <a href="/ru/poleznoe/">Полезное</a>
     <a href="/ru/about/">Обо мне</a>
+    <a class="nav-cta btn primary" href="/ru/#check">Описать задачу</a>
   </nav>
-  <div class="lang" role="group" aria-label="Язык"><a href="/notizen/ci-cd-nextjs-vps/" hreflang="de">DE</a><a href="/en/notes/ci-cd-nextjs-vps/" hreflang="en">EN</a><a href="/ru/notes/ci-cd-nextjs-vps/" hreflang="ru" aria-current="true">RU</a><a href="/ua/notes/ci-cd-nextjs-vps/" hreflang="uk">UA</a></div>
-  <a class="btn primary" href="/ru/#check">Описать задачу</a>
+  <details class="langdd"><summary aria-label="Язык: Русский"><img class="flag" src="/assets/flags/ru.svg" width="20" height="14" alt=""><span>RU</span></summary><div class="langmenu"><a href="/notizen/ci-cd-nextjs-vps/" hreflang="de" lang="de"><img class="flag" src="/assets/flags/de.svg" width="20" height="14" alt="">Deutsch</a><a href="/en/notes/ci-cd-nextjs-vps/" hreflang="en" lang="en"><img class="flag" src="/assets/flags/en.svg" width="20" height="14" alt="">English</a><a href="/ru/notes/ci-cd-nextjs-vps/" hreflang="ru" lang="ru" aria-current="true"><img class="flag" src="/assets/flags/ru.svg" width="20" height="14" alt="">Русский</a><a href="/ua/notes/ci-cd-nextjs-vps/" hreflang="uk" lang="uk"><img class="flag" src="/assets/flags/ua.svg" width="20" height="14" alt="">Українська</a></div></details>
+  <a class="btn primary" href="/ru/#check">Описать задачу</a><button class="burger" type="button" aria-expanded="false" aria-controls="sitenav" aria-label="Меню"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
 </div></header>
 <main id="main">
 <div class="pagehead"><div class="wrap">
