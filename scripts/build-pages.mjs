@@ -16,6 +16,7 @@
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { langDropdown, burger } from './header-parts.mjs';
 import { AUTHOR, CASES, NOTES } from '../content/pages.mjs';
 import { SERIES } from '../content/series.mjs';
 import { DIAGRAMS, DIAGRAM_SIZE } from '../content/diagrams.mjs';
@@ -152,10 +153,7 @@ const authorLd = (lang) => ({ '@type': 'Person', '@id': SITE + '/#person', name:
 // alternates for a { de, en, ru, ua } path map (+ x-default = de)
 const altList = (paths) => [...LANGS.map((l) => ({ hreflang: LANG[l].hreflang, path: paths[l] })), { hreflang: 'x-default', path: paths.de }];
 
-const langSwitch = (lang, paths) =>
-  `<div class="lang" role="group" aria-label="${UI[lang].langLabel}">${LANGS.map(
-    (l) => `<a href="${paths[l]}" hreflang="${LANG[l].hreflang}"${l === lang ? ' aria-current="true"' : ''}>${l.toUpperCase()}</a>`
-  ).join('')}</div>`;
+const langSwitch = (lang, paths) => langDropdown(lang, paths, LANGS, (l) => LANG[l].hreflang);
 
 const ogFor = (slug, lang) => (slug && existsSync(join(ROOT, 'assets/og', `${slug}.${lang}.jpg`)) ? `${SITE}/assets/og/${slug}.${lang}.jpg` : OG_IMAGE);
 const feedPath = (lang) => (lang === 'de' ? '/feed.xml' : `/${lang}/feed.xml`);
@@ -198,18 +196,20 @@ ${alt}<link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="stylesheet" href="/css/page.css">
 ${extra}
 <script defer src="/_vercel/insights/script.js"></script>
+<script defer src="/js/nav.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">${esc(HOME.skip[lang])}</a>
 <header class="site"><div class="bar"><a class="logo" href="${L.home}"><span class="mono" aria-hidden="true">SZ</span>${esc(L.name)}</a>
-  <nav aria-label="Navigation">
+  <nav id="sitenav" aria-label="Navigation">
     <a href="${projectsPath(lang)}">${U.projects}</a>
     <a href="${servicesPath(lang)}">${U.services}</a>
     <a href="${indexPath(lang)}">${U.notes}</a>
     ${lang === 'ru' ? `<a href="${guidesPath}">${GUIDES_INDEX.navLabel}</a>\n    ` : ''}<a href="${aboutPath(lang)}">${HOME.nav.about[lang]}</a>
+    <a class="nav-cta btn primary" href="${L.home}#check">${esc(HOME.nav.check[lang])}</a>
   </nav>
   ${langSwitch(lang, langPaths)}
-  <a class="btn primary" href="${L.home}#check">${esc(HOME.nav.check[lang])}</a>
+  <a class="btn primary" href="${L.home}#check">${esc(HOME.nav.check[lang])}</a>${burger(lang)}
 </div></header>
 <main id="main">`;
 }
