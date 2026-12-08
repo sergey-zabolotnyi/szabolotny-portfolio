@@ -6,7 +6,7 @@ const flag = (l) => `<img class="flag" src="/assets/flags/${l}.svg" width="20" h
 
 export const langDropdown = (cur, paths, langs, hreflang) =>
   `<details class="langdd"><summary aria-label="${LANGLABEL[cur]}: ${NAMES[cur]}">${flag(cur)}<span>${cur.toUpperCase()}</span></summary><div class="langmenu">${langs
-    .map((l) => `<a href="${paths[l]}" hreflang="${hreflang(l)}" lang="${hreflang(l)}"${l === cur ? ' aria-current="true"' : ''}>${flag(l)}${NAMES[l]}</a>`)
+    .map((l) => `<a href="${paths[l]}" data-lang="${l}" hreflang="${hreflang(l)}" lang="${hreflang(l)}"${l === cur ? ' aria-current="true"' : ''}>${flag(l)}${NAMES[l]}</a>`)
     .join('')}</div></details>`;
 
 export const burger = (cur) =>

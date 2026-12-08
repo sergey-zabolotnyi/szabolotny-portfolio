@@ -1,11 +1,5 @@
-// Language choice, quick-check form and e-mail link on the home page.
+// Quick-check form and e-mail link on the home page.
 (function () {
-  // Remember an explicit choice, so the stored-language redirect on "/" does not override it.
-  document.querySelectorAll('.lang a').forEach(function (a) {
-    a.addEventListener('click', function () {
-      try { localStorage.setItem('lang', a.textContent.trim().toLowerCase()); } catch (e) {}
-    });
-  });
   var link = document.getElementById('mail');
   if (link) {
     var a = ['kontakt', 'zabolotny.de'].join('@');
