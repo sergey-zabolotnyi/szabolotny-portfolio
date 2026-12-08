@@ -13,6 +13,10 @@
     }));
   }
   const dd = document.querySelector('.langdd');
+  // Remember an explicit language choice, so the stored-language redirect on "/" follows it (German included).
+  document.querySelectorAll('.langmenu a[data-lang]').forEach((a) => a.addEventListener('click', () => {
+    try { localStorage.setItem('lang', a.dataset.lang); } catch (e) {}
+  }));
   if (dd) {
     document.addEventListener('click', (e) => { if (dd.open && !dd.contains(e.target)) dd.open = false; });
     document.addEventListener('keydown', (e) => {
