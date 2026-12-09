@@ -1,9 +1,11 @@
 // RU and UA home pages: own positioning for Russian- and Ukrainian-speaking entrepreneurs in Germany and the EU.
 // Only real facts. Shared parts (x-ray, Kernbohr steps, FAQ, form) come from content/home.mjs.
+export const CHANNELS = { tg: 'https://t.me/dlya_svoih_ai', yt: 'https://www.youtube.com/@dlya_svoih_ai' };
 export const WHATSAPP = { href: 'https://wa.me/491788727417', label: 'WhatsApp: +49 178 8727417' };
 
 const RU_HOME = {
   kind: 'Anfrage (RU)',
+  channels: 'Советы по ИИ и автоматизации — в моём канале «Автоматизация для своих»:',
   moreServices: 'подробнее и все цены',
   title: 'Сайты и автоматизация для малого бизнеса в Германии и ЕС | Сергей Заболотный',
   description: 'Сайты с калькулятором цены и заявкой, видимость в Google и ИИ-поиске, автоматизация рутины и Telegram-боты. Из Дрездена, на русском, по переписке.',
@@ -78,6 +80,7 @@ const RU_HOME = {
 
 const UA_HOME = {
   kind: 'Anfrage (UA)',
+  channels: 'Поради щодо ШІ та автоматизації — у моєму каналі «Автоматизація для своїх» (російською):',
   moreServices: 'детальніше та всі ціни',
   title: 'Сайти та автоматизація для малого бізнесу в Німеччині та ЄС | Сергій Заболотний',
   description: 'Сайти з калькулятором ціни та заявкою, видимість у Google і ШІ-пошуку, автоматизація рутини та Telegram-боти. З Дрездена, українською, листуванням.',

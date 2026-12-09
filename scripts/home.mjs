@@ -4,7 +4,7 @@ import vm from 'node:vm';
 import { HOME as H, PROJECTS_PAGE as P, SHOTS } from '../content/home.mjs';
 import { SLOTS } from '../content/media.mjs';
 import { icon } from '../content/icons.mjs';
-import { NATIVE, WHATSAPP } from '../content/home-native.mjs';
+import { NATIVE, WHATSAPP, CHANNELS } from '../content/home-native.mjs';
 import { langDropdown, burger } from './header-parts.mjs';
 
 export const homePath = (l) => (l === 'de' ? '/' : `/${l}/`);
@@ -78,7 +78,7 @@ ${langDropdown(l, paths, LANGS, (o) => LANG[o].hreflang)}
 ${body}
 </main>
 <a class="mcta btn sun" href="${home}#check">${x(H.ctaCheck)}</a>
-<footer><div class="w"><a href="${aboutPath(l)}">${x(H.nav.about)}</a><a href="${home}#contact">${x(H.nav.contact)}</a><a href="/impressum.html">Impressum</a><a href="/datenschutz.html">Datenschutz</a><span>© 2026 ${esc(LANG[l].name)}, Dresden</span></div></footer>
+<footer><div class="w"><a href="${aboutPath(l)}">${x(H.nav.about)}</a><a href="${home}#contact">${x(H.nav.contact)}</a><a href="/impressum.html">Impressum</a><a href="/datenschutz.html">Datenschutz</a>${l === 'ru' || l === 'ua' ? `<a href="${CHANNELS.tg}" target="_blank" rel="noopener">Telegram</a><a href="${CHANNELS.yt}" target="_blank" rel="noopener">YouTube</a>` : ''}<span>© 2026 ${esc(LANG[l].name)}, Dresden</span></div></footer>
 </body>
 </html>
 `;
@@ -111,8 +111,8 @@ ${body}
     const person = { '@id': `${SITE}/#person` };
     const graph = [
       { '@type': 'WebSite', '@id': `${SITE}/#website`, url: `${SITE}/`, name: 'Serge Zabolotny', inLanguage: ['de', 'en', 'ru', 'uk'], publisher: person },
-      { '@type': 'Person', ...person, name: LANG[l].name, alternateName: ['Serge Zabolotny', 'Sergii Zabolotnyi', 'Sergey Zabolotnyi', 'Сергей Заболотный', 'Сергій Заболотний'].filter((n) => n !== LANG[l].name), url: SITE + aboutPath(l), sameAs: ['https://linkedin.com/in/szabolotnyi', 'https://github.com/sergey-zabolotnyi'], address: { '@type': 'PostalAddress', addressLocality: 'Dresden', addressCountry: 'DE' }, knowsLanguage: ['de', 'en', 'ru', 'uk'], jobTitle: 'Fullstack- & KI-Entwickler', knowsAbout: ['Generative Engine Optimization', 'Local SEO', 'AI assistants', 'Process automation', 'Astro', 'Schema.org'] },
-      { '@type': 'ProfessionalService', '@id': `${SITE}/#service`, name: LANG[l].name, url, description: H.description[l], email: 'kontakt@zabolotny.de', image: `${SITE}/assets/og-image.png`, founder: person, knowsAbout: ['Generative Engine Optimization', 'Local SEO', 'AI assistants', 'Website relaunch'], sameAs: ['https://linkedin.com/in/szabolotnyi', 'https://github.com/sergey-zabolotnyi'], logo: `${SITE}/favicon.svg`, address: { '@type': 'PostalAddress', streetAddress: 'Flensburger Str. 42', postalCode: '01157', addressLocality: 'Dresden', addressRegion: 'Sachsen', addressCountry: 'DE' }, areaServed: [{ '@type': 'City', name: 'Dresden' }, { '@type': 'State', name: 'Sachsen' }, { '@type': 'Country', name: 'Deutschland' }, { '@type': 'Country', name: 'Österreich' }, { '@type': 'Country', name: 'Schweiz' }], availableLanguage: ['de', 'en', 'ru', 'uk'],
+      { '@type': 'Person', ...person, name: LANG[l].name, alternateName: ['Serge Zabolotny', 'Sergii Zabolotnyi', 'Sergey Zabolotnyi', 'Сергей Заболотный', 'Сергій Заболотний'].filter((n) => n !== LANG[l].name), url: SITE + aboutPath(l), sameAs: ['https://linkedin.com/in/szabolotnyi', 'https://github.com/sergey-zabolotnyi', CHANNELS.yt, CHANNELS.tg], address: { '@type': 'PostalAddress', addressLocality: 'Dresden', addressCountry: 'DE' }, knowsLanguage: ['de', 'en', 'ru', 'uk'], jobTitle: 'Fullstack- & KI-Entwickler', knowsAbout: ['Generative Engine Optimization', 'Local SEO', 'AI assistants', 'Process automation', 'Astro', 'Schema.org'] },
+      { '@type': 'ProfessionalService', '@id': `${SITE}/#service`, name: LANG[l].name, url, description: H.description[l], email: 'kontakt@zabolotny.de', image: `${SITE}/assets/og-image.png`, founder: person, knowsAbout: ['Generative Engine Optimization', 'Local SEO', 'AI assistants', 'Website relaunch'], sameAs: ['https://linkedin.com/in/szabolotnyi', 'https://github.com/sergey-zabolotnyi', CHANNELS.yt, CHANNELS.tg], logo: `${SITE}/favicon.svg`, address: { '@type': 'PostalAddress', streetAddress: 'Flensburger Str. 42', postalCode: '01157', addressLocality: 'Dresden', addressRegion: 'Sachsen', addressCountry: 'DE' }, areaServed: [{ '@type': 'City', name: 'Dresden' }, { '@type': 'State', name: 'Sachsen' }, { '@type': 'Country', name: 'Deutschland' }, { '@type': 'Country', name: 'Österreich' }, { '@type': 'Country', name: 'Schweiz' }], availableLanguage: ['de', 'en', 'ru', 'uk'],
         hasOfferCatalog: { '@type': 'OfferCatalog', name: H.servicesH[l], itemListElement: H.services.map(([n, d]) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name: n[l], description: d[l], provider: { '@id': `${SITE}/#service` } } })) } },
       { '@type': 'FAQPage', '@id': `${url}#faq`, inLanguage: LANG[l].ld, mainEntity: H.faq.map(([q, a]) => ({ '@type': 'Question', name: q[l], acceptedAnswer: { '@type': 'Answer', text: a[l] } })) },
     ];
@@ -191,7 +191,7 @@ ${xray}
 <p class="more"><a href="${projectsPath(l)}">${x(H.allProjects)}</a></p></div></section>
 <section class="white"><div class="w faq ru-faq"><h2>${x(H.faqH)}</h2>
 ${H.faq.map(([q, a], i) => `<details${i ? '' : ' open'}><summary>${x(q)}</summary><p>${x(a)}</p></details>`).join('\n')}</div></section>
-<section class="check" id="check"><span id="contact"></span><div class="w two"><div><h2>${e(RU.contactH)}</h2><p>${e(RU.contactText)}</p><p class="mail"><a class="btn sun" href="${WHATSAPP.href}" target="_blank" rel="noopener">${e(WHATSAPP.label)}</a></p><p class="mail">${x(H.direct)} <a id="mail" href="/impressum.html">Impressum</a></p></div>
+<section class="check" id="check"><span id="contact"></span><div class="w two"><div><h2>${e(RU.contactH)}</h2><p>${e(RU.contactText)}</p><p class="mail"><a class="btn sun" href="${WHATSAPP.href}" target="_blank" rel="noopener">${e(WHATSAPP.label)}</a></p><p class="chan">${e(RU.channels)} <a href="${CHANNELS.tg}" target="_blank" rel="noopener">Telegram</a> · <a href="${CHANNELS.yt}" target="_blank" rel="noopener">YouTube</a></p><p class="mail">${x(H.direct)} <a id="mail" href="/impressum.html">Impressum</a></p></div>
 <form id="checkForm" data-lang="${l}" data-kind="${RU.kind}" data-sending="${escAttr(F.sending[l])}" data-ok="${escAttr(RU.form.ok)}" data-fail="${escAttr(F.fail[l])}"><label>${x(F.name)}<input name="name" autocomplete="name" required></label><label>${x(F.email)}<input name="email" type="email" autocomplete="email" required></label><label>${e(RU.form.site)}<input name="website" inputmode="url" placeholder="www.…"></label><label>${e(RU.form.msg)}<textarea name="message" rows="4" required></textarea></label><button class="btn" type="submit">${e(RU.form.send)}</button><small id="formStatus" role="status"></small><small>${x(F.note)} <a href="/datenschutz.html">${x(F.privacy)}</a></small></form></div></section>
 <script defer src="/js/home.js"></script>`;
       return shell({ l, path, paths: all(homePath), title: RU.title, description: RU.description, graph, body: ruBody });
