@@ -17,6 +17,7 @@ import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { langDropdown, burger } from './header-parts.mjs';
+import { CHANNELS } from '../content/home-native.mjs';
 import { AUTHOR, CASES, NOTES } from '../content/pages.mjs';
 import { SERIES } from '../content/series.mjs';
 import { DIAGRAMS, DIAGRAM_SIZE } from '../content/diagrams.mjs';
@@ -226,7 +227,7 @@ const foot = (lang = 'de') => `</div>
 <footer><div class="bar">
   <div class="footer-topics" role="navigation" aria-label="${TOPICS_H[lang]}"><strong>${TOPICS_H[lang]}:</strong> <a href="${servicesPath(lang)}">${UI[lang].services}</a> · ${SERVICE_PAGES.map((sp) => `<a href="${servicePagePath(sp.slug, lang)}">${esc(tr(sp.name, lang))}</a>`).join(' · ')} · <a href="${casePath('kernbohr-expert', lang)}">Kernbohr-Expert</a> · ${TOPIC_LINKS.map(([sl, lb]) => `<a href="${seriesPath(sl, lang)}">${lb[lang]}</a>`).join(' · ')} · <a href="${casePath('meistermeld', lang)}">MeisterMeld</a> · <a href="${casePath('pflegeoasis', lang)}">PflegeOasis</a></div>
   <span>© 2026 ${LANG[lang].name} · Dresden</span>
-  <span><a href="/impressum.html">Impressum</a> · <a href="/datenschutz.html">Datenschutz</a></span>
+  <span><a href="/impressum.html">Impressum</a> · <a href="/datenschutz.html">Datenschutz</a>${lang === 'ru' || lang === 'ua' ? ` · <a href="${CHANNELS.tg}" target="_blank" rel="noopener">Telegram</a> · <a href="${CHANNELS.yt}" target="_blank" rel="noopener">YouTube</a>` : ''}</span>
 </div></footer>
 <script defer src="/js/home.js"></script>
 </body>

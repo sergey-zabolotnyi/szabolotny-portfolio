@@ -165,3 +165,4 @@ header nav a,.lang a,footer a,footer button,summary,.notes>a{min-height:44px;dis
 header nav .nav-cta{display:none}
 @media(max-width:900px){header .w{flex-wrap:wrap;height:auto;min-height:64px;gap:0 8px}.burger{display:inline-flex}header nav{display:none;order:3;width:100%;flex-direction:column;gap:0;border-top:1px solid var(--line);padding:6px 0 14px}header.open nav{display:flex}header nav a{font-size:1rem;border-bottom:1px solid var(--line)}header nav a:last-child{border-bottom:0}header nav .nav-cta{display:inline-flex;justify-content:center;margin-top:12px;color:#fff}header{position:sticky}}
 @media(max-width:430px){header .logo{font-size:.9rem;gap:8px}header .mono{width:34px;height:34px;font-size:.95rem}.langdd summary{padding:0 8px;gap:5px}}
+.check .chan{margin-top:14px;font-size:.95rem}.check .chan a{font-weight:600}
