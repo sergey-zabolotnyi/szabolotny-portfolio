@@ -2,7 +2,8 @@
 const NAMES = { de: 'Deutsch', en: 'English', ru: 'Русский', ua: 'Українська' };
 const MENU = { de: 'Menü', en: 'Menu', ru: 'Меню', ua: 'Меню' };
 const LANGLABEL = { de: 'Sprache', en: 'Language', ru: 'Язык', ua: 'Мова' };
-const flag = (l) => `<img class="flag" src="/assets/flags/${l}.svg" width="20" height="14" alt="">`;
+// Flags are CSS backgrounds (decorative, aria-hidden): no <img> without alt for SEO/AEO checkers.
+const flag = (l) => `<span class="lflag lflag-${l}" aria-hidden="true"></span>`;
 
 export const langDropdown = (cur, paths, langs, hreflang) =>
   `<details class="langdd"><summary aria-label="${LANGLABEL[cur]}: ${NAMES[cur]}">${flag(cur)}<span>${cur.toUpperCase()}</span></summary><div class="langmenu">${langs

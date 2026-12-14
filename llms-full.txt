@@ -1,0 +1,1208 @@
+# Serge Zabolotny – vollständige Inhalte (llms-full.txt)
+
+> Volltext der wichtigsten Seiten von zabolotny.de auf Deutsch: Angebot, Leistungen, Preise, Praxisbeispiele und Profil. Kurzfassung mit Links: https://zabolotny.de/llms.txt
+
+Automatisch aus den veröffentlichten Seiten erzeugt. Englische, russische und ukrainische Fassungen: https://zabolotny.de/en/, https://zabolotny.de/ru/, https://zabolotny.de/ua/.
+
+## GEO, lokales SEO & KI-Automatisierung, Dresden | Serge Zabolotny
+
+URL: https://zabolotny.de/
+
+## Gefunden werden – bei Google und in KI-Suchen
+
+Ich baue Websites für Handwerks- und Lokalbetriebe in Dresden und Sachsen, über die Kunden Sie bei Google und in KI-Suchen finden, den Preis vorab einschätzen und direkt anfragen. Beim Dresdner Betrieb Kernbohr-Expert kamen in den 28 Tagen nach dem Relaunch 318 Klicks aus der Google-Suche, in den 28 Tagen davor 7 (Search Console).
+
+### Was Google und KI-Suchen auf einer Website lesen
+
+Unter der sichtbaren Seite liegt eine zweite Schicht: Angaben, die Suchmaschinen und KI-Assistenten auswerten. Fahren Sie mit der Maus über die Startseite von Kernbohr-Expert oder tippen Sie auf eine Stelle. Diese Schicht baue ich mit, Besucher sehen sie nie.
+
+Google erkennt einen lokalen Baubetrieb mit Adresse in Dresden, gegründet 2017, mit 8 Mitarbeitern.
+
+Die Leistungen stehen als Liste, nicht nur im Fließtext. So kann eine KI-Suche sie einer Frage wie „Wer macht Wanddurchbrüche in Dresden?“ zuordnen.
+
+Der Preisrahmen aus der echten Preisliste. Fragt jemand nach Kosten, hat eine KI-Suche damit eine konkrete Antwort.
+
+Der Inhaber als Person mit Fachgebiet und vier häufige Fragen mit Antworten, die Google direkt übernehmen kann.
+
+Telefon, E-Mail und Erreichbarkeit als Daten, nicht nur als Text im Design.
+
+Vier Videos mit Titel, Datum und Dauer. Die drei YouTube-Shorts laden erst nach Klick, beim Seitenaufruf gibt es keine Verbindung zu Google.
+
+Werte aus den strukturierten Daten ([Schema.org](https://schema.org/LocalBusiness)) der Live-Seite kernbohr-expert.de, Stand Dezember 2026.
+
+### Kernbohr-Expert Dresden: von der Preisfrage zur Anfrage
+
+Wer eine Kernbohrung braucht, will vor dem Anruf wissen, was sie ungefähr kostet. Um diese Frage herum ist die neue Website gebaut. Google-Suche: 7 Klicks in den 28 Tagen vor dem Relaunch, 318 in den 28 Tagen danach (Search Console).
+
+Pilotprojekt für ein befreundetes Unternehmen, unentgeltlich umgesetzt. Der Inhaber gibt auf Wunsch telefonisch Auskunft.
+
+### Was ich für Ihren Betrieb tun kann
+
+Drei Bausteine, einzeln oder zusammen. Den Umfang halten wir vorher schriftlich fest.
+
+Ortsseite von Kernbohr-Expert
+
+#### GEO und lokales SEO
+
+Damit Suchmaschinen und KI-Assistenten verstehen, was Sie anbieten, wo und zu welchen Bedingungen. Eine Platzierung oder Empfehlung kann niemand garantieren.
+
+- Strukturierte Daten (Schema.org)
+- Google-Unternehmensprofil und Verzeichnisse
+- Feste Testfragen zum Vergleich
+
+Richtpreis mit PDF aus dem Rechner
+
+#### KI-Assistenten und Automatisierung
+
+Weniger wiederkehrende Fragen am Telefon: Der Assistent kennt Ihr Firmenwissen, der Rechner Ihre Preise.
+
+- Chat-Assistent für die Website
+- Richtpreis-Rechner mit PDF
+- E-Mail-Sortierung mit Telegram-Hinweis
+
+Relaunch: kernbohr-expert.de
+
+#### Schnelle Websites und Relaunch
+
+Eine Seite, die auf dem Handy schnell lädt und Besucher klar zur Anfrage führt.
+
+- Neubau oder Modernisierung
+- Anruf, WhatsApp und Formular
+- Betrieb und Statistik ohne Cookies
+
+### Eigene Produkte
+
+Dieselben Bausteine nutze ich in eigenen Produkten und betreibe sie selbst: Server, Updates, Backups. Was ich für Sie baue, ist für den Alltag gemacht, nicht für die Vorführung.
+
+#### MeisterMeld
+
+#### PflegeOasis
+
+#### ScamGuard
+
+[Alle Projekte ansehen](https://zabolotny.de/projekte/)
+
+### Wer ist Serge Zabolotny?
+
+Serge Zabolotny ist ein Entwickler aus Dresden, der Websites für Handwerks- und Lokalbetriebe baut und modernisiert.
+
+Standort ist Dresden. Kunden betreut Serge Zabolotny in Dresden, in Sachsen und remote im deutschsprachigen Raum.
+
+#### Praxisbeispiel Kernbohr-Expert
+
+Zum Projekt in Dresden gehören eine Astro-Website, ein Richtpreis-Rechner mit PDF, der Chat-Assistent Kerni und eine KI-Sortierung der E-Mails mit Hinweisen per Telegram. Das Pilotprojekt wurde unentgeltlich für ein befreundetes Unternehmen umgesetzt.
+
+#### Eigene Produkte
+
+Serge Zabolotny entwickelt und betreibt auch eigene Produkte: MeisterMeld, eine App für Handwerksbetriebe, und das Pflege-Portal PflegeOasis.
+
+#### Arbeitsweise
+
+Serge Zabolotny arbeitet allein: Konzept, Umsetzung und Betrieb kommen von einer Person. Eine Platzierung bei Google oder eine Empfehlung durch ChatGPT garantiert er nicht.
+
+### Ein Ansprechpartner statt Agentur
+
+Sie sprechen von Anfang bis Ende mit mir: beim Kurz-Check, bei der Umsetzung und wenn später etwas angepasst werden soll. Kein Weiterreichen zwischen Vertrieb, Projektleitung und Entwicklung. Weil ich allein arbeite, nehme ich nur so viele Projekte an, wie ich selbst betreuen kann.
+
+### Aus dem Blog
+
+[Alle Beiträge](https://zabolotny.de/notizen/)
+
+### Häufige Fragen
+
+**Was ist GEO?**
+
+Generative Engine Optimization: Inhalte und Daten so aufbereiten, dass KI-Suchen wie ChatGPT, Perplexity oder Google AI Overviews sie verstehen und als Quelle nutzen können.
+
+**Garantieren Sie, dass ChatGPT meinen Betrieb empfiehlt?**
+
+Nein. Die Antworten bestimmen die Anbieter. Ich verbessere die Voraussetzungen und dokumentiere mit festen Testfragen, was sich ändert.
+
+**Brauche ich eine neue Website?**
+
+Nicht immer. Das zeigt der Kurz-Check.
+
+**Was kostet das?**
+
+Der Kurz-Check ist kostenlos. Ein GEO- und SEO-Check mit Maßnahmenplan beginnt bei 249 €, eine Website für einen Handwerksbetrieb bei 1.200 €, ein KI-Chat-Assistent bei 490 €. Den genauen Preis nennt das schriftliche Angebot, bevor Arbeit anfällt.
+
+**Was kann ein KI-Assistent übernehmen?**
+
+Häufige Fragen beantworten, Angaben für eine Anfrage sammeln und Richtpreise nach Ihrer Preisliste berechnen. Verbindliche Angebote bleiben bei Ihnen.
+
+**Gehört die Website mir?**
+
+Ja. Website, Code, Texte und Domain gehören Ihnen und laufen auf Ihren Namen. Es gibt kein Pflicht-Abo: Hosting und Pflege können Sie bei mir buchen, selbst übernehmen oder jederzeit zu einem anderen Anbieter wechseln.
+
+**Wie stimmen wir uns ab?**
+
+Schriftlich, per E-Mail oder WhatsApp. Das hat sich in bisherigen Projekten bewährt: Aufgaben gehen nicht verloren, Missverständnisse fallen früh auf, und jede Absprache ist festgehalten. Sie antworten, wann es in Ihren Arbeitstag passt. Korrespondenz auf Deutsch, Englisch, Russisch oder Ukrainisch.
+
+**Arbeiten Sie nur in Dresden?**
+
+Mein Standort ist Dresden. Ich arbeite für Betriebe in Sachsen und remote im deutschsprachigen Raum.
+
+### 15 Minuten: Wie sichtbar ist Ihr Betrieb?
+
+Schicken Sie mir die Adresse Ihrer Website. Ich prüfe Suchanfragen, mit denen Ihre Kunden suchen, bei Google und in KI-Assistenten wie ChatGPT und zeige Ihnen, wo Ihr Betrieb fehlt und was sich zuerst lohnt. Das Ergebnis bekommen Sie schriftlich per E-Mail. Kostenlos und unverbindlich.
+
+[WhatsApp: +49 178 8727417](https://wa.me/491788727417)
+
+Lieber direkt per E-Mail: [Impressum](https://zabolotny.de/impressum.html)
+
+---
+
+## Leistungen: GEO, lokales SEO, KI-Assistenten, Websites | Dresden
+
+URL: https://zabolotny.de/leistungen/
+
+[Start](https://zabolotny.de/) / Leistungen
+
+Leistungen · Zusammenarbeit
+
+## Leistungen für Handwerk und lokale Betriebe
+
+Ich helfe Betrieben, bei Google und in KI-Suchen verständlich aufzutreten, wiederkehrende Fragen zu automatisieren und mit einer schnellen Website Anfragen zu erhalten.
+
+### Für Handwerk und lokale Betriebe
+
+#### GEO und lokales SEO
+
+Strukturierte Daten, verständliche Seiten zu Leistungen und Orten, llms.txt, Google-Unternehmensprofil und Branchenverzeichnisse. Mit festen Testfragen wird dokumentiert, was sich ändert. Platzierungen oder Empfehlungen sind nicht garantierbar.
+
+Beleg: [Kernbohr-Expert](https://zabolotny.de/projekte/kernbohr-expert/), ein unentgeltliches Pilotprojekt in Dresden.
+
+[GEO-Optimierung →](https://zabolotny.de/leistungen/geo-optimierung/)
+
+[Lokales SEO in Dresden →](https://zabolotny.de/leistungen/lokales-seo-dresden/)
+
+#### KI-Assistenten und Prozess-Automatisierung
+
+Chat-Assistent mit Ihrem Firmenwissen, Richtpreis-Rechner mit PDF, Sortierung eingehender E-Mails und Hinweise per Telegram.
+
+Beleg: [Kernbohr-Expert](https://zabolotny.de/projekte/kernbohr-expert/), ein unentgeltliches Pilotprojekt in Dresden.
+
+[KI-Assistent für die Website →](https://zabolotny.de/leistungen/ki-assistent-website/)
+
+#### Schnelle Websites und Relaunch
+
+Neubau oder Modernisierung: schnelle Ladezeit auf dem Handy, klare Wege zu Anruf, WhatsApp oder Formular und eine saubere Seitenstruktur.
+
+Beleg: [Kernbohr-Expert](https://zabolotny.de/projekte/kernbohr-expert/), ein unentgeltliches Pilotprojekt in Dresden.
+
+[Website für Handwerksbetriebe →](https://zabolotny.de/leistungen/website-handwerk/)
+
+### Einstiegspreise
+
+- Leistung
+- Preis
+- Kurz-Check (15 Minuten): Ihre Sichtbarkeit bei Google und in KI-Suchen
+- kostenlos
+- GEO- und SEO-Check mit schriftlichem Maßnahmenplan
+- ab 249 €
+- Website für einen Handwerksbetrieb: bis 8 Seiten, schnell auf dem Handy, strukturierte Daten, Google-Unternehmensprofil
+- ab 1.200 €
+- KI-Chat-Assistent mit Ihrem Firmenwissen für eine bestehende Website
+- ab 490 €
+- Richtpreis-Rechner mit PDF nach Ihrer Preisliste
+- ab 490 €
+- Betreuung: lokales SEO, kleine Änderungen, Statistik; monatlich kündbar
+- ab 149 € / Monat
+
+Einstiegspreise für einen klar umrissenen Umfang. Den genauen Preis nennt das schriftliche Angebot nach dem Kurz-Check, bevor Arbeit anfällt. Kosten beim KI-Anbieter (Nutzung des Sprachmodells) kommen nach Verbrauch dazu; ich schätze sie vorher.
+
+### So läuft die Zusammenarbeit
+
+- Kurz-Check (15 Minuten): Sie schicken Ihre Website, ich schicke Ihnen schriftlich, was auffällt. Kostenlos und unverbindlich.
+- Umfang festlegen: Was gehört in die erste Version, was bewusst nicht? Schriftlich und knapp, damit keine Aufgabe verloren geht und Missverständnisse früh auffallen.
+- Prototyp bauen und zeigen: in kurzen Schritten, damit Sie früh sehen, ob die Richtung stimmt.
+- Live schalten und betreiben: Deployment, Backups, Überwachung; auf Wunsch mit Dokumentation der Abläufe.
+
+### Was ich nicht bin
+
+- Ich arbeite allein, keine Agentur mit großem Team. Das hält Abstimmung kurz, begrenzt aber den Umfang.
+- Die Einstiegspreise oben gelten für einen klar umrissenen Umfang. Was darüber hinausgeht, steht vorher im schriftlichen Angebot, nicht erst auf der Rechnung.
+- Rechtliche Fragen (etwa zu CRA, NIS2 oder KI-Verordnung) beantwortet eine Rechtsberatung; ich zeige, was technisch dazugehört.
+
+### Häufige Fragen zur Zusammenarbeit
+
+#### Was ist der Unterschied zwischen SEO und GEO?
+
+SEO sorgt dafür, dass Ihre Seiten in der Google-Suche gefunden werden. GEO (Generative Engine Optimization) sorgt dafür, dass KI-Suchen wie ChatGPT, Perplexity oder Google AI Overviews Ihre Angaben verstehen und als Quelle nennen können. Beides baut auf derselben Grundlage auf: klare Seiten zu Leistungen und Orten, strukturierte Daten und überall gleiche Firmendaten.
+
+#### Wie schnell sieht man Ergebnisse in der Google-Suche?
+
+Das hängt von Branche, Wettbewerb und Ausgangslage ab, eine Garantie gibt es nicht. Beim [Pilotprojekt Kernbohr-Expert](https://zabolotny.de/projekte/kernbohr-expert/) stiegen die Klicks aus der Google-Suche in den ersten Wochen nach dem Relaunch deutlich: 7 Klicks in den 28 Tagen davor, 318 in den 28 Tagen danach (Search Console).
+
+#### Was kostet die Zusammenarbeit?
+
+Der Kurz-Check ist kostenlos. Ein GEO- und SEO-Check mit schriftlichem Maßnahmenplan beginnt bei 249 €, eine Website für einen Handwerksbetrieb bei 1.200 €, ein KI-Chat-Assistent bei 490 €, laufende Betreuung bei 149 € im Monat. Den genauen Preis nennt das schriftliche Angebot nach dem Kurz-Check, bevor Arbeit anfällt.
+
+#### Was brauche ich dafür von meiner Seite?
+
+Zugang zu Website, Domain und Google-Unternehmensprofil, Ihre Preisliste oder Preisspanne, echte Fotos von Ihrer Arbeit und eine Stunde für Fragen zu Leistungen und Einsatzgebiet. Texte schreibe ich, Sie prüfen sie auf fachliche Richtigkeit.
+
+### Für Unternehmen und Gründer
+
+Neben Websites für lokale Betriebe baue ich Prototypen, binde KI in bestehende Abläufe ein und betreibe Server. Preise nach Angebot.
+
+#### KI-Prototyp und MVP
+
+Aus einer Idee wird ein lauffähiger Prototyp mit klarem Umfang: das Wichtigste zuerst, damit Sie früh echtes Feedback bekommen. Ein eng gefasster Prototyp dauert erfahrungsgemäß etwa 3–6 Wochen; den genauen Aufwand klären wir schriftlich, nachdem Sie die Idee beschrieben haben.
+
+Beleg: [MeisterMeld](https://zabolotny.de/projekte/meistermeld/) (voice-first Software für Handwerker) und [PflegeOasis](https://zabolotny.de/projekte/pflegeoasis/).
+
+#### KI-Integration mit menschlicher Kontrolle
+
+Sprachmodelle in bestehende Abläufe einbauen, ohne die Kontrolle abzugeben: Entwurf durch KI, Prüfung und Freigabe durch einen Menschen. Das passt auch zu den Transparenzpflichten der EU-KI-Verordnung.
+
+Beleg: [KI-Content mit Human-in-the-Loop](https://zabolotny.de/notizen/ki-content-human-in-the-loop/), [KI-Verordnung Artikel 50](https://zabolotny.de/notizen/ki-verordnung-artikel-50-checkliste/) und [der KI-Rechner für Routinearbeit](https://zabolotny.de/notizen/ki-rechner-routinearbeit/).
+
+#### Server, Deployment und Betrieb
+
+Eigener Server oder VPS mit CI/CD, sicherem Zugriff und Backups, deren Wiederherstellung getestet ist. Wer nicht alles in die Cloud großer Anbieter legen will, findet hier einen praktischen Weg.
+
+Beleg: [Raus aus der Cloud](https://zabolotny.de/notizen/homeserver-statt-cloud/), [Zero Trust fürs Homelab](https://zabolotny.de/notizen/zero-trust-homelab/) und [Backup nach 3-2-1](https://zabolotny.de/notizen/backup-3-2-1-restore-test-homelab/).
+
+### Kostenlosen Kurz-Check anfragen
+
+Schicken Sie mir Ihre Website und kurz, was Sie verbessern möchten.
+
+---
+
+## GEO-Optimierung für lokale Betriebe: in ChatGPT & KI-Suchen | Dresden
+
+URL: https://zabolotny.de/leistungen/geo-optimierung/
+
+[Start](https://zabolotny.de/) / [Leistungen](https://zabolotny.de/leistungen/) / GEO-Optimierung
+
+Leistungen · Zusammenarbeit
+
+## GEO-Optimierung: damit KI-Suchen Ihren Betrieb nennen
+
+GEO (Generative Engine Optimization) heißt: Ihre Website, Ihre Daten und Ihre Profile so aufbereiten, dass ChatGPT, Perplexity oder Google AI Overviews verstehen, was Sie anbieten, wo und zu welchen Bedingungen, und Sie als Quelle nennen können.
+
+### Was dazugehört
+
+- GEO-Audit: Bewertung von Zitierfähigkeit, Daten, Technik und Präsenz außerhalb der Website, mit Liste konkreter Fehler
+- Direkte Antworten auf die Fragen Ihrer Kunden: Was kostet es, wie läuft es ab, wo sind Sie im Einsatz
+- Strukturierte Daten (Schema.org) für Betrieb, Leistungen, Preise und häufige Fragen, aus denselben Daten wie die sichtbare Seite
+- llms.txt und Zugang für KI-Crawler in der robots.txt
+- Bing Webmaster Tools und IndexNow: ChatGPT-Suche und Microsoft Copilot greifen unter anderem auf den Bing-Index zurück
+- Gleiche Firmendaten überall: Website, Google-Unternehmensprofil, Verzeichnisse, YouTube
+
+### Beispiel aus der Praxis
+
+Beim [Pilotprojekt Kernbohr-Expert](https://zabolotny.de/projekte/kernbohr-expert/) in Dresden fand das GEO-Audit unter anderem falsche Preisbeispiele, sechs fast gleiche Ortsseiten und zwei verschiedene E-Mail-Adressen. Was genau gefunden und geändert wurde, steht in der Notiz [GEO-Audit eines Handwerksbetriebs](https://zabolotny.de/notizen/geo-audit-handwerksbetrieb/).
+
+### Einstiegspreise
+
+- Leistung
+- Preis
+- GEO- und SEO-Check mit schriftlichem Maßnahmenplan
+- ab 249 €
+- Betreuung: lokales SEO, kleine Änderungen, Statistik; monatlich kündbar
+- ab 149 € / Monat
+
+Einstiegspreise für einen klar umrissenen Umfang. Den genauen Preis nennt das schriftliche Angebot nach dem Kurz-Check, bevor Arbeit anfällt. Kosten beim KI-Anbieter (Nutzung des Sprachmodells) kommen nach Verbrauch dazu; ich schätze sie vorher. [Alle Preise](https://zabolotny.de/leistungen/)
+
+### So läuft die Zusammenarbeit
+
+- Kurz-Check (15 Minuten): Sie schicken Ihre Website, ich schicke Ihnen schriftlich, was auffällt. Kostenlos und unverbindlich.
+- Umfang festlegen: Was gehört in die erste Version, was bewusst nicht? Schriftlich und knapp, damit keine Aufgabe verloren geht und Missverständnisse früh auffallen.
+- Prototyp bauen und zeigen: in kurzen Schritten, damit Sie früh sehen, ob die Richtung stimmt.
+- Live schalten und betreiben: Deployment, Backups, Überwachung; auf Wunsch mit Dokumentation der Abläufe.
+
+### Häufige Fragen zur Zusammenarbeit
+
+#### Kann ich messen, ob ChatGPT meinen Betrieb nennt?
+
+Nur näherungsweise. Ich lege feste Testfragen fest, zum Beispiel „Wer macht Kernbohrungen in Dresden?“, und prüfe sie vor und nach den Änderungen in mehreren KI-Suchen. Die Antworten schwanken, deshalb dokumentiere ich sie mit Datum.
+
+#### Ersetzt GEO klassisches SEO?
+
+Nein. KI-Suchen stützen sich auf Suchindizes und auf Seiten, die dort gut auffindbar sind. GEO baut auf sauberem SEO auf und ergänzt es um klare Antworten, stimmige Daten und Präsenz außerhalb der Website.
+
+#### Garantieren Sie Empfehlungen durch KI-Assistenten?
+
+Nein. Wie eine KI antwortet, entscheidet ihr Anbieter. Ich sorge dafür, dass Ihre Angaben vollständig, stimmig und überprüfbar sind, damit die KI sie verwenden kann.
+
+[Lokales SEO in Dresden](https://zabolotny.de/leistungen/lokales-seo-dresden/) · [Website für Handwerksbetriebe](https://zabolotny.de/leistungen/website-handwerk/) · [KI-Assistent für die Website](https://zabolotny.de/leistungen/ki-assistent-website/)
+
+### Kostenlosen Kurz-Check anfragen
+
+Schicken Sie mir Ihre Website und kurz, was Sie verbessern möchten.
+
+---
+
+## Lokales SEO in Dresden: Google-Profil, Ortsseiten, Verzeichnisse
+
+URL: https://zabolotny.de/leistungen/lokales-seo-dresden/
+
+[Start](https://zabolotny.de/) / [Leistungen](https://zabolotny.de/leistungen/) / Lokales SEO in Dresden
+
+Leistungen · Zusammenarbeit
+
+## Lokales SEO in Dresden und Sachsen
+
+Lokales SEO sorgt dafür, dass Kunden in Ihrer Region Sie finden, wenn sie nach Ihrer Leistung suchen: in der Kartenansicht von Google und in den normalen Suchergebnissen. Dafür müssen Google-Profil, Website und Verzeichnisse zusammenpassen.
+
+### Was dazugehört
+
+- Google-Unternehmensprofil: Kategorien, Leistungen, Einsatzgebiet, Öffnungszeiten, Fotos, regelmäßige Beiträge
+- Eine Seite pro Leistung mit Preisangabe oder Preisrahmen, Ablauf und häufigen Fragen
+- Ortsseiten nur mit echtem Inhalt: Entfernung, typische Aufträge, eigene Fragen. Keine Kopien mit ausgetauschtem Ortsnamen
+- Gleicher Name, Adresse, Telefon, E-Mail auf Website, Google-Profil und in Branchenverzeichnissen
+- Search Console und Bing Webmaster Tools einrichten, damit Sie sehen, über welche Suchanfragen Kunden kommen
+
+### Beispiel aus der Praxis
+
+Kernbohr-Expert in Dresden: neue Website mit Seiten zu Leistungen, Durchmessern und Orten, parallel ein gepflegtes Google-Unternehmensprofil. Google Search Console, je 28 Tage: 7 Klicks mit der alten WordPress-Seite, 318 Klicks nach dem Relaunch im November 2026. Für die Suche „kernbohrung dresden“ lag die durchschnittliche Position zuletzt bei 1,6. Details in der [Fallstudie](https://zabolotny.de/projekte/kernbohr-expert/).
+
+### Einstiegspreise
+
+- Leistung
+- Preis
+- GEO- und SEO-Check mit schriftlichem Maßnahmenplan
+- ab 249 €
+- Betreuung: lokales SEO, kleine Änderungen, Statistik; monatlich kündbar
+- ab 149 € / Monat
+
+Einstiegspreise für einen klar umrissenen Umfang. Den genauen Preis nennt das schriftliche Angebot nach dem Kurz-Check, bevor Arbeit anfällt. Kosten beim KI-Anbieter (Nutzung des Sprachmodells) kommen nach Verbrauch dazu; ich schätze sie vorher. [Alle Preise](https://zabolotny.de/leistungen/)
+
+### So läuft die Zusammenarbeit
+
+- Kurz-Check (15 Minuten): Sie schicken Ihre Website, ich schicke Ihnen schriftlich, was auffällt. Kostenlos und unverbindlich.
+- Umfang festlegen: Was gehört in die erste Version, was bewusst nicht? Schriftlich und knapp, damit keine Aufgabe verloren geht und Missverständnisse früh auffallen.
+- Prototyp bauen und zeigen: in kurzen Schritten, damit Sie früh sehen, ob die Richtung stimmt.
+- Live schalten und betreiben: Deployment, Backups, Überwachung; auf Wunsch mit Dokumentation der Abläufe.
+
+### Häufige Fragen zur Zusammenarbeit
+
+#### Brauche ich für lokales SEO eine Ladenadresse?
+
+Nein. Betriebe, die zum Kunden fahren, können im Google-Unternehmensprofil ein Einzugsgebiet angeben und die Adresse ausblenden. Wichtig ist, dass die Angaben überall gleich sind.
+
+#### Wie wichtig sind Bewertungen?
+
+Sehr wichtig für die Kartenansicht. Hilfreich sind Bewertungen, in denen Kunden die Arbeit und den Ort nennen. Gekaufte oder selbst geschriebene Bewertungen verstoßen gegen die Google-Richtlinien und sind in Deutschland wettbewerbswidrig.
+
+#### Arbeiten Sie auch außerhalb von Dresden?
+
+Ja. Mein Standort ist Dresden; ich arbeite für Betriebe in Sachsen und remote im deutschsprachigen Raum.
+
+[GEO-Optimierung](https://zabolotny.de/leistungen/geo-optimierung/) · [Website für Handwerksbetriebe](https://zabolotny.de/leistungen/website-handwerk/) · [KI-Assistent für die Website](https://zabolotny.de/leistungen/ki-assistent-website/)
+
+### Kostenlosen Kurz-Check anfragen
+
+Schicken Sie mir Ihre Website und kurz, was Sie verbessern möchten.
+
+---
+
+## Website für Handwerksbetriebe: schnell, mit Preisrechner | Dresden
+
+URL: https://zabolotny.de/leistungen/website-handwerk/
+
+[Start](https://zabolotny.de/) / [Leistungen](https://zabolotny.de/leistungen/) / Website für Handwerksbetriebe
+
+Leistungen · Zusammenarbeit
+
+## Website für Handwerksbetriebe
+
+Eine Handwerker-Website muss vor allem drei Dinge leisten: auf dem Handy schnell laden, die Preisfrage beantworten und den Weg zu Anruf, WhatsApp oder Formular kurz halten. Alles andere ist zweitrangig.
+
+### Was dazugehört
+
+- Statische, schnelle Website (zum Beispiel mit Astro): kein Baukasten, keine Plugins, die gepflegt werden müssen
+- Richtpreis-Rechner nach Ihrer echten Preisliste, auf Wunsch mit PDF, das im Browser entsteht
+- Anruf, WhatsApp, Formular auf jeder Seite erreichbar
+- Referenzen mit echten Fotos und Ratgeber-Artikel zu den häufigsten Kundenfragen
+- Statistik ohne Cookies (zum Beispiel Umami), deshalb kein Cookie-Banner
+- Impressum und Datenschutzerklärung passend zu den eingesetzten Diensten (keine Rechtsberatung)
+
+### Beispiel aus der Praxis
+
+Kernbohr-Expert in Dresden hat die alte WordPress-Seite durch eine Astro-Website mit Richtpreis-Rechner, Ratgeber und Chat-Assistent ersetzt. Google Search Console, je 28 Tage: 7 Klicks mit der alten WordPress-Seite, 318 Klicks nach dem Relaunch im November 2026. Die meisten Klicks nach der Startseite brachten Ratgeber-Artikel. [Zur Fallstudie](https://zabolotny.de/projekte/kernbohr-expert/).
+
+### Einstiegspreise
+
+- Leistung
+- Preis
+- Website für einen Handwerksbetrieb: bis 8 Seiten, schnell auf dem Handy, strukturierte Daten, Google-Unternehmensprofil
+- ab 1.200 €
+- Richtpreis-Rechner mit PDF nach Ihrer Preisliste
+- ab 490 €
+
+Einstiegspreise für einen klar umrissenen Umfang. Den genauen Preis nennt das schriftliche Angebot nach dem Kurz-Check, bevor Arbeit anfällt. Kosten beim KI-Anbieter (Nutzung des Sprachmodells) kommen nach Verbrauch dazu; ich schätze sie vorher. [Alle Preise](https://zabolotny.de/leistungen/)
+
+### So läuft die Zusammenarbeit
+
+- Kurz-Check (15 Minuten): Sie schicken Ihre Website, ich schicke Ihnen schriftlich, was auffällt. Kostenlos und unverbindlich.
+- Umfang festlegen: Was gehört in die erste Version, was bewusst nicht? Schriftlich und knapp, damit keine Aufgabe verloren geht und Missverständnisse früh auffallen.
+- Prototyp bauen und zeigen: in kurzen Schritten, damit Sie früh sehen, ob die Richtung stimmt.
+- Live schalten und betreiben: Deployment, Backups, Überwachung; auf Wunsch mit Dokumentation der Abläufe.
+
+### Häufige Fragen zur Zusammenarbeit
+
+#### Kann ich die Website selbst ändern?
+
+Preise, Texte und Referenzen liegen in übersichtlichen Dateien. Kleine Änderungen übernehme ich meist schneller, als sie sich in einem Baukasten erklären lassen; wenn Sie selbst pflegen möchten, besprechen wir das vor dem Start.
+
+#### Was passiert mit der alten Website und den Google-Platzierungen?
+
+Vor dem Relaunch werden die alten Adressen erfasst und auf die passenden neuen Seiten weitergeleitet, damit vorhandene Platzierungen und Links nicht verloren gehen.
+
+#### Wo läuft die Website?
+
+Bei einem Hoster Ihrer Wahl, bevorzugt in Deutschland. Eine statische Website braucht keine Datenbank und kann bei fast jedem Anbieter laufen.
+
+[GEO-Optimierung](https://zabolotny.de/leistungen/geo-optimierung/) · [Lokales SEO in Dresden](https://zabolotny.de/leistungen/lokales-seo-dresden/) · [KI-Assistent für die Website](https://zabolotny.de/leistungen/ki-assistent-website/)
+
+### Kostenlosen Kurz-Check anfragen
+
+Schicken Sie mir Ihre Website und kurz, was Sie verbessern möchten.
+
+---
+
+## KI-Assistent für die Website: Chat, Preisrechner, E-Mail-Sortierung
+
+URL: https://zabolotny.de/leistungen/ki-assistent-website/
+
+[Start](https://zabolotny.de/) / [Leistungen](https://zabolotny.de/leistungen/) / KI-Assistent für die Website
+
+Leistungen · Zusammenarbeit
+
+## KI-Assistent für Ihre Website
+
+Ein KI-Assistent beantwortet wiederkehrende Kundenfragen rund um die Uhr, nennt Richtpreise nach Ihrer Preisliste und sammelt die Angaben für eine Anfrage. Verbindliche Angebote machen weiterhin Sie.
+
+### Was dazugehört
+
+- Chat-Assistent mit Ihrem Firmenwissen: Leistungen, Preise, Einsatzgebiet, Ablauf; auf Wunsch mit Spracheingabe
+- Anfragen nur mit Einwilligung: Der Assistent fragt, bevor er Kontaktdaten weitergibt
+- Richtpreis-Rechner nach Ihrer Preisliste, mit nachvollziehbarer Berechnung
+- E-Mail-Sortierung: Kundenanfragen und Wichtiges kommen als Hinweis per Telegram, Werbung und Newsletter bleiben im Postfach
+- Kennzeichnung als KI und Hinweis in der Datenschutzerklärung
+
+### Beispiel aus der Praxis
+
+Bei Kernbohr-Expert in Dresden beantwortet der Assistent „Kerni“ Fragen zu Kernbohrungen, Preisen und Ablauf, auch außerhalb der Geschäftszeiten. Nach Aussage des Inhabers gehören Rechner, Assistent und E-Mail-Sortierung zu den Teilen, die ihm am meisten gefallen. [Zur Fallstudie](https://zabolotny.de/projekte/kernbohr-expert/).
+
+### Einstiegspreise
+
+- Leistung
+- Preis
+- KI-Chat-Assistent mit Ihrem Firmenwissen für eine bestehende Website
+- ab 490 €
+- Richtpreis-Rechner mit PDF nach Ihrer Preisliste
+- ab 490 €
+
+Einstiegspreise für einen klar umrissenen Umfang. Den genauen Preis nennt das schriftliche Angebot nach dem Kurz-Check, bevor Arbeit anfällt. Kosten beim KI-Anbieter (Nutzung des Sprachmodells) kommen nach Verbrauch dazu; ich schätze sie vorher. [Alle Preise](https://zabolotny.de/leistungen/)
+
+### So läuft die Zusammenarbeit
+
+- Kurz-Check (15 Minuten): Sie schicken Ihre Website, ich schicke Ihnen schriftlich, was auffällt. Kostenlos und unverbindlich.
+- Umfang festlegen: Was gehört in die erste Version, was bewusst nicht? Schriftlich und knapp, damit keine Aufgabe verloren geht und Missverständnisse früh auffallen.
+- Prototyp bauen und zeigen: in kurzen Schritten, damit Sie früh sehen, ob die Richtung stimmt.
+- Live schalten und betreiben: Deployment, Backups, Überwachung; auf Wunsch mit Dokumentation der Abläufe.
+
+### Häufige Fragen zur Zusammenarbeit
+
+#### Kann der Assistent falsche Antworten geben?
+
+Ja, das Risiko lässt sich verkleinern, aber nicht ganz ausschließen. Deshalb antwortet er nur aus Ihren hinterlegten Angaben, nennt Preise als unverbindliche Richtpreise und verweist bei Unklarheit auf Sie.
+
+#### Was kostet der Betrieb des Assistenten?
+
+Laufende Kosten entstehen beim KI-Anbieter und hängen von der Zahl der Gespräche ab. Welche Anbieter und Grenzen sinnvoll sind, klären wir im Angebot.
+
+#### Muss ich den Chat als KI kennzeichnen?
+
+Die EU-KI-Verordnung verlangt in Artikel 50 Transparenz, wenn Menschen mit einem KI-System sprechen. Mehr dazu in meiner [Checkliste zu Artikel 50](https://zabolotny.de/notizen/ki-verordnung-artikel-50-checkliste/) (keine Rechtsberatung).
+
+[GEO-Optimierung](https://zabolotny.de/leistungen/geo-optimierung/) · [Lokales SEO in Dresden](https://zabolotny.de/leistungen/lokales-seo-dresden/) · [Website für Handwerksbetriebe](https://zabolotny.de/leistungen/website-handwerk/)
+
+### Kostenlosen Kurz-Check anfragen
+
+Schicken Sie mir Ihre Website und kurz, was Sie verbessern möchten.
+
+---
+
+## Kernbohr-Expert Dresden: Website, Preisrechner, KI-Assistent | Case Study
+
+URL: https://zabolotny.de/projekte/kernbohr-expert/
+
+[Start](https://zabolotny.de/) / [Projekte](https://zabolotny.de/projekte/) / Kernbohr-Expert
+
+Case Study · Website-Modernisierung · Handwerk
+
+## Kernbohr-Expert Dresden: von der Preisfrage zur Anfrage
+
+Für einen Dresdner Kernbohr-Betrieb entstanden eine schnelle Website, ein Richtpreis-Rechner, der KI-Assistent Kerni und eine automatische Sortierung der E-Mails.
+
+- Astro
+- Website-Modernisierung
+- Preisrechner
+- KI-Assistent
+- Telegram
+- FAQ- & HowTo-Markup
+- llms.txt
+- Lighthouse
+- Lokale SEO
+
+### Der Weg eines Kunden, Schritt für Schritt
+
+Wählen Sie einen Schritt.
+
+#### Gefunden werden
+
+Wer in einer Stadt wie Chemnitz sucht, landet auf einer eigenen Ortsseite mit kurzer Antwort, Preisen und direktem Weg zum Anruf oder zu WhatsApp.
+
+Ortsseite
+
+#### Preis berechnen
+
+Material, Durchmesser, Tiefe und Anzahl eingeben. Das Ergebnis zeigt jeden Posten und lässt sich als Anfrage senden oder als PDF speichern.
+
+Eingabe
+
+Ergebnis
+
+#### Fragen stellen
+
+Der KI-Assistent Kerni beantwortet Fragen zu Bohrungen, Preisen und Ablauf, auch außerhalb der Geschäftszeiten. Anfragen nimmt er nur mit Einwilligung auf.
+
+Chat
+
+#### Nichts verpassen
+
+Eine KI sortiert das Firmenpostfach. Kundenanfragen und wichtige Nachrichten kommen per Telegram aufs Handy, der Rest bleibt im Postfach. Probieren Sie es aus.
+
+Beispiel-E-Mail wählen
+
+Fällt die KI-Analyse aus, wird die E-Mail mit einem Hinweis zur manuellen Prüfung weitergeleitet. Nachgestellte Beispiele zur Erklärung, keine echten Nachrichten. Hier läuft keine KI, gezeigt werden die Regeln des Systems.
+
+### Das Unternehmen
+
+Kernbohr-Expert ist ein Dresdner Betrieb für Kernbohrungen und Wanddurchbrüche in Beton, Stahlbeton und Mauerwerk, mit Durchmessern von 14 bis 500 mm und Tiefen bis 2 m (bis Ø 250 mm). Vor einem Auftrag steht meist die Preisfrage – dort setzt die Modernisierung an.
+
+### Der Richtpreis-Rechner
+
+Unter „Richtpreis in 30 Sekunden“ gibt der Besucher folgende Angaben ein:
+
+- Material: Beton/Stahlbeton oder Mauerwerk
+- Durchmesser in mm, Tiefe bzw. Wandstärke bis 200 cm und Anzahl der Bohrungen
+- Bohrrichtung: Standard, über Kopf oder schräg (mit Zuschlägen)
+- Zeitpunkt: Werktag, Nacht (23–6 Uhr) oder Wochenende/Feiertag (mit Zuschlägen)
+- Zusatzleistungen: Wassersauger und Gerüst, jeweils pro Tag
+
+Das Ergebnis ist ein unverbindlicher Brutto-Richtpreis mit einsehbarer Berechnung. Daraus kann der Besucher direkt per WhatsApp oder E-Mail anfragen oder ein PDF-Angebot laden. Das PDF entsteht im Browser; dabei werden keine Daten übertragen. Grundlage ist die Preisliste 2026; Bewehrungsstahl ab Ø 10 mm und Wartezeit werden separat berechnet.
+
+### Der KI-Assistent Kerni
+
+Kerni ist ein Chat-Assistent auf der Website von Kernbohr-Expert. Er beantwortet Fragen zu Kernbohrungen, Preisen und Ablauf, auch außerhalb der Geschäftszeiten, und nimmt Anfragen nur mit Einwilligung auf. Verbindliche Angebote macht weiterhin der Betrieb.
+
+### E-Mails sortieren, nichts verpassen
+
+Rückruf-Anfragen kommen per E-Mail an. Eine KI sortiert das Firmenpostfach und meldet nur Kundenanfragen und wichtige Nachrichten per Telegram. Spam, SEO-Angebote und Newsletter bleiben im Postfach.
+
+### Lokale Sichtbarkeit
+
+Außerhalb der Website kamen ein Google-Unternehmensprofil, ein YouTube-Kanal und Einträge in Gelbe Seiten und weiteren Branchenverzeichnissen dazu.
+
+### Rückmeldung des Inhabers
+
+Nach Aussage des Inhabers (Dezember 2026) gefallen ihm besonders der Rechner, der Assistent und die E-Mail-Sortierung. Er berichtet von ersten Kundenreaktionen, darunter eine Anfrage zur Teilnahme an einer Ausschreibung, und von wachsenden Besucherzahlen. Welchen Anteil einzelne Maßnahmen daran haben, ist nicht gemessen.
+
+### Ergebnis in der Google-Suche
+
+Vorher lief eine WordPress-Seite, die über Google kaum Besucher brachte. Die neue Website ist seit Anfang November 2026 online. Zahlen aus der Google Search Console (Websuche), jeweils 28 Tage:
+
+- Zeitraum
+- Klicks
+- Impressionen
+- 05.10.–01.11.2026 (alte Seite)
+- 7
+- 309
+- 05.11.–02.12.2026 (neue Seite)
+- 318
+- 18.702
+- Suchanfrage „kernbohrung dresden“: durchschnittliche Position 1,6 in den letzten 28 Tagen (Search Console, Stand 04.12.2026)
+- Meiste Klicks nach der Startseite: Ratgeber-Artikel, vor allem „Kernbohrung für die Wärmepumpe“ (57 Klicks in 3 Monaten), danach die Seite zu Bohrdurchmessern (36)
+- Besucherstatistik ohne Cookies (Umami), 30 Tage bis 04.12.2026: 433 Besucher, 553 Besuche, 87 % aus Deutschland, 90 % der verweisenden Besuche von google.com
+- Das Google-Unternehmensprofil wurde parallel überarbeitet und mit regelmäßigen Beiträgen gepflegt; bei der Suche „kernbohrung“ in Dresden erscheint der Betrieb im Kartenbereich
+
+Einordnung: Website, Google-Profil und Verzeichnisse wurden gleichzeitig verbessert. Welchen Anteil jede einzelne Maßnahme hat, lässt sich nicht trennen. Ein Teil des Anstiegs ist auch normal, weil Google eine neue Seite erst nach und nach einordnet. Zahlen zu Aufträgen oder Umsatz nenne ich nicht, weil sie nicht gemessen werden.
+
+### Struktur für Suchmaschinen und KI-Assistenten
+
+- FAQ-Bereich mit 6 Fragen samt FAQPage-Markup sowie eine HowTo-Anleitung mit HowTo-Markup
+- Direkte Antwort im ersten Absatz (54 Wörter) und 6 fragenbasierte Überschriften
+- llms.txt, eine llms-Variantendatei und /.well-known/ai.txt
+- Die robots.txt lässt alle 10 geprüften KI-Crawler zu; insgesamt erkennt der Test 19 Arten strukturierter Daten
+
+### Messergebnis
+
+Der AEO & GEO Readiness Report von websiteaeogeochecker.com (10.11.2026) bewertet die Startseite mit 93 von 100 Punkten:
+
+- Gesamt9393/100
+- AEO8686/100
+- GEO8888/100
+- KI-Crawler100100/100
+- Technik100100/100
+- Inhalt8989/100
+- Geschwindigkeit9999/100
+- Lighthouse-Performance 98, LCP 2,3 s, CLS 0, INP 0 ms
+
+Ehrlicher Hinweis: Das ist ein Pilotprojekt, und der Test stammt von einem Drittanbieter. Für diesen Test gibt es keinen Wert vor der Modernisierung. Offen sind laut Bericht Absätze mit Zahlen und Fakten sowie Links zu „Über uns“ und „Kontakt“. Gemessene Zahlen zu Anfragen oder Umsatz nennt diese Seite nicht.
+
+### Weiterlesen
+
+Case Study · SaaS · Handwerk
+
+### MeisterMeld: Voice-first Berichte und Auftragsverwaltung für Handwerker
+
+Eine KI-gestützte Field-Service-App, mit der Handwerksbetriebe Arbeitsberichte per Sprache und Foto direkt auf der Baustelle erstellen – statt abends Zettel abzutippen.
+
+Case Study · Gesundheit · Ratgeber
+
+### PflegeOasis: Pflegegrad-Rechner, Widerspruch-Generator und KI-Content mit menschlichem Review
+
+Ein kostenloses Portal, das Angehörigen hilft, sich im deutschen Pflegesystem zurechtzufinden – mit Rechnern, Checklisten und über 200 Ratgeber-Artikeln.
+
+GEO · Lokales SEO · Praxis
+
+### GEO-Audit eines Handwerksbetriebs: sieben Fehler und was wir geändert haben
+
+Eine neue Website bringt Besucher, aber KI-Suchen empfehlen einen Betrieb erst, wenn Angaben stimmig und überprüfbar sind. Am Beispiel von Kernbohr-Expert in Dresden zeige ich, was ein Audit am 04.12.2026 gefunden hat.
+
+### Etwas Ähnliches für Ihren Betrieb?
+
+Schicken Sie mir Ihre Website für einen kostenlosen Kurz-Check.
+
+---
+
+## MeisterMeld – Voice-first Software für Handwerker | Case Study
+
+URL: https://zabolotny.de/projekte/meistermeld/
+
+[Start](https://zabolotny.de/) / [Projekte](https://zabolotny.de/projekte/) / MeisterMeld
+
+Case Study · SaaS · Handwerk
+
+## MeisterMeld: Voice-first Berichte und Auftragsverwaltung für Handwerker
+
+Eine KI-gestützte Field-Service-App, mit der Handwerksbetriebe Arbeitsberichte per Sprache und Foto direkt auf der Baustelle erstellen – statt abends Zettel abzutippen.
+
+- Next.js
+- TypeScript
+- PostgreSQL
+- Drizzle ORM
+- PWA
+- LLM
+- Voice-first
+- Field Service
+
+### MeisterMeld in 30 Sekunden
+
+Kurzvideo: So funktioniert MeisterMeld im Alltag. Hinweis: Bilder und Oberflächen in diesem Video sind illustrativ und teils KI-generiert. Die echte App finden Sie unter meistermeld.de.
+
+### Das Problem: Dokumentation kostet Zeit, die auf der Baustelle fehlt
+
+Im Handwerk entsteht die Arbeit vor Ort, die Dokumentation aber oft erst danach: Notizen auf Zetteln, Fotos im Handy, Berichte am Abend am Schreibtisch. Das ist Zeit, die niemand abrechnen kann – und Informationen gehen unterwegs verloren.
+
+### Die Lösung: erst sprechen, dann strukturieren lassen
+
+MeisterMeld dreht den Ablauf um. Mitarbeiter sprechen den Bericht ein oder laden Fotos hoch, eine KI (LLM) macht daraus einen strukturierten Arbeitsbericht, den der Betrieb prüfen, als PDF herunterladen und dem Auftrag zuordnen kann.
+
+- Sprach- und Foto-Uploads als Eingabe, KI-Berichte als Ergebnis
+- Schnellbericht ohne Auftrag – wenn schnell etwas dokumentiert werden muss, ohne erst einen Auftrag anzulegen
+- Kunden-, Auftrags- und Mitarbeiterverwaltung in einer App
+- PWA: installierbar auf dem Smartphone, ohne App-Store
+
+Architektur von MeisterMeld
+
+### Technik und Entscheidungen
+
+- Next.js + TypeScript für Oberfläche und API, PostgreSQL mit Drizzle ORM als typisiertes Datenmodell
+- Voice-first und mobil zuerst: die App ist für die Arbeit unterwegs gedacht, nicht für den Schreibtisch
+- Eigener VPS statt PaaS: volle Kontrolle über Daten und Betrieb, Hosting in Deutschland
+- Deployment per GitHub Actions bei jedem Push auf den Hauptzweig
+- Bewusster Scope: Buchhaltung und Rechnungsstellung baue ich nicht nach – dafür gibt es spezialisierte Programme. MeisterMeld konzentriert sich auf das, was vor Ort fehlt: schnelle, saubere Dokumentation.
+
+Lehre aus dem Betrieb: Sobald Menschen tagsüber mit der App arbeiten, sind Deployments keine interne Sache mehr. Ausfallarme Releases gehören zum Produkt – nicht nur zur Infrastruktur.
+
+### Was ich daran zeige
+
+MeisterMeld ist das Projekt mit dem größten Aufwand in meinem Portfolio, weil es alle Ebenen berührt: Produktidee und UX, KI-Integration (Sprache, Foto, strukturierte Ausgaben), Datenmodell, Authentifizierung und Rollen, Deployment und Betrieb mit echten Nutzern.
+
+### Weiterlesen
+
+Case Study · Gesundheit · Ratgeber
+
+### PflegeOasis: Pflegegrad-Rechner, Widerspruch-Generator und KI-Content mit menschlichem Review
+
+Ein kostenloses Portal, das Angehörigen hilft, sich im deutschen Pflegesystem zurechtzufinden – mit Rechnern, Checklisten und über 200 Ratgeber-Artikeln.
+
+DevOps · CI/CD · Next.js
+
+### CI/CD für Next.js 15 auf dem VPS: GitHub Actions, PM2-Reload und Caddy
+
+Manuelle Deployments waren langsam und fehleranfällig. Heute reicht ein git push – ohne Ausfallzeit und ohne PaaS.
+
+Case Study · Website-Modernisierung · Handwerk
+
+### Kernbohr-Expert Dresden: von der Preisfrage zur Anfrage
+
+Für einen Dresdner Kernbohr-Betrieb entstanden eine schnelle Website, ein Richtpreis-Rechner, der KI-Assistent Kerni und eine automatische Sortierung der E-Mails.
+
+KI · LLM · Content-Pipeline
+
+### KI-Content mit Human-in-the-Loop: 200+ Ratgeber-Artikel mit LLM-Entwürfen
+
+Bei Pflegerecht sind KI-Fehler nicht akzeptabel. So nutze ich ein Sprachmodell als Schreibhilfe, ohne ihm die Verantwortung zu geben.
+
+### Etwas Ähnliches für Ihren Betrieb?
+
+Schicken Sie mir Ihre Website für einen kostenlosen Kurz-Check.
+
+---
+
+## PflegeOasis – Pflegegrad-Rechner & KI-Content mit Human-in-the-Loop | Case Study
+
+URL: https://zabolotny.de/projekte/pflegeoasis/
+
+[Start](https://zabolotny.de/) / [Projekte](https://zabolotny.de/projekte/) / PflegeOasis
+
+Case Study · Gesundheit · Ratgeber
+
+## PflegeOasis: Pflegegrad-Rechner, Widerspruch-Generator und KI-Content mit menschlichem Review
+
+Ein kostenloses Portal, das Angehörigen hilft, sich im deutschen Pflegesystem zurechtzufinden – mit Rechnern, Checklisten und über 200 Ratgeber-Artikeln.
+
+- Next.js 15
+- PostgreSQL 16
+- Drizzle ORM
+- OpenAI
+- Human-in-the-Loop
+- CI/CD
+- PDF
+
+### Das Problem: Pflege ist ein Behördenlabyrinth
+
+Wer plötzlich einen Angehörigen pflegt, steht vor Begriffen wie Pflegegrad, Pflegegeld, Begutachtung und Widerspruch. Gute Informationen gibt es, aber sie sind verstreut, juristisch formuliert und oft nicht auf die konkrete Frage zugeschnitten.
+
+### Die Lösung: Werkzeuge statt nur Texte
+
+- Pflegegrad-Rechner nach dem Punktesystem der Begutachtung
+- Pflegegeld-Rechner für eine schnelle Orientierung
+- Widerspruch-Generator, der ein fertiges Schreiben als PDF erzeugt
+- Antrags-Checkliste und 200+ Ratgeber-Artikel zu den häufigsten Fragen
+
+### KI-Content mit Human-in-the-Loop
+
+Bei Pflegerecht sind Fehler nicht akzeptabel. Deshalb erzeugt die OpenAI API die Artikelentwürfe ausschließlich offline – nie live für Besucher. Jeder Entwurf wird mit strukturierten Prompts, Quellen und Rechtsgrundlagen erzeugt und vor der Veröffentlichung von einem Menschen geprüft. Die KI beschleunigt die Arbeit, die Verantwortung bleibt beim Menschen.
+
+Mehr dazu: [KI-Content mit Human-in-the-Loop – die Notiz](https://zabolotny.de/notizen/ki-content-human-in-the-loop/).
+
+Architektur von PflegeOasis
+
+### Technik und Betrieb
+
+- Next.js 15 (App Router) mit TypeScript und Tailwind CSS, PostgreSQL 16 mit Drizzle ORM
+- Rechner-Logik als getrennte, testbare Module – nicht in der Oberfläche vergraben
+- PDF-Erzeugung mit react-pdf
+- CI/CD: GitHub Actions → SSH → git pull, pnpm install, pnpm build, danach pm2 reload ohne Ausfallzeit; Caddy erneuert die TLS-Zertifikate automatisch
+- Betrieb auf einem eigenen 1blu-VPS
+
+Details: [CI/CD für Next.js 15 auf dem VPS](https://zabolotny.de/notizen/ci-cd-nextjs-vps/).
+
+Hinweis: PflegeOasis liefert Orientierung, keine Rechtsberatung. Diese Seite beschreibt das Projekt aus Entwicklersicht.
+
+### Weiterlesen
+
+Case Study · SaaS · Handwerk
+
+### MeisterMeld: Voice-first Berichte und Auftragsverwaltung für Handwerker
+
+Eine KI-gestützte Field-Service-App, mit der Handwerksbetriebe Arbeitsberichte per Sprache und Foto direkt auf der Baustelle erstellen – statt abends Zettel abzutippen.
+
+DevOps · CI/CD · Next.js
+
+### CI/CD für Next.js 15 auf dem VPS: GitHub Actions, PM2-Reload und Caddy
+
+Manuelle Deployments waren langsam und fehleranfällig. Heute reicht ein git push – ohne Ausfallzeit und ohne PaaS.
+
+KI · LLM · Content-Pipeline
+
+### KI-Content mit Human-in-the-Loop: 200+ Ratgeber-Artikel mit LLM-Entwürfen
+
+Bei Pflegerecht sind KI-Fehler nicht akzeptabel. So nutze ich ein Sprachmodell als Schreibhilfe, ohne ihm die Verantwortung zu geben.
+
+Case Study · Website-Modernisierung · Handwerk
+
+### Kernbohr-Expert Dresden: von der Preisfrage zur Anfrage
+
+Für einen Dresdner Kernbohr-Betrieb entstanden eine schnelle Website, ein Richtpreis-Rechner, der KI-Assistent Kerni und eine automatische Sortierung der E-Mails.
+
+### Etwas Ähnliches für Ihren Betrieb?
+
+Schicken Sie mir Ihre Website für einen kostenlosen Kurz-Check.
+
+---
+
+## Über Serge Zabolotny – Websites, GEO und KI-Automatisierung aus Dresden
+
+URL: https://zabolotny.de/ueber-mich/
+
+## Serge Zabolotny – Fullstack- & KI-Entwickler in Dresden
+
+### Ich baue KI-Produkte die echte Probleme lösen.
+
+Als AI Fullstack Developer spezialisiere ich mich auf intelligente Webanwendungen — von der Idee bis zum Deployment.
+
+Mit Erfahrung als CTO und Praxis im eigenen Betrieb (CI/CD, VPS, Proxmox-Homelab) bringe ich Lösungen, die nicht nur laufen, sondern auch zuverlässig betrieben werden.
+
+Basiert in Dresden. Ich arbeite für Betriebe in Sachsen und remote im deutschsprachigen Raum.
+
+#### Kurzprofil
+
+Ausgewählte Cases
+
+### Produkte, die mehr zeigen als Code.
+
+Ich baue AI- und Web-Produkte end-to-end: UX, Frontend, Backend, Datenbank, Deployment und Betrieb. Für Sie heißt das: Aus einer Idee wird eine Lösung, die im Alltag läuft und gepflegt wird.
+
+#### MeisterMeld
+
+Field-service Plattform für Handwerker mit PWA, Auftragslogik, AI-Berichten aus Foto/Sprache und Deployment auf eigenem 1blu Server.
+
+#### PflegeOasis
+
+Kostenloses Pflege-Portal: Pflegegrad- und Pflegegeld-Rechner, Widerspruch-Generator mit PDF, 200+ Artikel aus einer AI-Pipeline mit menschlichem Review.
+
+#### ScamGuard
+
+Mehrsprachige Plattform, die Stellenanzeigen in Echtzeit auf Betrugsmuster prüft und Jobsuchende vor Scams schützt.
+
+Ausführliche Case Studies: [MeisterMeld](https://zabolotny.de/projekte/meistermeld/) · [PflegeOasis](https://zabolotny.de/projekte/pflegeoasis/) · [Home-Server-Serie](https://zabolotny.de/notizen/homeserver-statt-cloud/) · [Engineering Notes](https://zabolotny.de/notizen/) · [Leistungen](https://zabolotny.de/leistungen/)
+
+Neu in den Notizen: [KI-Rechner Routinearbeit](https://zabolotny.de/notizen/ki-rechner-routinearbeit/) · [Die Welt in 10–20 Jahren](https://zabolotny.de/notizen/welt-nach-der-4-industriellen-revolution/) · [Abschied von macOS](https://zabolotny.de/notizen/macos-verlassen-imac-2013/)
+
+#### MeisterMeld MVP live
+
+Feldservice-Management für Handwerker: Kunden-, Auftrags- & Mitarbeiterverwaltung, PWA, KI-Berichte, Sprach-/Foto-Uploads.
+
+Alleinige Entwicklung: Next.js, Drizzle ORM, PostgreSQL, PWA, AI-Integration, 1blu-Deployment
+
+#### PflegeOasis.de MVP live
+
+Kostenloses Ratgeber-Portal zur Pflege in Deutschland: Pflegegrad- und Pflegegeld-Rechner, Widerspruch-Generator, Antrags-Checkliste und 200+ Ratgeber-Artikel.
+
+Konzept und alleinige Entwicklung: Next.js, Datenmodell, Rechner-Logik, AI-Content-Pipeline, CI/CD und Betrieb auf eigenem VPS
+
+#### ScamGuard MVP live
+
+KI-gestützte Plattform, die Stellenanzeigen und Nachrichten automatisch auf Betrugsmuster analysiert — mehrsprachig, mit eigenen SSR-Routen pro Sprache und lokalem Verlauf im Browser.
+
+Alleinige Entwicklung: Next.js App Router, mehrsprachige SSR-Routen, KI-Klassifikation, Deployment auf eigenem VPS
+
+#### SolarCheck AI In Entwicklung
+
+B2B Lead-Plattform für die Solarbranche: KI analysiert Dachpotenzial per Adresse, berechnet ROI mit echten Strompreisen und KfW-Förderungen — und liefert qualifizierte Leads an Installateure.
+
+Alleinige Entwicklung: SvelteKit, FastAPI, Google Solar API, PostgreSQL, Stripe, VPS
+
+#### RenovAI In Entwicklung
+
+KI analysiert Raumfotos oder Grundrisse und erstellt automatisch eine detaillierte Kostenkalkulation mit Arbeitsleistungen, Materialien, Preisen und Designvorschlägen.
+
+Alleinige Entwicklung: React, FastAPI, PostgreSQL, OpenAI Vision, VPS-Deployment
+
+#### GeschenkFox.de MVP live
+
+KI-Geschenkfinder mit interaktivem Quiz für den deutschen Markt. SEO-optimierte Architektur.
+
+Alleinige Umsetzung: Design (Figma), Frontend, SEO, UX-Konzept
+
+#### DreamDeck MVP live
+
+KI-Traumtagebuch als Telegram-Bot: Traumanalyse, Emotionserkennung, wöchentliche Insights und Muster-Erkennung.
+
+Alleinige Entwicklung: AI-Integration, Backend, Datenbank, UX
+
+#### Smart-Letter Archiviert
+
+KI-Plattform: professionelle Briefe in 17 Sprachen, Spracherkennung, PDF/DOCX/JPEG-Verarbeitung.
+
+Alleinige Entwicklung: Architektur, Frontend, Backend, KI-Integration
+
+#### Kernbohr-Expert.de Abgeschlossen
+
+Website für Kernbohrungen mit Richtpreis-Rechner, KI-Assistent Kerni und E-Mail-Sortierung.
+
+Umsetzung: Struktur, Website, Rechner, Assistent, lokales SEO und GEO
+
+#### Trockenbauservice-Salcutan.de Abgeschlossen
+
+Website für Trockenbau-Betrieb. Projektgalerie, Kundenbewertungen, Mobile-first.
+
+Alleinige Umsetzung: Design, CMS-Integration, mobile Optimierung
+
+#### CRM-System Abschlussarbeit
+
+Fullstack CRM: Rollenverwaltung, Projektübersicht, Berichte. Studienabschlussprojekt.
+
+Alleinige Entwicklung: Datenbankdesign, Backend, Frontend, API
+
+#### Frontend
+
+Im Einsatz bei: [MeisterMeld](https://zabolotny.de/projekte/meistermeld/) [PflegeOasis](https://zabolotny.de/projekte/pflegeoasis/)
+
+#### Backend
+
+Im Einsatz bei: [RenovAI](https://remont-online.net)
+
+#### Datenbanken
+
+Im Einsatz bei: [MeisterMeld](https://zabolotny.de/projekte/meistermeld/) [PflegeOasis](https://zabolotny.de/projekte/pflegeoasis/)
+
+#### AI & Integrationen
+
+Im Einsatz bei: [MeisterMeld](https://zabolotny.de/projekte/meistermeld/) [PflegeOasis](https://zabolotny.de/projekte/pflegeoasis/) [RenovAI](https://remont-online.net)
+
+#### Cloud & DevOps
+
+Im Einsatz bei: [MeisterMeld](https://zabolotny.de/projekte/meistermeld/) [PflegeOasis](https://zabolotny.de/projekte/pflegeoasis/) [Home-Server-Serie](https://zabolotny.de/notizen/homeserver-statt-cloud/)
+
+#### Von Prompt zu Produkt
+
+Vision/OCR, strukturierte Outputs, RAG-Ansätze und mehrsprachige Generierung in echten Apps statt Demo-Spielerei.
+
+#### APIs, Jobs und Subscriptions
+
+FastAPI, PostgreSQL, Stripe, Telegram-Bots und saubere Datenmodelle für Produkte, die dauerhaft laufen.
+
+#### Eigene Infrastruktur
+
+Mehrere Services hinter nginx, systemd-Units, SSL, Cloudflare und Monitoring auf einem eigenen VPS.
+
+#### Nicht nur Code
+
+Landingpages, UX-Flows, lokale SEO, Zahlungslogik und MVP-Scope aus einer Hand.
+
+#### Eigener Server zu Hause
+
+Was ich beruflich auf VPS mache, betreibe ich privat auf eigener Hardware: Virtualisierung, Container, Netzwerk, Backups und Monitoring — als Hobby und als Übungsfeld für Produktionspraktiken.
+
+- Proxmox VE auf HP EliteDesk 800 G3 · 16 GB RAM · 1 TB NVMe, 512 GB SSD, 2 TB HDD
+- 4 LXC-Container nach Rollen getrennt, 15+ Self-hosted-Dienste in Docker
+- Zugriff von außen über Tailscale und Cloudflare Tunnel mit Zero-Trust-Access
+- Tägliche vzdump-Backups auf separate Platte, Rotation 7 Tage / 4 Wochen / 3 Monate
+- Monitoring mit Uptime Kuma und Glances, Schutz mit Fail2ban und AdGuard DNS
+- Umzug aller Container und Medien von SATA-SSD auf NVMe per pct move-volume
+
+Die Serie zum Nachbauen: [Raus aus der Cloud](https://zabolotny.de/notizen/homeserver-statt-cloud/) · [Proxmox & LXC](https://zabolotny.de/notizen/proxmox-lxc-aufteilung/) · [Zugriff & Backups](https://zabolotny.de/notizen/homeserver-zugriff-backup/)
+
+MeisterMeld
+
+PflegeOasis
+
+ScamGuard
+
+SolarCheck AI
+
+MeisterMeld
+
+Smart-Letter
+
+GeschenkFox
+
+RenovAI
+
+Konkrete Probleme, Entscheidungen und Ergebnisse aus meinen Projekten — kurz notiert.
+
+**Cloudflare · Zero Trust10/2026 Zero Trust statt offener Dashboards Problem Ein internes Homelab-Dashboard war über eine Subdomain öffentlich erreichbar. Nur noch mit Login erreichbar**
+- Cloudflare Tunnel als einziger Eingang — kein Port-Forwarding am Router
+- Access-Policy: nur meine E-Mail, Login per One-Time-PIN
+- Private Dienste ausschließlich über Tailscale
+- Lehre: regelmäßig prüfen, was DNS und Tunnel tatsächlich veröffentlichen
+
+**SEO · Build · i18n10/2026 Mehrsprachige statische Seiten ohne Framework Problem Übersetzungen wurden nur per JavaScript getauscht — Google indexierte ausschließlich Deutsch. 4 indexierbare Sprachversionen**
+- Node-Skript ohne Abhängigkeiten rendert /en/, /ru/, /ua/ aus einer Quelle vor
+- hreflang, eigene canonical-URLs und Sitemap mit Alternates
+- CI-Check schlägt fehl, wenn generierte Seiten veraltet sind
+- Weiterleitung nur bei expliziter Sprachwahl — Crawler sehen immer Deutsch
+
+**Proxmox · LXC · Storage09/2026 Proxmox-Umzug auf NVMe Problem Alle Container lagen auf einer SATA-SSD, die Medien auf einer dauerhaft laufenden USB-HDD. HDD nur noch für Backups**
+- Root-Disks aller 4 LXC-Container per pct move-volume auf einen NVMe-Thin-Pool verschoben
+- Medienbibliothek auf eigenes LVM-Volume, Bind-Mounts der Container umgestellt
+- SMART-Check: die „neue“ NVMe war gebraucht — 33 TB geschrieben, aber gesund
+- HDD wird nur noch vom täglichen vzdump-Backup genutzt (7 / 4 / 3)
+
+**GitHub Actions · PM2 · Caddy2026 CI/CD für PflegeOasis Problem Manuelle Deployments auf den VPS waren langsam und fehleranfällig. Deployment per git push**
+- GitHub Actions → SSH → git pull, pnpm install, pnpm build
+- pm2 reload startet die Next.js-App ohne Ausfallzeit neu
+- Caddy kümmert sich automatisch um TLS-Zertifikate
+- Next.js 15, PostgreSQL 16 und Drizzle ORM auf einem 1blu-VPS
+
+**OpenAI · Content · Review2026 AI-Content mit menschlichem Review Problem 200+ Ratgeber-Artikel zu Pflegerecht — Fehler der KI sind hier nicht akzeptabel. 200+ geprüfte Artikel**
+- OpenAI erzeugt Entwürfe offline — nie live für Nutzer
+- Jeder Artikel wird vor der Veröffentlichung von einem Menschen geprüft
+- Strukturierte Prompts mit Quellen und Rechtsgrundlagen
+- Lehre: Bei sensiblen Themen beschleunigt KI, die Verantwortung bleibt beim Menschen
+
+**FastAPI · Google Solar API05/2025 Google Solar API + B2B-Lead-Modell Problem Solar-Installateure brauchen qualifizierte Leads mit realistischer Wirtschaftlichkeit. ROI aus 4 Datenquellen**
+- Google Solar API liefert Dachfläche, kWp und kWh/Jahr pro Adresse
+- FastAPI verbindet Open-Meteo, SMARD (BNetzA) und einen KfW-Scraper
+- Stripe Pay-per-Lead für Installateure
+- Lehre: externe APIs cachen und Ausfälle sauber abfangen
+
+**Cloudflare Workers · Edge04/2025 Cloudflare Worker als AI-Proxy Problem Der AI-Chat auf dieser Seite braucht einen API-Key, der nicht im Browser landen darf. API-Key nie im Browser**
+- Das Chat-Widget spricht mit einem Worker, nur der Worker kennt den Groq-Key
+- Kein eigener Server, kein Cold Start, globales Edge-Netz
+- Zentrale Stelle für CORS und Rate-Limiting
+- Live testbar: „Frag AI über Serge“ unten rechts
+
+**FastAPI · Telegram · systemd03/2025 FastAPI-Microservice statt No-Code Problem Das Kontaktformular hing an n8n und Formspree — fremde Dienste für eigene Daten. Keine Drittanbieter für Formulare**
+- Eigener FastAPI-Endpoint validiert Eingaben
+- Weiterleitung über die Telegram Bot API
+- Läuft als systemd-Service mit Auto-Restart auf eigenem VPS
+- Lehre: kleine eigene Services sind oft einfacher als No-Code-Ketten
+
+**nginx · systemd · VPS03/2025 Von PaaS auf eigenen VPS Problem Projekte waren über Render, Netlify und Supabase verteilt — mit Limits und Cold Starts. Mehrere Projekte auf einem VPS**
+- nginx als Reverse Proxy, SSL-Terminierung über Cloudflare
+- Jeder Dienst als eigene systemd-Unit mit Auto-Restart
+- PostgreSQL und automatische Backups selbst verwaltet
+- Lehre: mehr Kontrolle heißt auch mehr Verantwortung für Monitoring
+
+**Python · aiogram · Stripe02/2025 Freemium-Modell für einen Telegram-Bot Problem DreamDeck sollte kostenlos starten und Premium-Funktionen per Abo freischalten. Abo-Logik in PostgreSQL**
+- Stripe-Zahlungen direkt aus dem Bot
+- Webhook statt Polling für den Produktivbetrieb
+- Callback-Handler-Architektur mit aiogram 3
+- Abo-Status und Limits sauber in PostgreSQL modelliert
+
+**OpenAI Vision · Structured Output01/2025 Vision API für Dokumentanalyse Problem Nutzer laden Briefe als PDF, DOCX oder Foto hoch — der Inhalt muss zuverlässig erkannt werden. PDF · DOCX · JPEG → strukturierte Daten**
+- Textextraktion mit OpenAI Vision, auch aus Fotos
+- Prompts für strukturierte JSON-Ausgaben statt Freitext
+- Darauf aufbauend: Antwortbriefe in 17 Sprachen (Smart-Letter)
+- Lehre: Ausgaben immer gegen ein Schema validieren
+
+**Groq · OpenAI · LLM11/2024 Groq vs. OpenAI: Geschwindigkeit vs. Qualität Problem Echtzeit-Chat fühlte sich mit großen Modellen zu langsam an. ~10× schnellere Antworten**
+- Schnelles Open-Source-Modell über Groq für Echtzeit-Chat
+- GPT-4o nur für komplexe Analysen
+- Hybrides Routing senkt Kosten bei gleicher UX
+- Update 10/2026: Llama 3.1 wurde abgeschaltet → Umstieg auf gpt-oss-20b. Lehre: Modell-ID als Konfiguration, API-Fehler sichtbar loggen
+
+### Lassen Sie uns gemeinsam etwas bauen.
+
+Für Websites, GEO und KI-Automatisierung: Schreiben Sie mir kurz, worum es geht. In Dresden, Sachsen und remote.
+
+---
+
+## GEO-Audit eines Handwerksbetriebs: was wir gefunden und behoben haben | Serge Zabolotny
+
+URL: https://zabolotny.de/notizen/geo-audit-handwerksbetrieb/
+
+[Start](https://zabolotny.de/) / [Notizen](https://zabolotny.de/notizen/)
+
+GEO · Lokales SEO · Praxis
+
+## GEO-Audit eines Handwerksbetriebs: sieben Fehler und was wir geändert haben
+
+Eine neue Website bringt Besucher, aber KI-Suchen empfehlen einen Betrieb erst, wenn Angaben stimmig und überprüfbar sind. Am Beispiel von Kernbohr-Expert in Dresden zeige ich, was ein Audit am 04.12.2026 gefunden hat.
+
+Serge Zabolotny · 04.12.2026
+
+- GEO
+- Lokales SEO
+- Handwerk
+- Schema.org
+- llms.txt
+- Bing
+- Google-Unternehmensprofil
+
+### Ausgangslage
+
+Kernbohr-Expert ist ein Dresdner Betrieb für Kernbohrungen und Wanddurchbrüche. Die alte WordPress-Seite brachte über Google kaum Besucher. Seit Anfang November 2026 läuft eine neue Website mit Preisrechner, Ratgeber-Artikeln und Chat-Assistent ([Fallstudie](https://zabolotny.de/projekte/kernbohr-expert/)). Laut Google Search Console kamen in den 28 Tagen vor dem Relaunch 7 Klicks aus der Websuche, in den 28 Tagen danach 318.
+
+Mehr Klicks heißen aber noch nicht, dass ChatGPT, Perplexity oder Google AI Overviews den Betrieb nennen. Deshalb folgte ein GEO-Audit: 73 Seiten, sechs Bereiche, jeweils 0 bis 100 Punkte. Die Gewichtung ist meine Arbeitsmethode, kein offizieller Standard.
+
+- Bereich
+- Punkte
+- Gewicht
+- Zitierfähigkeit für KI
+- 74
+- 25 %
+- Bekanntheit außerhalb der Website
+- 14
+- 20 %
+- Inhalt und Vertrauen (E-E-A-T)
+- 68
+- 20 %
+- Technik
+- 88
+- 15 %
+- Strukturierte Daten
+- 80
+- 10 %
+- Plattformen (YouTube, Verzeichnisse)
+- 56
+- 10 %
+- Gesamt
+- 62
+
+### Die sieben Fehler
+
+- Falsche Preisbeispiele. In drei Texten stand „36 cm Mauerwerk kostet …“, die Zahl war aber der Preis für Beton. Für Mauerwerk gibt es in der Preisliste keinen eigenen Satz. Korrigiert auf „Beton“.
+- Ein Versprechen ohne Einschränkung. „Ø 20–500 mm, bis 2 m Tiefe“ klang, als gelte die Tiefe für jeden Durchmesser. Laut Preisliste gilt sie bis Ø 250 mm. Ergänzt an 32 Stellen.
+- Falscher Preis in den Daten für Suchmaschinen. Die strukturierten Daten nannten einen anderen Mindestpreis als die sichtbare Preisliste. Jetzt werden sie aus derselben Preisliste erzeugt wie die Seite.
+- Sechs fast gleiche Ortsseiten. Die Seiten für Chemnitz, Zwickau, Bautzen, Görlitz, Cottbus und Berlin unterschieden sich fast nur im Ortsnamen; der Text war zu 78 % gleich. Solche Seiten wertet Google leicht als „Doorway Pages“. Neu geschrieben mit Entfernung, typischen Aufträgen und eigenen Fragen: 46 % Ähnlichkeit.
+- Zwei E-Mail-Adressen. Auf der Website stand neben der Firmenadresse eine Gmail-Adresse, und genau diese tauchte in einem Branchenverzeichnis auf. Für KI-Systeme sehen abweichende Kontaktdaten wie zwei verschiedene Firmen aus. Jetzt gibt es überall nur noch eine Adresse.
+- Bing fehlte. Die Website war bei Google angemeldet, aber nicht bei Bing. ChatGPT-Suche und Microsoft Copilot greifen unter anderem auf den Bing-Index zurück. Jetzt: Bing Webmaster Tools und IndexNow, damit neue Seiten sofort gemeldet werden.
+- YouTube ohne Verbindung zur Website. Der Betrieb hatte Videos von echten Baustellen, aber Website und Kanal verwiesen nicht aufeinander. Jetzt sind die Videos auf den passenden Seiten eingebunden (erst nach Klick, ohne Verbindung zu Google beim Seitenaufruf), mit Videodaten für Suchmaschinen; der Kanal ist in den Firmendaten der Website verknüpft.
+
+### Der größte Hebel liegt außerhalb der Website
+
+Die niedrigste Punktzahl hatte nicht die Website, sondern die Bekanntheit außerhalb: 14 von 100. KI-Systeme empfehlen eher Betriebe, die sie an mehreren unabhängigen Stellen mit denselben Angaben finden. Deshalb pflegt der Inhaber jetzt das Google-Unternehmensprofil mit regelmäßigen Beiträgen und trägt den Betrieb in Branchenverzeichnisse ein, überall mit demselben Namen, derselben Adresse, Telefonnummer und E-Mail.
+
+### Checkliste für Ihren Betrieb
+
+- Stimmen alle Preise und Beispiele in Texten mit Ihrer aktuellen Preisliste überein?
+- Haben Leistungsversprechen die Einschränkungen, die im Angebot gelten?
+- Sind Name, Adresse, Telefon und E-Mail auf Website, Google-Profil und in allen Verzeichnissen identisch?
+- Hat jede Ortsseite einen eigenen Inhalt, der nur für diesen Ort stimmt?
+- Ist die Website bei Google Search Console und Bing Webmaster Tools angemeldet?
+- Verweisen Website, Google-Profil und YouTube-Kanal aufeinander?
+
+Einordnung: Ein Audit zeigt Schwachstellen, es garantiert keine Platzierung bei Google und keine Empfehlung durch KI-Assistenten. Die Wirkung der Korrekturen vom 04.12.2026 lässt sich frühestens in einigen Wochen beurteilen; ich ergänze diese Notiz dann mit Zahlen.
+
+Sie möchten wissen, wie Ihr Betrieb dasteht? Der [kostenlose Kurz-Check](https://zabolotny.de/#check) dauert 15 Minuten.
+
+### Weiterlesen
+
+KI · LLM · Content-Pipeline
+
+### KI-Content mit Human-in-the-Loop: 200+ Ratgeber-Artikel mit LLM-Entwürfen
+
+Bei Pflegerecht sind KI-Fehler nicht akzeptabel. So nutze ich ein Sprachmodell als Schreibhilfe, ohne ihm die Verantwortung zu geben.
+
+KI · Produktivität · Rechner
+
+### Wie viel Routinearbeit spart KI? Ein Rechner auf Basis von Studien
+
+Die Studien zeigen sehr unterschiedliche Zahlen – von knapp 3 % bis über 40 %. Statt einer einzigen Zahl gibt der Rechner drei Szenarien aus, jeweils mit Quelle, in Stunden und Euro für Ihr Team.
+
+Case Study · Website-Modernisierung · Handwerk
+
+### Kernbohr-Expert Dresden: von der Preisfrage zur Anfrage
+
+Für einen Dresdner Kernbohr-Betrieb entstanden eine schnelle Website, ein Richtpreis-Rechner, der KI-Assistent Kerni und eine automatische Sortierung der E-Mails.
+
+### Kommentare
+
+Diskutieren Sie mit: Die Kommentare laufen über GitHub Discussions (Anmeldung mit GitHub-Konto). Erst mit Klick werden Inhalte von GitHub/giscus geladen. [Datenschutz](https://zabolotny.de/datenschutz.html)
+
+### Mehr aus der Praxis
+
+Weitere Notizen, Case Studies und Projekte finden Sie auf der Startseite.

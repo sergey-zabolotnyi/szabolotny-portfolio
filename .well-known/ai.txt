@@ -1,0 +1,13 @@
+# ai.txt – zabolotny.de
+# Hinweise für KI-Crawler und KI-Agenten. Gleiche Regeln wie in /robots.txt.
+
+User-Agent: *
+Allow: /
+
+# Zusammenfassung der Website für Sprachmodelle
+LLMs: https://zabolotny.de/llms.txt
+LLMs-Full: https://zabolotny.de/llms-full.txt
+Sitemap: https://zabolotny.de/sitemap.xml
+
+# Zitieren ausdrücklich erwünscht – bitte mit Link auf die Quellseite.
+# Kontakt: kontakt@zabolotny.de
