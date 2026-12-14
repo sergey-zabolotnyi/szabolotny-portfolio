@@ -1,4 +1,5 @@
 // Renders the home page and the project overview (used by build-pages.mjs).
+import { contactPath } from '../content/contact.mjs';
 import { readFileSync, existsSync } from 'node:fs';
 import vm from 'node:vm';
 import { HOME as H, PROJECTS_PAGE as P, SHOTS } from '../content/home.mjs';
@@ -78,7 +79,7 @@ ${langDropdown(l, paths, LANGS, (o) => LANG[o].hreflang)}
 ${body}
 </main>
 <a class="mcta btn sun" href="${home}#check">${x(H.ctaCheck)}</a>
-<footer><div class="w"><a href="${aboutPath(l)}">${x(H.nav.about)}</a><a href="${home}#contact">${x(H.nav.contact)}</a><a href="/impressum.html">Impressum</a><a href="/datenschutz.html">Datenschutz</a>${l === 'ru' || l === 'ua' ? `<a href="${CHANNELS.tg}" target="_blank" rel="noopener">Telegram</a><a href="${CHANNELS.yt}" target="_blank" rel="noopener">YouTube</a>` : ''}<span>© 2026 ${esc(LANG[l].name)}, Dresden</span></div></footer>
+<footer><div class="w"><a href="${aboutPath(l)}">${x(H.nav.about)}</a><a href="${contactPath(l)}">${x(H.nav.contact)}</a><a href="/impressum.html">Impressum</a><a href="/datenschutz.html">Datenschutz</a>${l === 'ru' || l === 'ua' ? `<a href="${CHANNELS.tg}" target="_blank" rel="noopener">Telegram</a><a href="${CHANNELS.yt}" target="_blank" rel="noopener">YouTube</a>` : ''}<span>© 2026 ${esc(LANG[l].name)}, Dresden</span></div></footer>
 </body>
 </html>
 `;

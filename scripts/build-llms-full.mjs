@@ -15,6 +15,7 @@ const PAGES = [
   '/projekte/meistermeld/',
   '/projekte/pflegeoasis/',
   '/ueber-mich/',
+  '/kontakt/',
   '/notizen/geo-audit-handwerksbetrieb/',
 ];
 
