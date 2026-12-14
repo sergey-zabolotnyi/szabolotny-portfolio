@@ -46,18 +46,22 @@ ${BANNER}
 <title>${esc(title)}</title>
 <meta name="description" content="${escAttr(description)}">
 <meta name="author" content="Serge Zabolotny">
-<meta name="robots" content="index, follow">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <meta name="google-site-verification" content="4xWp3i40V2OTIZ1Z2g99UXm8QYJjhQFD1uGuqKpPHIU" />
 <link rel="canonical" href="${SITE + path}">
 ${altList(paths).map((a) => `<link rel="alternate" hreflang="${a.hreflang}" href="${SITE + a.path}">`).join('\n')}
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
 <meta property="og:type" content="website">
 <meta property="og:url" content="${SITE + path}">
 <meta property="og:title" content="${escAttr(title)}">
 <meta property="og:description" content="${escAttr(description)}">
 <meta property="og:image" content="${SITE}/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="${escAttr(title)}">
 <meta property="og:locale" content="${LANG[l].locale}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0f3a44">

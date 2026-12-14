@@ -1,0 +1,13 @@
+{
+  "name": "Serge Zabolotny – Websites, GEO und KI-Automatisierung",
+  "short_name": "Zabolotny",
+  "start_url": "/",
+  "display": "browser",
+  "lang": "de",
+  "background_color": "#ffffff",
+  "theme_color": "#0f3a44",
+  "icons": [
+    { "src": "/favicon.svg", "type": "image/svg+xml", "sizes": "any" },
+    { "src": "/apple-touch-icon.png", "type": "image/png", "sizes": "180x180" }
+  ]
+}
