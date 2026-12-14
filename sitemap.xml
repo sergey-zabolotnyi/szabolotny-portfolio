@@ -443,6 +443,46 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://zabolotny.de/projekte/kernbohr-expert/"/>
   </url>
   <url>
+    <loc>https://zabolotny.de/kontakt/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zabolotny.de/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zabolotny.de/en/contact/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zabolotny.de/ru/contact/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://zabolotny.de/ua/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zabolotny.de/kontakt/"/>
+  </url>
+  <url>
+    <loc>https://zabolotny.de/en/contact/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zabolotny.de/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zabolotny.de/en/contact/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zabolotny.de/ru/contact/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://zabolotny.de/ua/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zabolotny.de/kontakt/"/>
+  </url>
+  <url>
+    <loc>https://zabolotny.de/ru/contact/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zabolotny.de/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zabolotny.de/en/contact/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zabolotny.de/ru/contact/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://zabolotny.de/ua/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zabolotny.de/kontakt/"/>
+  </url>
+  <url>
+    <loc>https://zabolotny.de/ua/contact/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zabolotny.de/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zabolotny.de/en/contact/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zabolotny.de/ru/contact/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://zabolotny.de/ua/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zabolotny.de/kontakt/"/>
+  </url>
+  <url>
     <loc>https://zabolotny.de/notizen/</loc>
     <lastmod>2026-10-25</lastmod>
     <priority>0.7</priority>

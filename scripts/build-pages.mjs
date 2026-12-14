@@ -17,7 +17,8 @@ import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { langDropdown, burger } from './header-parts.mjs';
-import { CHANNELS } from '../content/home-native.mjs';
+import { CHANNELS, WHATSAPP } from '../content/home-native.mjs';
+import { CONTACT, contactPath } from '../content/contact.mjs';
 import { AUTHOR, CASES, NOTES } from '../content/pages.mjs';
 import { SERIES } from '../content/series.mjs';
 import { DIAGRAMS, DIAGRAM_SIZE } from '../content/diagrams.mjs';
@@ -227,7 +228,7 @@ const foot = (lang = 'de') => `</div>
 <footer><div class="bar">
   <div class="footer-topics" role="navigation" aria-label="${TOPICS_H[lang]}"><strong>${TOPICS_H[lang]}:</strong> <a href="${servicesPath(lang)}">${UI[lang].services}</a> · ${SERVICE_PAGES.map((sp) => `<a href="${servicePagePath(sp.slug, lang)}">${esc(tr(sp.name, lang))}</a>`).join(' · ')} · <a href="${casePath('kernbohr-expert', lang)}">Kernbohr-Expert</a> · ${TOPIC_LINKS.map(([sl, lb]) => `<a href="${seriesPath(sl, lang)}">${lb[lang]}</a>`).join(' · ')} · <a href="${casePath('meistermeld', lang)}">MeisterMeld</a> · <a href="${casePath('pflegeoasis', lang)}">PflegeOasis</a></div>
   <span>© 2026 ${LANG[lang].name} · Dresden</span>
-  <span><a href="/impressum.html">Impressum</a> · <a href="/datenschutz.html">Datenschutz</a>${lang === 'ru' || lang === 'ua' ? ` · <a href="${CHANNELS.tg}" target="_blank" rel="noopener">Telegram</a> · <a href="${CHANNELS.yt}" target="_blank" rel="noopener">YouTube</a>` : ''}</span>
+  <span><a href="${aboutPath(lang)}">${HOME.nav.about[lang]}</a> · <a href="${contactPath(lang)}">${HOME.nav.contact[lang]}</a> · <a href="/impressum.html">Impressum</a> · <a href="/datenschutz.html">Datenschutz</a>${lang === 'ru' || lang === 'ua' ? ` · <a href="${CHANNELS.tg}" target="_blank" rel="noopener">Telegram</a> · <a href="${CHANNELS.yt}" target="_blank" rel="noopener">YouTube</a>` : ''}</span>
 </div></footer>
 <script defer src="/js/home.js"></script>
 </body>
@@ -716,6 +717,52 @@ ${others.length ? `<h2>${U.related}</h2>\n<div class="cards">\n${others.map((o) 
   );
 }
 
+// ---------- contact page (all languages) ----------
+function contactPage(lang) {
+  const L = LANG[lang], U = UI[lang], C = CONTACT, lb = C.labels[lang];
+  const path = contactPath(lang);
+  const crumbs = [[U.start, L.home], [C.h1[lang], path]];
+  const page = {
+    '@context': 'https://schema.org', '@type': 'ContactPage', name: C.title[lang], description: C.description[lang],
+    url: SITE + path, inLanguage: L.ld,
+    mainEntity: {
+      '@type': 'Person', '@id': SITE + '/#person', name: L.name, url: SITE + L.home,
+      email: C.email, telephone: C.phone,
+      address: { '@type': 'PostalAddress', addressLocality: 'Dresden', addressRegion: 'Sachsen', addressCountry: 'DE' },
+      contactPoint: { '@type': 'ContactPoint', contactType: 'customer service', email: C.email, telephone: C.phone, availableLanguage: ['de', 'en', 'ru', 'uk'], areaServed: 'DE' },
+    },
+  };
+  const chan = lang === 'ru' || lang === 'ua'
+    ? `<h2>${esc(C.channelsH[lang])}</h2>\n<p>${esc(C.channelsText[lang])} <a href="${CHANNELS.tg}" target="_blank" rel="noopener">Telegram</a> · <a href="${CHANNELS.yt}" target="_blank" rel="noopener">YouTube</a></p>\n`
+    : '';
+  return (
+    head({
+      lang, title: C.title[lang], description: C.description[lang], path, type: 'website',
+      langPaths: pathsByLang(contactPath), extra: ld(page) + '\n' + ld(breadcrumbLd(crumbs)),
+    }) +
+    `
+<p class="crumbs"><a href="${L.home}">${U.start}</a> / ${esc(C.h1[lang])}</p>
+<h1>${esc(C.h1[lang])}</h1>
+<p class="lead">${esc(C.lead[lang])}</p>
+<h2>${esc(C.waysH[lang])}</h2>
+<ul class="contact-list">
+  <li><strong>${lb.wa}:</strong> <a href="${WHATSAPP.href}" target="_blank" rel="noopener">${C.phone}</a></li>
+  <li><strong>${lb.mail}:</strong> <a href="mailto:${C.email}">${C.email}</a></li>
+  <li><strong>${lb.phone}:</strong> <a href="${C.phoneHref}">${C.phone}</a></li>
+  <li><strong>${lb.place}:</strong> ${esc(lb.placeText)}</li>
+</ul>
+<h2>${esc(C.checkH[lang])}</h2>
+<ol>
+${C.checkList[lang].map((x) => `  <li>${esc(x)}</li>`).join('\n')}
+</ol>
+<p>${esc(C.checkAfter[lang])}</p>
+<p><a class="btn primary" href="${WHATSAPP.href}" target="_blank" rel="noopener">${esc(WHATSAPP.label)}</a></p>
+${chan}<p class="byline">${esc(C.legal[lang])} <a href="/impressum.html">Impressum</a>.</p>
+` +
+    foot(lang)
+  );
+}
+
 // ---------- RSS feeds (one per language) ----------
 const xmlEsc = (x) => String(x).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 function feedFor(lang) {
@@ -756,6 +803,7 @@ const outputs = [
   ...CASES.flatMap((c) => LANGS.map((l) => [`${casePath(c.slug, l).slice(1)}index.html`, banded(casePage(c, l))])),
   ...NOTES.flatMap((n) => LANGS.map((l) => [`${seriesPath(n.slug, l).slice(1)}index.html`, banded(articlePage(n, l, { series: false }))])),
   ...SERIES.flatMap((s) => LANGS.map((l) => [`${seriesPath(s.slug, l).slice(1)}index.html`, banded(articlePage(s, l, { series: true }))])),
+  ...LANGS.map((l) => [`${contactPath(l).slice(1)}index.html`, banded(contactPage(l))]),
   [`${guidesPath.slice(1)}index.html`, banded(guidesIndexPage())],
   ...GUIDES_RU.map((g) => [`${guidePath(g.slug).slice(1)}index.html`, banded(guidePage(g))]),
 ];
@@ -771,6 +819,7 @@ function sitemapBlock() {
   for (const l of LANGS) out += entry(servicesPath(l), l === 'de' ? '0.8' : '0.7', SERVICES.date, altList(pathsByLang(servicesPath)));
   for (const sp of SERVICE_PAGES) for (const l of LANGS) out += entry(servicePagePath(sp.slug, l), l === 'de' ? '0.8' : '0.7', SERVICES.date, altList(pathsByLang((x) => servicePagePath(sp.slug, x))));
   for (const c of CASES) for (const l of LANGS) out += entry(casePath(c.slug, l), l === 'de' ? '0.8' : '0.7', '2026-10-25', altList(pathsByLang((x) => casePath(c.slug, x))));
+  for (const l of LANGS) out += entry(contactPath(l), l === 'de' ? '0.6' : '0.5', CONTACT.date, altList(pathsByLang(contactPath)));
   for (const l of LANGS) out += entry(indexPath(l), l === 'de' ? '0.7' : '0.6', '2026-10-25', altList(pathsByLang(indexPath)));
   for (const s of [...SERIES, ...NOTES]) for (const l of LANGS) out += entry(seriesPath(s.slug, l), l === 'de' ? '0.7' : '0.6', s.date, altList(pathsByLang((x) => seriesPath(s.slug, x))));
   out += entry(guidesPath, '0.7', GUIDES_INDEX.date, [{ hreflang: 'ru', path: guidesPath }]);
