@@ -1,0 +1,4 @@
+Contact: mailto:kontakt@zabolotny.de
+Expires: 2027-12-01T00:00:00.000Z
+Preferred-Languages: de, en, ru, uk
+Canonical: https://zabolotny.de/.well-known/security.txt
