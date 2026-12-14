@@ -85,6 +85,14 @@ ${body}
 `;
   }
 
+  const strip = (s) => String(s).replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
+  const howTo = (name, steps, id, inLanguage) => ({
+    '@type': 'HowTo', '@id': id, name: strip(name), inLanguage,
+    step: steps.map((s, i) => {
+      const m = String(s).match(/^<strong>(.*?)<\/strong>\s*(.*)$/);
+      return { '@type': 'HowToStep', position: i + 1, name: strip(m ? m[1] : s).replace(/:$/, ''), text: strip(m ? m[2] : s) };
+    }),
+  });
   function homePage(l) {
     const x = (v) => esc(v[l]);
     const path = homePath(l);
@@ -116,6 +124,7 @@ ${body}
       { '@type': 'ProfessionalService', '@id': `${SITE}/#service`, name: LANG[l].name, url, description: H.description[l], email: 'kontakt@zabolotny.de', image: `${SITE}/assets/og-image.png`, founder: person, knowsAbout: ['Generative Engine Optimization', 'Local SEO', 'AI assistants', 'Website relaunch'], sameAs: ['https://linkedin.com/in/szabolotnyi', 'https://github.com/sergey-zabolotnyi', CHANNELS.yt, CHANNELS.tg], logo: `${SITE}/favicon.svg`, address: { '@type': 'PostalAddress', streetAddress: 'Flensburger Str. 42', postalCode: '01157', addressLocality: 'Dresden', addressRegion: 'Sachsen', addressCountry: 'DE' }, areaServed: [{ '@type': 'City', name: 'Dresden' }, { '@type': 'State', name: 'Sachsen' }, { '@type': 'Country', name: 'Deutschland' }, { '@type': 'Country', name: 'Österreich' }, { '@type': 'Country', name: 'Schweiz' }], availableLanguage: ['de', 'en', 'ru', 'uk'],
         hasOfferCatalog: { '@type': 'OfferCatalog', name: H.servicesH[l], itemListElement: H.services.map(([n, d]) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name: n[l], description: d[l], provider: { '@id': `${SITE}/#service` } } })) } },
       { '@type': 'FAQPage', '@id': `${url}#faq`, inLanguage: LANG[l].ld, mainEntity: H.faq.map(([q, a]) => ({ '@type': 'Question', name: q[l], acceptedAnswer: { '@type': 'Answer', text: a[l] } })) },
+      howTo(SERVICES.processH[l], SERVICES.process.map((v) => v[l]), `${url}#process`, LANG[l].ld),
     ];
     const X = H.xray;
     const zstyle = (z) => `left:${z.box[0]}%;top:${z.box[1]}%;width:${z.box[2]}%;height:${z.box[3]}%`;
@@ -143,6 +152,9 @@ ${xray}
 <p class="intro">${x(H.caseLead)}</p>
 <ol class="path">${H.steps.map(([h, p]) => `<li><h3>${x(h)}</h3><p>${x(p)}</p></li>`).join('\n')}</ol>${photos}
 <div class="foot"><a class="btn sun" href="https://kernbohr-expert.de/" target="_blank" rel="noopener">${x(H.live)}</a><a href="${casePath('kernbohr-expert', l)}">${x(H.full)}</a><p>${x(H.pilot)}</p></div></div></section>
+<section class="white" id="verluste"><div class="w"><h2>${x(H.lossH)}</h2>
+<div class="who-cards">${H.loss.map(([i, hh, pp]) => `<article><h3>${icon(i)}${x(hh)}</h3><p>${x(pp)}</p></article>`).join('')}</div>
+<p class="lead facts">${H.lossFacts[l]}</p></div></section>
 <section id="leistungen"><div class="w"><h2>${x(H.servicesH)}</h2><p class="lead">${x(H.servicesLead)}</p>
 ${services}</div></section>
 <section class="white" id="featured-cases"><div class="w"><h2>${x(H.productsH)}</h2><p class="lead">${x(H.productsLead)}</p>
@@ -151,6 +163,9 @@ ${services}</div></section>
 ${profile}
 <section><div class="w two"><div><picture class="portrait"><source srcset="/assets/avatar-petrol.webp" type="image/webp"><img src="/assets/avatar-petrol.png" width="500" height="500" loading="lazy" alt="${escAttr(H.portraitAlt[l])}"></picture><h2>${x(H.personH)}</h2><p class="lead">${x(H.person)}</p><a href="${aboutPath(l)}">${x(H.aboutLink)}</a></div>
 <div class="notes"><h2>${x(H.blogH)}</h2>${posts}<p class="more"><a href="${indexPath(l)}">${x(H.allPosts)}</a></p></div></div></section>
+<section id="process"><div class="w"><h2>${esc(SERVICES.processH[l])}</h2>
+<ol class="ru-steps">${SERVICES.process.map((v) => { const m = v[l].match(/^<strong>(.*?):?<\/strong>\s*(.*)$/); return `<li><h3>${m ? m[1].replace(/:$/, '') : ''}</h3><p>${m ? m[2] : v[l]}</p></li>`; }).join('')}</ol>
+<p class="more"><a href="${contactPath(l)}">${x(H.nav.contact)}</a></p></div></section>
 <section class="white"><div class="w two faq"><div><h2>${x(H.faqH)}</h2>${flow}<a class="btn" href="#check">${x(H.flow.cta)}</a></div><div>
 ${H.faq.map(([q, a], i) => `<details${i ? '' : ' open'}><summary>${x(q)}</summary><p>${x(a)}</p></details>`).join('\n')}</div></div></section>
 <section class="check" id="check"><span id="contact"></span><div class="w two"><div><h2>${x(H.checkH)}</h2><p>${x(H.checkText)}</p><p class="mail"><a class="btn sun" href="${WHATSAPP.href}" target="_blank" rel="noopener">${esc(WHATSAPP.label)}</a></p><p class="mail">${x(H.direct)} <a id="mail" href="/impressum.html">Impressum</a></p></div>
@@ -160,6 +175,7 @@ ${H.faq.map(([q, a], i) => `<details${i ? '' : ' open'}><summary>${x(q)}</summar
       const RU = NATIVE[l];
       graph[2].description = RU.description;
       graph[2].hasOfferCatalog = { '@type': 'OfferCatalog', name: RU.formatsH, itemListElement: RU.formats.map(([, n, , d]) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name: n, description: d, provider: { '@id': `${SITE}/#service` } } })) };
+      graph[graph.length - 1] = howTo(RU.processH, RU.process.map(([hh, pp]) => `<strong>${hh}</strong> ${pp}`), `${url}#process`, LANG[l].ld);
       const e = esc;
       const li = (a) => a.map((i) => `<li>${icon('check')}${e(i)}</li>`).join('');
       const ruBody = `<section class="hero"><div class="w"><div class="copy">
