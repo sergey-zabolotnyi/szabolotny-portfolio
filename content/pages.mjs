@@ -422,7 +422,7 @@ export const CASES = [
     liveLabel: t('Kernbohr-Expert live ansehen', 'View Kernbohr-Expert live', 'Открыть Kernbohr-Expert', 'Відкрити Kernbohr-Expert'),
     related: ['pflegeoasis', 'meistermeld'],
     title: t('Kernbohr-Expert Dresden: Website, Preisrechner, KI-Assistent | Case Study', 'Kernbohr-Expert Dresden: website, price calculator, AI assistant | Case study', 'Kernbohr-Expert, Дрезден: сайт, калькулятор цены, ИИ-ассистент | Кейс', 'Kernbohr-Expert, Дрезден: сайт, калькулятор ціни, ШІ-асистент | Кейс'),
-    description: t('Case Study aus Dresden: neue Website, Preisrechner mit PDF, KI-Assistent und lokale Sichtbarkeit. Google-Klicks in 28 Tagen: 7 vorher, 318 danach.', 'Case study from Dresden: Astro website, price calculator with PDF, Kerni chat assistant, AI email triage with Telegram alerts and local visibility.', 'Кейс из Дрездена: сайт на Astro, калькулятор цены с PDF, чат-ассистент Kerni, ИИ-разбор почты с уведомлениями в Telegram и локальная видимость.', 'Кейс із Дрездена: сайт на Astro, калькулятор ціни з PDF, чат-асистент Kerni, ШІ-розбір пошти зі сповіщеннями в Telegram і локальна видимість.'),
+    description: t('Case Study aus Dresden: neue Website, Preisrechner mit PDF, KI-Assistent und lokale Sichtbarkeit. Google-Klicks je 28 Tage: 7 vor dem Relaunch, zuletzt 427.', 'Case study from Dresden: Astro website, price calculator with PDF, Kerni chat assistant, AI email triage with Telegram alerts and local visibility.', 'Кейс из Дрездена: сайт на Astro, калькулятор цены с PDF, чат-ассистент Kerni, ИИ-разбор почты с уведомлениями в Telegram и локальная видимость.', 'Кейс із Дрездена: сайт на Astro, калькулятор ціни з PDF, чат-асистент Kerni, ШІ-розбір пошти зі сповіщеннями в Telegram і локальна видимість.'),
     kicker: t('Case Study · Website-Modernisierung · Handwerk', 'Case study · Website modernisation · Trades', 'Кейс · Модернизация сайта · Ремесло', 'Кейс · Модернізація сайту · Ремесло'),
     h1: t('Kernbohr-Expert Dresden: von der Preisfrage zur Anfrage', 'Kernbohr-Expert Dresden: from the price question to the enquiry', 'Kernbohr-Expert, Дрезден: от вопроса о цене к заявке', 'Kernbohr-Expert, Дрезден: від запитання про ціну до заявки'),
     lead: t('Für einen Dresdner Kernbohr-Betrieb entstanden eine schnelle Website, ein Richtpreis-Rechner, der KI-Assistent Kerni und eine automatische Sortierung der E-Mails.', 'A Dresden core-drilling company got a fast website, a price calculator, the Kerni AI assistant and automatic email triage.', 'Для дрезденской компании по алмазному бурению сделаны быстрый сайт, калькулятор цены, ИИ-ассистент Kerni и автоматический разбор почты.', 'Для дрезденської компанії з алмазного буріння зроблено швидкий сайт, калькулятор ціни, ШІ-асистента Kerni та автоматичний розбір пошти.'),
@@ -444,10 +444,10 @@ export const CASES = [
       [
         t('Google-Suche', 'Google Search', 'Поиск Google', 'Пошук Google'),
         t(
-          'Search Console, je 28 Tage: 7 Klicks vor dem Relaunch, 318 Klicks danach',
-          'Search Console, 28 days each: 7 clicks before the relaunch, 318 clicks after',
-          'Search Console, по 28 дней: 7 кликов до перезапуска, 318 кликов после',
-          'Search Console, по 28 днів: 7 кліків до перезапуску, 318 кліків після'
+          'Search Console, je 28 Tage: 7 Klicks vor dem Relaunch, 318 in den ersten 28 Tagen danach, 427 in den letzten 28 Tagen (15.11.–12.12.2026)',
+          'Search Console, 28 days each: 7 clicks before the relaunch, 318 in the first 28 days after, 427 in the last 28 days (15 Nov – 12 Dec 2026)',
+          'Search Console, по 28 дней: 7 кликов до перезапуска, 318 за первые 28 дней после, 427 за последние 28 дней (15.11–12.12.2026)',
+          'Search Console, по 28 днів: 7 кліків до перезапуску, 318 за перші 28 днів після, 427 за останні 28 днів (15.11–12.12.2026)'
         ),
       ],
       [
@@ -534,6 +534,7 @@ export const CASES = [
           rows: [
             [t('05.10.–01.11.2026 (alte Seite)', '5 Oct – 1 Nov 2026 (old site)', '05.10–01.11.2026 (старый сайт)', '05.10–01.11.2026 (старий сайт)'), '7', '309'],
             [t('05.11.–02.12.2026 (neue Seite)', '5 Nov – 2 Dec 2026 (new site)', '05.11–02.12.2026 (новый сайт)', '05.11–02.12.2026 (новий сайт)'), '318', t('18.702', '18,702', '18 702', '18 702')],
+            [t('15.11.–12.12.2026 (letzte 28 Tage)', '15 Nov – 12 Dec 2026 (last 28 days)', '15.11–12.12.2026 (последние 28 дней)', '15.11–12.12.2026 (останні 28 днів)'), '427', t('29.481', '29,481', '29 481', '29 481')],
           ],
         },
       },
@@ -546,10 +547,16 @@ export const CASES = [
             'Запит «kernbohrung dresden»: середня позиція 1,6 за останні 28 днів (Search Console, станом на 04.12.2026)'
           ),
           t(
-            'Meiste Klicks nach der Startseite: Ratgeber-Artikel, vor allem „Kernbohrung für die Wärmepumpe“ (57 Klicks in 3 Monaten), danach die Seite zu Bohrdurchmessern (36)',
-            'Most clicks after the home page: guide articles, above all “core drilling for a heat pump” (57 clicks in 3 months), then the page on drilling diameters (36)',
-            'Больше всего кликов после главной — статьи-руководства, прежде всего «бурение под тепловой насос» (57 кликов за 3 месяца), затем страница о диаметрах (36)',
-            'Найбільше кліків після головної — статті-поради, передусім «буріння під тепловий насос» (57 кліків за 3 місяці), далі сторінка про діаметри (36)'
+            'Ratgeber-Artikel bringen so viel wie die Startseite: „Kernbohrung für die Wärmepumpe“ 90 Klicks in 3 Monaten (Startseite ebenfalls 90), die Seite zu Bohrdurchmessern 60 (Search Console, 13.09.–12.12.2026)',
+            'Guide articles bring as much as the home page: “core drilling for a heat pump” 90 clicks in 3 months (home page also 90), the page on drilling diameters 60 (Search Console, 13 Sep – 12 Dec 2026)',
+            'Статьи-руководства приносят столько же, сколько главная: «бурение под тепловой насос» — 90 кликов за 3 месяца (главная — тоже 90), страница о диаметрах — 60 (Search Console, 13.09–12.12.2026)',
+            'Статті-поради приносять стільки ж, скільки головна: «буріння під тепловий насос» — 90 кліків за 3 місяці (головна — теж 90), сторінка про діаметри — 60 (Search Console, 13.09–12.12.2026)'
+          ),
+          t(
+            'Drei Monate (13.09.–12.12.2026): 486 Klicks und 31.022 Impressionen; seit Mitte November jede Woche über 90 Klicks (Search Console)',
+            'Three months (13 Sep – 12 Dec 2026): 486 clicks and 31,022 impressions; more than 90 clicks every week since mid-November (Search Console)',
+            'Три месяца (13.09–12.12.2026): 486 кликов и 31 022 показа; с середины ноября — больше 90 кликов каждую неделю (Search Console)',
+            'Три місяці (13.09–12.12.2026): 486 кліків і 31 022 покази; з середини листопада — понад 90 кліків щотижня (Search Console)'
           ),
           t(
             'Besucherstatistik ohne Cookies (Umami), 30 Tage bis 04.12.2026: 433 Besucher, 553 Besuche, 87 % aus Deutschland, 90 % der verweisenden Besuche von google.com',
