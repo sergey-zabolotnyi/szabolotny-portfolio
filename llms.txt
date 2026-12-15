@@ -25,7 +25,7 @@ Weitere Schreibweisen des Namens: Sergii Zabolotnyi, Sergey Zabolotnyi, Серг
 
 ## Projekte
 
-- [Kernbohr-Expert](https://zabolotny.de/projekte/kernbohr-expert/): Astro-Website, Richtpreis-Rechner mit PDF, Chat-Assistent Kerni, KI-Sortierung der E-Mails; unentgeltliches Pilotprojekt. Google Search Console, je 28 Tage: 7 Klicks vor dem Relaunch (05.10.–01.11.2026), 318 Klicks danach (05.11.–02.12.2026)
+- [Kernbohr-Expert](https://zabolotny.de/projekte/kernbohr-expert/): Astro-Website, Richtpreis-Rechner mit PDF, Chat-Assistent Kerni, KI-Sortierung der E-Mails; unentgeltliches Pilotprojekt. Google Search Console, je 28 Tage: 7 Klicks vor dem Relaunch (05.10.–01.11.2026), 318 Klicks danach (05.11.–02.12.2026), 427 Klicks in den letzten 28 Tagen (15.11.–12.12.2026)
 - [MeisterMeld](https://zabolotny.de/projekte/meistermeld/): App für Handwerksbetriebe mit Berichten per Sprache und Foto und Auftragsverwaltung
 - [PflegeOasis](https://zabolotny.de/projekte/pflegeoasis/): Pflege-Portal mit Rechnern, Widerspruch-Generator und Ratgeber-Artikeln
 - [Alle Projekte](https://zabolotny.de/projekte/): Fallstudien, eigene Produkte und Lernprojekte

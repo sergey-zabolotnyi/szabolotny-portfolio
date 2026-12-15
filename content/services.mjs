@@ -108,10 +108,10 @@ export const SERVICES = {
     [
       t('Wie schnell sieht man Ergebnisse in der Google-Suche?', 'How quickly do results show in Google Search?', 'Как быстро виден результат в поиске Google?', 'Як швидко видно результат у пошуку Google?'),
       t(
-        'Das hängt von Branche, Wettbewerb und Ausgangslage ab, eine Garantie gibt es nicht. Beim <a href="{{path:kernbohr-expert}}">Pilotprojekt Kernbohr-Expert</a> stiegen die Klicks aus der Google-Suche in den ersten Wochen nach dem Relaunch deutlich: 7 Klicks in den 28 Tagen davor, 318 in den 28 Tagen danach (Search Console).',
-        'It depends on the industry, the competition and the starting point; there is no guarantee. In the <a href="{{path:kernbohr-expert}}">Kernbohr-Expert pilot project</a>, clicks from Google Search rose clearly in the first weeks after the relaunch: 7 clicks in the 28 days before, 318 in the 28 days after (Search Console).',
-        'Зависит от отрасли, конкуренции и исходной ситуации, гарантий нет. В <a href="{{path:kernbohr-expert}}">пилотном проекте Kernbohr-Expert</a> клики из поиска Google заметно выросли в первые недели после перезапуска: 7 кликов за 28 дней до и 318 за 28 дней после (Search Console).',
-        'Залежить від галузі, конкуренції та вихідної ситуації, гарантій немає. У <a href="{{path:kernbohr-expert}}">пілотному проєкті Kernbohr-Expert</a> кліки з пошуку Google помітно зросли в перші тижні після перезапуску: 7 кліків за 28 днів до і 318 за 28 днів після (Search Console).'
+        'Das hängt von Branche, Wettbewerb und Ausgangslage ab, eine Garantie gibt es nicht. Beim <a href="{{path:kernbohr-expert}}">Pilotprojekt Kernbohr-Expert</a> stiegen die Klicks aus der Google-Suche in den ersten Wochen nach dem Relaunch deutlich: 7 Klicks in den 28 Tagen davor, 318 in den 28 Tagen danach und 427 in den letzten 28 Tagen (15.11.–12.12.2026, Search Console).',
+        'It depends on the industry, the competition and the starting point; there is no guarantee. In the <a href="{{path:kernbohr-expert}}">Kernbohr-Expert pilot project</a>, clicks from Google Search rose clearly in the first weeks after the relaunch: 7 clicks in the 28 days before, 318 in the 28 days after and 427 in the last 28 days (15 Nov – 12 Dec 2026, Search Console).',
+        'Зависит от отрасли, конкуренции и исходной ситуации, гарантий нет. В <a href="{{path:kernbohr-expert}}">пилотном проекте Kernbohr-Expert</a> клики из поиска Google заметно выросли в первые недели после перезапуска: 7 кликов за 28 дней до, 318 за 28 дней после и 427 за последние 28 дней (15.11–12.12.2026, Search Console).',
+        'Залежить від галузі, конкуренції та вихідної ситуації, гарантій немає. У <a href="{{path:kernbohr-expert}}">пілотному проєкті Kernbohr-Expert</a> кліки з пошуку Google помітно зросли в перші тижні після перезапуску: 7 кліків за 28 днів до, 318 за 28 днів після і 427 за останні 28 днів (15.11–12.12.2026, Search Console).'
       ),
     ],
     [

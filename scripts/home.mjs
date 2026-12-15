@@ -146,7 +146,7 @@ ${body}
 <h1>${x(H.h1)}</h1>
 <p>${x(H.lead)}</p>
 <div class="btns"><a class="btn sun" href="#check">${x(H.ctaCheck)}</a><a class="btn" href="#praxis">${x(H.ctaCase)}</a></div>
-<a class="proof" href="#praxis"><strong>7 → 318</strong><span>${x(H.proofText)}</span></a>
+<a class="proof" href="#praxis"><strong>7 → 427</strong><span>${x(H.proofText)}</span></a>
 <small>${x(H.region)}</small></div>
 <div class="stage"><svg viewBox="0 0 600 600" aria-hidden="true" fill="none"><circle cx="300" cy="300" r="270" stroke="#d8e1e3" stroke-width="2"/><circle cx="300" cy="300" r="222" stroke="#e3eef0" stroke-width="64"/><circle cx="300" cy="300" r="150" stroke="#f2b08a" stroke-width="2" stroke-dasharray="3 9"/></svg>
 <div class="phone p1"><img fetchpriority="high" src="/assets/home/kernbohr-rechner.webp" width="780" height="1328" alt="${escAttr(H.altCalc[l])}"></div>
@@ -186,7 +186,7 @@ ${H.faq.map(([q, a], i) => `<details${i ? '' : ' open'}><summary>${x(q)}</summar
 <h1>${e(RU.h1)}</h1>
 <p>${e(RU.lead)}</p>
 <div class="btns"><a class="btn sun" href="#check">${e(RU.ctaWrite)}</a><a class="btn" href="#praxis">${e(RU.ctaCase)}</a></div>
-<a class="proof" href="#praxis"><strong>7 → 318</strong><span>${x(H.proofText)}</span></a>
+<a class="proof" href="#praxis"><strong>7 → 427</strong><span>${x(H.proofText)}</span></a>
 <small>${e(RU.region)}</small></div>
 <div class="stage"><div class="phone p1"><img fetchpriority="high" src="/assets/home/kernbohr-rechner.webp" width="780" height="1328" alt="${escAttr(H.altCalc[l])}"></div>
 <div class="phone p2"><img src="/assets/home/kernbohr-kerni.webp" width="780" height="1328" alt="${escAttr(H.altChat[l])}"></div></div></div></section>

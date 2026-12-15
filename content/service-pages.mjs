@@ -6,10 +6,10 @@ const P = (de, en, ru, ua) => ({ p: t(de, en, ru, ua) });
 const H = (de, en, ru, ua) => ({ h2: t(de, en, ru, ua) });
 
 const KERNBOHR_ZAHLEN = t(
-  'Google Search Console, je 28 Tage: 7 Klicks mit der alten WordPress-Seite, 318 Klicks nach dem Relaunch im November 2026.',
-  'Google Search Console, 28 days each: 7 clicks with the old WordPress site, 318 clicks after the relaunch in November 2026.',
-  'Google Search Console, по 28 дней: 7 кликов со старым сайтом на WordPress, 318 кликов после перезапуска в ноябре 2026.',
-  'Google Search Console, по 28 днів: 7 кліків зі старим сайтом на WordPress, 318 кліків після перезапуску в листопаді 2026.'
+  'Google Search Console, je 28 Tage: 7 Klicks mit der alten WordPress-Seite, 318 Klicks in den ersten 28 Tagen nach dem Relaunch im November 2026, 427 Klicks in den letzten 28 Tagen (15.11.–12.12.2026).',
+  'Google Search Console, 28 days each: 7 clicks with the old WordPress site, 318 clicks in the first 28 days after the relaunch in November 2026, 427 clicks in the last 28 days (15 Nov – 12 Dec 2026).',
+  'Google Search Console, по 28 дней: 7 кликов со старым сайтом на WordPress, 318 кликов за первые 28 дней после перезапуска в ноябре 2026, 427 кликов за последние 28 дней (15.11–12.12.2026).',
+  'Google Search Console, по 28 днів: 7 кліків зі старим сайтом на WordPress, 318 кліків за перші 28 днів після перезапуску в листопаді 2026, 427 кліків за останні 28 днів (15.11–12.12.2026).'
 );
 
 export const SERVICE_PAGES = [

@@ -10,7 +10,7 @@ URL: https://zabolotny.de/
 
 ## Gefunden werden – bei Google und in KI-Suchen
 
-Ich baue Websites für Handwerks- und Lokalbetriebe in Dresden und Sachsen, über die Kunden Sie bei Google und in KI-Suchen finden, den Preis vorab einschätzen und direkt anfragen. Beim Dresdner Betrieb Kernbohr-Expert kamen in den 28 Tagen nach dem Relaunch 318 Klicks aus der Google-Suche, in den 28 Tagen davor 7 (Search Console).
+Ich baue Websites für Handwerks- und Lokalbetriebe in Dresden und Sachsen, über die Kunden Sie bei Google und in KI-Suchen finden, den Preis vorab einschätzen und direkt anfragen. Beim Dresdner Betrieb Kernbohr-Expert kamen in den 28 Tagen vor dem Relaunch 7 Klicks aus der Google-Suche, in den letzten 28 Tagen (15.11.–12.12.2026) 427 (Search Console).
 
 ### Was Google und KI-Suchen auf einer Website lesen
 
@@ -32,7 +32,7 @@ Werte aus den strukturierten Daten ([Schema.org](https://schema.org/LocalBusines
 
 ### Kernbohr-Expert Dresden: von der Preisfrage zur Anfrage
 
-Wer eine Kernbohrung braucht, will vor dem Anruf wissen, was sie ungefähr kostet. Um diese Frage herum ist die neue Website gebaut. Google-Suche: 7 Klicks in den 28 Tagen vor dem Relaunch, 318 in den 28 Tagen danach (Search Console).
+Wer eine Kernbohrung braucht, will vor dem Anruf wissen, was sie ungefähr kostet. Um diese Frage herum ist die neue Website gebaut. Google-Suche: 7 Klicks in den 28 Tagen vor dem Relaunch, 318 in den ersten 28 Tagen danach, 427 in den letzten 28 Tagen (15.11.–12.12.2026, Search Console).
 
 Pilotprojekt für ein befreundetes Unternehmen, unentgeltlich umgesetzt. Der Inhaber gibt auf Wunsch telefonisch Auskunft.
 
@@ -252,7 +252,7 @@ SEO sorgt dafür, dass Ihre Seiten in der Google-Suche gefunden werden. GEO (Gen
 
 #### Wie schnell sieht man Ergebnisse in der Google-Suche?
 
-Das hängt von Branche, Wettbewerb und Ausgangslage ab, eine Garantie gibt es nicht. Beim [Pilotprojekt Kernbohr-Expert](https://zabolotny.de/projekte/kernbohr-expert/) stiegen die Klicks aus der Google-Suche in den ersten Wochen nach dem Relaunch deutlich: 7 Klicks in den 28 Tagen davor, 318 in den 28 Tagen danach (Search Console).
+Das hängt von Branche, Wettbewerb und Ausgangslage ab, eine Garantie gibt es nicht. Beim [Pilotprojekt Kernbohr-Expert](https://zabolotny.de/projekte/kernbohr-expert/) stiegen die Klicks aus der Google-Suche in den ersten Wochen nach dem Relaunch deutlich: 7 Klicks in den 28 Tagen davor, 318 in den 28 Tagen danach und 427 in den letzten 28 Tagen (15.11.–12.12.2026, Search Console).
 
 #### Was kostet die Zusammenarbeit?
 
@@ -377,7 +377,7 @@ Lokales SEO sorgt dafür, dass Kunden in Ihrer Region Sie finden, wenn sie nach 
 
 ### Beispiel aus der Praxis
 
-Kernbohr-Expert in Dresden: neue Website mit Seiten zu Leistungen, Durchmessern und Orten, parallel ein gepflegtes Google-Unternehmensprofil. Google Search Console, je 28 Tage: 7 Klicks mit der alten WordPress-Seite, 318 Klicks nach dem Relaunch im November 2026. Für die Suche „kernbohrung dresden“ lag die durchschnittliche Position zuletzt bei 1,6. Details in der [Fallstudie](https://zabolotny.de/projekte/kernbohr-expert/).
+Kernbohr-Expert in Dresden: neue Website mit Seiten zu Leistungen, Durchmessern und Orten, parallel ein gepflegtes Google-Unternehmensprofil. Google Search Console, je 28 Tage: 7 Klicks mit der alten WordPress-Seite, 318 Klicks in den ersten 28 Tagen nach dem Relaunch im November 2026, 427 Klicks in den letzten 28 Tagen (15.11.–12.12.2026). Für die Suche „kernbohrung dresden“ lag die durchschnittliche Position zuletzt bei 1,6. Details in der [Fallstudie](https://zabolotny.de/projekte/kernbohr-expert/).
 
 ### Einstiegspreise
 
@@ -442,7 +442,7 @@ Eine Handwerker-Website muss vor allem drei Dinge leisten: auf dem Handy schnell
 
 ### Beispiel aus der Praxis
 
-Kernbohr-Expert in Dresden hat die alte WordPress-Seite durch eine Astro-Website mit Richtpreis-Rechner, Ratgeber und Chat-Assistent ersetzt. Google Search Console, je 28 Tage: 7 Klicks mit der alten WordPress-Seite, 318 Klicks nach dem Relaunch im November 2026. Die meisten Klicks nach der Startseite brachten Ratgeber-Artikel. [Zur Fallstudie](https://zabolotny.de/projekte/kernbohr-expert/).
+Kernbohr-Expert in Dresden hat die alte WordPress-Seite durch eine Astro-Website mit Richtpreis-Rechner, Ratgeber und Chat-Assistent ersetzt. Google Search Console, je 28 Tage: 7 Klicks mit der alten WordPress-Seite, 318 Klicks in den ersten 28 Tagen nach dem Relaunch im November 2026, 427 Klicks in den letzten 28 Tagen (15.11.–12.12.2026). Die meisten Klicks nach der Startseite brachten Ratgeber-Artikel. [Zur Fallstudie](https://zabolotny.de/projekte/kernbohr-expert/).
 
 ### Einstiegspreise
 
@@ -647,8 +647,12 @@ Vorher lief eine WordPress-Seite, die über Google kaum Besucher brachte. Die ne
 - 05.11.–02.12.2026 (neue Seite)
 - 318
 - 18.702
+- 15.11.–12.12.2026 (letzte 28 Tage)
+- 427
+- 29.481
 - Suchanfrage „kernbohrung dresden“: durchschnittliche Position 1,6 in den letzten 28 Tagen (Search Console, Stand 04.12.2026)
-- Meiste Klicks nach der Startseite: Ratgeber-Artikel, vor allem „Kernbohrung für die Wärmepumpe“ (57 Klicks in 3 Monaten), danach die Seite zu Bohrdurchmessern (36)
+- Ratgeber-Artikel bringen so viel wie die Startseite: „Kernbohrung für die Wärmepumpe“ 90 Klicks in 3 Monaten (Startseite ebenfalls 90), die Seite zu Bohrdurchmessern 60 (Search Console, 13.09.–12.12.2026)
+- Drei Monate (13.09.–12.12.2026): 486 Klicks und 31.022 Impressionen; seit Mitte November jede Woche über 90 Klicks (Search Console)
 - Besucherstatistik ohne Cookies (Umami), 30 Tage bis 04.12.2026: 433 Besucher, 553 Besuche, 87 % aus Deutschland, 90 % der verweisenden Besuche von google.com
 - Das Google-Unternehmensprofil wurde parallel überarbeitet und mit regelmäßigen Beiträgen gepflegt; bei der Suche „kernbohrung“ in Dresden erscheint der Betrieb im Kartenbereich
 
