@@ -4,6 +4,7 @@
 const t = (de, en, ru, ua) => ({ de, en, ru, ua });
 const P = (de, en, ru, ua) => ({ p: t(de, en, ru, ua) });
 const H = (de, en, ru, ua) => ({ h2: t(de, en, ru, ua) });
+const LOCAL_CITIES = ['Dresden', 'Radebeul', 'Coswig', 'Meißen', 'Moritzburg', 'Radeburg', 'Großenhain', 'Riesa', 'Freital', 'Tharandt', 'Wilsdruff', 'Dippoldiswalde', 'Pirna', 'Heidenau', 'Bad Schandau', 'Sebnitz', 'Stolpen', 'Radeberg', 'Ottendorf-Okrilla', 'Bischofswerda', 'Kamenz', 'Bautzen', 'Hoyerswerda', 'Görlitz', 'Zittau', 'Freiberg', 'Chemnitz', 'Leipzig'];
 
 const KERNBOHR_ZAHLEN = t(
   'Google Search Console, je 28 Tage: 7 Klicks mit der alten WordPress-Seite, 318 Klicks in den ersten 28 Tagen nach dem Relaunch im November 2026, 427 Klicks in den letzten 28 Tagen (15.11.–12.12.2026).',
@@ -92,12 +93,13 @@ export const SERVICE_PAGES = [
   {
     slug: 'lokales-seo-dresden',
     serviceType: 'Local SEO',
+    cities: LOCAL_CITIES,
     name: t('Lokales SEO in Dresden', 'Local SEO in Dresden', 'Локальное SEO в Дрездене', 'Локальне SEO в Дрездені'),
     title: t(
-      'Lokales SEO in Dresden: Google-Profil, Ortsseiten, Verzeichnisse',
-      'Local SEO in Dresden: Google profile, location pages, directories',
-      'Локальное SEO в Дрездене: карточка Google, страницы городов, каталоги',
-      'Локальне SEO в Дрездені: картка Google, сторінки міст, каталоги'
+      'Lokales SEO Dresden & Umgebung: Google-Profil, Ortsseiten | ab 249 €',
+      'Local SEO Dresden & surroundings: Google profile, location pages | from €249',
+      'Локальное SEO в Дрездене и окрестностях: профиль Google, страницы городов | от 249 €',
+      'Локальне SEO в Дрездені та околицях: профіль Google, сторінки міст | від 249 €'
     ),
     description: t(
       'Lokales SEO für Betriebe in Dresden und Sachsen: Google-Unternehmensprofil, Seiten zu Leistungen und Orten, einheitliche Firmendaten. Beispiel mit echten Search-Console-Zahlen.',
@@ -123,6 +125,21 @@ export const SERVICE_PAGES = [
           t('<strong>Search Console und Bing Webmaster Tools</strong> einrichten, damit Sie sehen, über welche Suchanfragen Kunden kommen', '<strong>Set up Search Console and Bing Webmaster Tools</strong> so you can see which queries bring customers', '<strong>Подключение Search Console и Bing Webmaster Tools</strong>, чтобы видеть, по каким запросам приходят клиенты', '<strong>Підключення Search Console і Bing Webmaster Tools</strong>, щоб бачити, за якими запитами приходять клієнти'),
         ],
       },
+      H('Für wen', 'Who it is for', 'Для кого', 'Для кого'),
+      {
+        ul: [
+          t('<strong>Handwerksbetriebe</strong> und Dienstleister, die zum Kunden fahren: Elektriker, Sanitär, Maler, Bau, Reinigung, Umzug, Autowerkstatt', '<strong>Trades businesses</strong> and service providers who travel to the customer: electricians, plumbers, painters, construction, cleaning, removals, car repair', '<strong>Мастера и сервисные фирмы</strong>, которые выезжают к клиенту: электрики, сантехники, маляры, стройка, клининг, переезды, автосервис', '<strong>Майстри та сервісні фірми</strong>, що виїжджають до клієнта: електрики, сантехніки, маляри, будівництво, клінінг, переїзди, автосервіс'),
+          t('<strong>Praxen, Studios und Läden</strong> mit fester Adresse: Kosmetik, Friseur, Physiotherapie, Nachhilfe, Gastronomie', '<strong>Practices, studios and shops</strong> with a fixed address: beauty, hairdressing, physiotherapy, tutoring, food', '<strong>Салоны, студии и магазины</strong> с постоянным адресом: косметика, парикмахерская, физиотерапия, репетиторы, общепит', '<strong>Салони, студії та магазини</strong> з постійною адресою: косметика, перукарня, фізіотерапія, репетитори, громадське харчування'),
+          t('<strong>Selbstständige und Privatpersonen</strong> mit einem Nebengewerbe, einer Ferienwohnung oder einem Verein, die in ihrer Stadt gefunden werden wollen', '<strong>Freelancers and private individuals</strong> with a side business, a holiday flat or a club who want to be found in their town', '<strong>Самозанятые и частные лица</strong> с подработкой (Nebengewerbe), квартирой для отдыха или клубом, которых должны находить в их городе', '<strong>Самозайняті та приватні особи</strong> з підробітком (Nebengewerbe), квартирою для відпочинку чи клубом, яких мають знаходити в їхньому місті'),
+        ],
+      },
+      H('Einzugsgebiet', 'Service area', 'Где я работаю', 'Де я працюю'),
+      P(
+        'Die Arbeit läuft überwiegend remote – für Betriebe in ganz Deutschland, Österreich und der Schweiz. Vor-Ort-Termine biete ich in Dresden und Umgebung an, zum Beispiel in ' + LOCAL_CITIES.slice(1).join(', ') + '. Weiter entfernt komme ich nach Absprache auch vor Ort (mit Deutschlandticket oder Auto), wenn es für das Projekt sinnvoll ist; die Reisekosten stehen vorher im Angebot.',
+        'The work is mostly remote – for businesses all over Germany, Austria and Switzerland. I offer on-site meetings in and around Dresden, for example in ' + LOCAL_CITIES.slice(1).join(', ') + '. Further away I can also come on site by arrangement (by train with the Deutschlandticket or by car) when it makes sense for the project; travel costs are in the quote beforehand.',
+        'Работа в основном удалённая — для фирм по всей Германии, в Австрии и Швейцарии. Встречи на месте — в Дрездене и окрестностях, например: ' + LOCAL_CITIES.slice(1).join(', ') + '. Дальше тоже могу приехать по договорённости (на поезде по Deutschlandticket или на машине), если это оправдано для проекта; дорожные расходы заранее указаны в предложении.',
+        'Робота здебільшого віддалена — для фірм по всій Німеччині, в Австрії та Швейцарії. Зустрічі на місці — у Дрездені й околицях, наприклад: ' + LOCAL_CITIES.slice(1).join(', ') + '. Далі теж можу приїхати за домовленістю (потягом за Deutschlandticket або автомобілем), якщо це виправдано для проєкту; дорожні витрати заздалегідь зазначені в пропозиції.'
+      ),
       H('Beispiel aus der Praxis', 'Example from practice', 'Пример из практики', 'Приклад із практики'),
       P(
         'Kernbohr-Expert in Dresden: neue Website mit Seiten zu Leistungen, Durchmessern und Orten, parallel ein gepflegtes Google-Unternehmensprofil. ' + KERNBOHR_ZAHLEN.de + ' Für die Suche „kernbohrung dresden“ lag die durchschnittliche Position zuletzt bei 1,6. Details in der <a href="{{path:kernbohr-expert}}">Fallstudie</a>.',
@@ -153,10 +170,28 @@ export const SERVICE_PAGES = [
       [
         t('Arbeiten Sie auch außerhalb von Dresden?', 'Do you also work outside Dresden?', 'Работаете ли вы за пределами Дрездена?', 'Чи працюєте ви за межами Дрездена?'),
         t(
-          'Ja. Mein Standort ist Dresden; ich arbeite für Betriebe in Sachsen und remote im deutschsprachigen Raum.',
-          'Yes. I am based in Dresden and work for businesses in Saxony and remotely across the German-speaking region.',
-          'Да. Я нахожусь в Дрездене и работаю с компаниями в Саксонии и удалённо во всех немецкоязычных странах.',
-          'Так. Я в Дрездені й працюю з компаніями в Саксонії та віддалено в усіх німецькомовних країнах.'
+          'Ja. Remote arbeite ich für Betriebe in ganz Deutschland, Österreich und der Schweiz. Vor Ort komme ich in Dresden und Umgebung; weiter entfernt nach Absprache, wenn es sich für das Projekt lohnt. Die Reisekosten stehen vorher im Angebot.',
+          'Yes. Remotely I work for businesses all over Germany, Austria and Switzerland. I come on site in and around Dresden; further away by arrangement when it is worth it for the project. Travel costs are in the quote beforehand.',
+          'Да. Удалённо — для фирм по всей Германии, в Австрии и Швейцарии. На место приезжаю в Дрездене и окрестностях, дальше — по договорённости, если это оправдано для проекта. Дорожные расходы заранее указаны в предложении.',
+          'Так. Віддалено — для фірм по всій Німеччині, в Австрії та Швейцарії. На місце приїжджаю в Дрездені й околицях, далі — за домовленістю, якщо це виправдано для проєкту. Дорожні витрати заздалегідь зазначені в пропозиції.'
+        ),
+      ],
+      [
+        t('Machen Sie lokales SEO auch für Privatpersonen?', 'Do you also do local SEO for private individuals?', 'Делаете ли вы локальное SEO для частных лиц?', 'Чи робите ви локальне SEO для приватних осіб?'),
+        t(
+          'Ja, zum Beispiel für ein Nebengewerbe, eine Ferienwohnung, einen Verein oder Nachhilfe. Oft reichen ein gepflegtes Google-Profil und eine einfache Seite; das klärt der kostenlose Kurz-Check.',
+          'Yes, for example for a side business, a holiday flat, a club or tutoring. Often a well-kept Google profile and a simple page are enough; the free quick check clarifies that.',
+          'Да, например для подработки, квартиры для отдыха, клуба или репетиторства. Часто хватает ухоженного профиля в Google и простой страницы; это покажет бесплатная экспресс-проверка.',
+          'Так, наприклад для підробітку, квартири для відпочинку, клубу чи репетиторства. Часто вистачає доглянутого профілю в Google і простої сторінки; це покаже безкоштовна експрес-перевірка.'
+        ),
+      ],
+      [
+        t('Was kostet lokales SEO?', 'How much does local SEO cost?', 'Сколько стоит локальное SEO?', 'Скільки коштує локальне SEO?'),
+        t(
+          'Kurz-Check kostenlos, GEO- und SEO-Check mit schriftlichem Maßnahmenplan ab 249 €, laufende Betreuung ab 149 € im Monat, monatlich kündbar. Den genauen Preis nennt das schriftliche Angebot vor Arbeitsbeginn.',
+          'Quick check free, GEO and SEO check with a written action plan from €249, ongoing support from €149 a month, cancel monthly. The exact price is in the written quote before work starts.',
+          'Экспресс-проверка бесплатно, GEO- и SEO-проверка с письменным планом от 249 €, постоянная поддержка от 149 € в месяц с отменой в любой месяц. Точную цену называет письменное предложение до начала работы.',
+          'Експрес-перевірка безкоштовно, GEO- та SEO-перевірка з письмовим планом від 249 €, постійна підтримка від 149 € на місяць зі скасуванням будь-якого місяця. Точну ціну називає письмова пропозиція до початку роботи.'
         ),
       ],
     ],
@@ -430,10 +465,10 @@ export const SERVICE_PAGES = [
       [
         t('Arbeiten Sie nur in Dresden?', 'Do you only work in Dresden?', 'Вы работаете только в Дрездене?', 'Ви працюєте лише в Дрездені?'),
         t(
-          'Online für Betriebe in ganz Deutschland. Termine vor Ort sind in Dresden und Umgebung nach Absprache möglich.',
-          'Online for businesses all over Germany. Meetings on site are possible in and around Dresden by arrangement.',
-          'Онлайн — для фирм по всей Германии. Встреча на месте — в Дрездене и окрестностях, по договорённости.',
-          'Онлайн — для фірм по всій Німеччині. Зустріч на місці — у Дрездені й околицях, за домовленістю.'
+          'Online für Betriebe in ganz Deutschland, Österreich und der Schweiz. Vor Ort in Dresden und Umgebung; weiter entfernt nach Absprache, wenn es sich für das Projekt lohnt (Reisekosten vorher im Angebot).',
+          'Online for businesses all over Germany, Austria and Switzerland. On site in and around Dresden; further away by arrangement when it is worth it for the project (travel costs in the quote beforehand).',
+          'Онлайн — для фирм по всей Германии, в Австрии и Швейцарии. На место приезжаю в Дрездене и окрестностях, дальше — по договорённости, если проект того стоит (дорожные расходы заранее в предложении).',
+          'Онлайн — для фірм по всій Німеччині, в Австрії та Швейцарії. На місце приїжджаю в Дрездені й околицях, далі — за домовленістю, якщо проєкт того вартий (дорожні витрати заздалегідь у пропозиції).'
         ),
       ],
       [
