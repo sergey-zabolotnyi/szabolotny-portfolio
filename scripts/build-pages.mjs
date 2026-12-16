@@ -607,7 +607,7 @@ function servicePage(sp, lang) {
     '@context': 'https://schema.org', '@type': 'Service', '@id': SITE + path + '#service',
     name, serviceType: sp.serviceType, description: plain(sp.lead), url: SITE + path, inLanguage: L.ld,
     provider: { '@type': 'ProfessionalService', '@id': SITE + '/#service', name: L.name, url: SITE + '/' },
-    areaServed: [{ '@type': 'City', name: 'Dresden' }, { '@type': 'State', name: 'Sachsen' }, { '@type': 'Country', name: 'Deutschland' }],
+    areaServed: [...(sp.cities || ['Dresden']).map((c) => ({ '@type': 'City', name: c })), { '@type': 'State', name: 'Sachsen' }, { '@type': 'Country', name: 'Deutschland' }, { '@type': 'Country', name: 'Österreich' }, { '@type': 'Country', name: 'Schweiz' }],
     offers: offersLd(rows, lang),
   };
   const faqLd = {
