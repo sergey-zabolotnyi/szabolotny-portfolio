@@ -50,6 +50,13 @@ Sie stehen auf der Baustelle, der Kunde ruft den nächsten Betrieb an.
 
 Anfragen, Angebote und Rückfragen kosten jeden Abend Zeit.
 
+- 4 %der Handwerksbetriebe nutzten im Sommer 2025 KI
+- 57 %der Unternehmen ab 20 Beschäftigten nutzen KI (Sept. 2026)
+- 66 %nennen Datenschutz als Hürde
+- 56 %nennen rechtliche Unsicherheit
+
+Quelle: Bitkom
+
 Laut einer [Bitkom-Umfrage unter 504 Handwerksbetrieben](https://www.bitkom.org/Presse/Presseinformation/Handwerk-Azubis-Betriebe-Digitalisierung) nutzten im Sommer 2025 nur 4 % Künstliche Intelligenz, 9 % planten es. Bei Unternehmen ab 20 Beschäftigten sind es laut [Bitkom (September 2026)](https://www.bitkom.org/Presse/Presseinformation/Erstmals-nutzt-Mehrheit-Unternehmen-KI) bereits 57 %; die größten Hürden sind Datenschutz (66 %) und rechtliche Unsicherheit (56 %). Deshalb richte ich nur ein, was im Alltag hilft, und achte von Anfang an auf DSGVO und die Kennzeichnungspflicht für KI-Chats nach Art. 50 der KI-Verordnung.
 
 ### Was ich für Ihren Betrieb tun kann

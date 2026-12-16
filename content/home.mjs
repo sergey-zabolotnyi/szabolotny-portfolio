@@ -74,6 +74,14 @@ export const HOME = {
     'Laut einer <a href="https://www.bitkom.org/Presse/Presseinformation/Handwerk-Azubis-Betriebe-Digitalisierung" target="_blank" rel="noopener">Bitkom-Umfrage unter 504 Handwerksbetrieben</a> nutzten im Sommer 2025 nur 4 % Künstliche Intelligenz, 9 % planten es. Bei Unternehmen ab 20 Beschäftigten sind es laut <a href="https://www.bitkom.org/Presse/Presseinformation/Erstmals-nutzt-Mehrheit-Unternehmen-KI" target="_blank" rel="noopener">Bitkom (September 2026)</a> bereits 57 %; die größten Hürden sind Datenschutz (66 %) und rechtliche Unsicherheit (56 %). Deshalb richte ich nur ein, was im Alltag hilft, und achte von Anfang an auf DSGVO und die Kennzeichnungspflicht für KI-Chats nach Art. 50 der KI-Verordnung.',
     'According to a <a href="https://www.bitkom.org/Presse/Presseinformation/Handwerk-Azubis-Betriebe-Digitalisierung" target="_blank" rel="noopener">Bitkom survey of 504 trades businesses</a>, only 4% used artificial intelligence in summer 2025 and 9% were planning to. Among companies with 20 or more employees, <a href="https://www.bitkom.org/Presse/Presseinformation/Erstmals-nutzt-Mehrheit-Unternehmen-KI" target="_blank" rel="noopener">Bitkom (September 2026)</a> reports 57%; the biggest hurdles are data protection (66%) and legal uncertainty (56%). That is why I only set up what helps in everyday work and take care of GDPR and the labelling duty for AI chats under Art. 50 of the EU AI Act from the start.',
     '', ''),
+  // Visual summary of lossFacts (same Bitkom figures, sources linked in lossFacts below)
+  lossStats: [
+    ['4 %', t('der Handwerksbetriebe nutzten im Sommer 2025 KI', 'of trades businesses used AI in summer 2025', '', '')],
+    ['57 %', t('der Unternehmen ab 20 Beschäftigten nutzen KI (Sept. 2026)', 'of companies with 20+ employees use AI (Sept 2026)', '', '')],
+    ['66 %', t('nennen Datenschutz als Hürde', 'name data protection as a hurdle', '', '')],
+    ['56 %', t('nennen rechtliche Unsicherheit', 'name legal uncertainty', '', '')],
+  ],
+  lossStatsSrc: t('Quelle: Bitkom', 'Source: Bitkom', '', ''),
   servicesH: t('Was ich für Ihren Betrieb tun kann', 'What I can do for your business', 'Чем я могу помочь вашему бизнесу', 'Чим я можу допомогти вашому бізнесу'),
   servicesLead: t('Drei Bausteine, einzeln oder zusammen. Den Umfang halten wir vorher schriftlich fest.', 'Three building blocks, separately or together. We put the scope in writing first.', 'Три направления, по отдельности или вместе. Объём заранее фиксируем письменно.', 'Три напрями, окремо чи разом. Обсяг заздалегідь фіксуємо письмово.'),
   services: [
