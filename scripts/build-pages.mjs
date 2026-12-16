@@ -593,7 +593,7 @@ function servicesPage(lang) {
 ${S.packages.filter((p) => !p.group).map((p, n) => {
   const vis = SVC_VIS[n];
   const img = `<img src="/assets/home/${vis[0]}.webp" width="${vis[1]}" height="${vis[2]}" loading="${n ? 'lazy' : 'eager'}" decoding="async" alt="${escAttr(tr(vis[4], lang))}">`;
-  return `<article class="svc-panel"><div class="sp-vis sp-${vis[3]}">${vis[3] === 'phone' ? `<div class="phone">${img}</div>` : img}</div><div class="sp-body"><span class="sp-n">0${n + 1}</span><h3>${icon(['search', 'chat', 'site'][n])}<span>${esc(tr(p.title, lang))}</span></h3><p>${x(p.text)}</p><p class="sp-proof">${icon('check')}<span>${x(p.proof)}</span></p><p class="sp-links">${(p.more || []).map((m) => `<a href="${servicePagePath(m, lang)}">${esc(tr(SERVICE_PAGES.find((o) => o.slug === m).name, lang))} →</a>`).join('')}</p></div></article>`;
+  return `<article class="svc-panel"><div class="sp-vis sp-${vis[3]}">${vis[3] === 'phone' ? `<div class="phone">${img}</div>` : img}</div><div class="sp-body"><h3>${icon(['search', 'chat', 'site'][n])}<span>${esc(tr(p.title, lang))}</span></h3><p>${x(p.text)}</p><p class="sp-proof">${icon('check')}<span>${x(p.proof)}</span></p><p class="sp-links">${(p.more || []).map((m) => `<a href="${servicePagePath(m, lang)}">${esc(tr(SERVICE_PAGES.find((o) => o.slug === m).name, lang))} →</a>`).join('')}</p></div></article>`;
 }).join('\n')}
 </div>
 <h2>${tr(S.pricesH, lang)}</h2>
