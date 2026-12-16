@@ -54,6 +54,8 @@ ${altList(paths).map((a) => `<link rel="alternate" hreflang="${a.hreflang}" href
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
+<link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt">
+<link rel="preload" as="image" href="/assets/home/kernbohr-rechner.webp" fetchpriority="high">
 <meta property="og:type" content="website">
 <meta property="og:url" content="${SITE + path}">
 <meta property="og:title" content="${escAttr(title)}">
@@ -83,7 +85,7 @@ ${langDropdown(l, paths, LANGS, (o) => LANG[o].hreflang)}
 ${body}
 </main>
 <a class="mcta btn sun" href="${home}#check">${x(H.ctaCheck)}</a>
-<footer><div class="w"><a href="${aboutPath(l)}">${x(H.nav.about)}</a><a href="${contactPath(l)}">${x(H.nav.contact)}</a><a href="/impressum.html">Impressum</a><a href="/datenschutz.html">Datenschutz</a>${l === 'ru' || l === 'ua' ? `<a href="${CHANNELS.tg}" target="_blank" rel="noopener">Telegram</a><a href="${CHANNELS.yt}" target="_blank" rel="noopener">YouTube</a>` : ''}<span>© 2026 ${esc(LANG[l].name)}, Dresden</span></div></footer>
+<footer><div class="w"><a href="${aboutPath(l)}">${x(H.nav.about)}</a><a href="${contactPath(l)}">${x(H.nav.contact)}</a><a href="/impressum.html">Impressum</a><a href="/datenschutz.html">Datenschutz</a><a href="https://linkedin.com/in/szabolotnyi" target="_blank" rel="noopener me">LinkedIn</a><a href="https://github.com/sergey-zabolotnyi" target="_blank" rel="noopener me">GitHub</a><a href="${CHANNELS.yt}" target="_blank" rel="noopener me">YouTube</a>${l === 'ru' || l === 'ua' ? `<a href="${CHANNELS.tg}" target="_blank" rel="noopener me">Telegram</a>` : ''}<span>© 2026 ${esc(LANG[l].name)}, Dresden</span></div></footer>
 </body>
 </html>
 `;
