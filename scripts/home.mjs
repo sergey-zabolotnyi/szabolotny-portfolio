@@ -159,7 +159,8 @@ ${xray}
 <ol class="path">${H.steps.map(([h, p]) => `<li><h3>${x(h)}</h3><p>${x(p)}</p></li>`).join('\n')}</ol>${photos}
 <div class="foot"><a class="btn sun" href="https://kernbohr-expert.de/" target="_blank" rel="noopener">${x(H.live)}</a><a href="${casePath('kernbohr-expert', l)}">${x(H.full)}</a><p>${x(H.pilot)}</p></div></div></section>
 <section class="white" id="verluste"><div class="w"><h2>${x(H.lossH)}</h2>
-<div class="who-cards">${H.loss.map(([i, hh, pp]) => `<article><h3>${icon(i)}${x(hh)}</h3><p>${x(pp)}</p></article>`).join('')}</div>
+<div class="who-cards loss-cards">${H.loss.map(([i, hh, pp]) => `<article><h3>${icon(i)}${x(hh)}</h3><p>${x(pp)}</p></article>`).join('')}</div>
+<div class="stats"><ul>${H.lossStats.map(([v, lab]) => `<li><strong>${esc(v)}</strong><span>${x(lab)}</span></li>`).join('')}</ul><p>${x(H.lossStatsSrc)}</p></div>
 <p class="lead facts">${H.lossFacts[l]}</p></div></section>
 <section id="leistungen"><div class="w"><h2>${x(H.servicesH)}</h2><p class="lead">${x(H.servicesLead)}</p>
 ${services}</div></section>
