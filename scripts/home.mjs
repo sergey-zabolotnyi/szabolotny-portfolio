@@ -180,7 +180,7 @@ ${H.faq.map(([q, a], i) => `<details${i ? '' : ' open'}><summary>${x(q)}</summar
     if (NATIVE[l]) {
       const RU = NATIVE[l];
       graph[2].description = RU.description;
-      graph[2].hasOfferCatalog = { '@type': 'OfferCatalog', name: RU.formatsH, itemListElement: RU.formats.map(([, n, , d]) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name: n, description: d, provider: { '@id': `${SITE}/#service` } } })) };
+      graph[2].hasOfferCatalog = { '@type': 'OfferCatalog', name: RU.formatsH, itemListElement: RU.formats.map(([, n, , d, note]) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name: n, description: note ? `${d} ${note}` : d, provider: { '@id': `${SITE}/#service` } } })) };
       graph[graph.length - 1] = howTo(RU.processH, RU.process.map(([hh, pp]) => `<strong>${hh}</strong> ${pp}`), `${url}#process`, LANG[l].ld);
       const e = esc;
       const li = (a) => a.map((i) => `<li>${icon('check')}${e(i)}</li>`).join('');
@@ -192,21 +192,22 @@ ${H.faq.map(([q, a], i) => `<details${i ? '' : ' open'}><summary>${x(q)}</summar
 <small>${e(RU.region)}</small></div>
 <div class="stage"><div class="phone p1"><img fetchpriority="high" src="/assets/home/kernbohr-rechner.webp" width="780" height="1328" alt="${escAttr(H.altCalc[l])}"></div>
 <div class="phone p2"><img src="/assets/home/kernbohr-kerni.webp" width="780" height="1328" alt="${escAttr(H.altChat[l])}"></div></div></div></section>
-<section class="white" id="komu"><div class="w"><h2>${e(RU.audienceH)}</h2>
-<div class="ru-grid">${RU.audience.map(([i, h, p]) => `<article><h3>${icon(i)}${e(h)}</h3><p>${e(p)}</p></article>`).join('')}</div></div></section>
-<section id="leistungen"><div class="w"><h2>${e(RU.formatsH)}</h2><p class="lead">${e(RU.formatsLead)}</p>
-<div class="ru-grid ru-fmt">${RU.formats.map(([i, h, price, p, items]) => `<article><h3>${icon(i)}${e(h)}</h3><p class="price">${e(price)}</p><p>${e(p)}</p><ul>${li(items)}</ul></article>`).join('')}</div>
-<p class="more"><a href="${SERVICES.slugs[l]}">${x(H.nav.services)}: ${e(RU.moreServices)}</a></p>
-<p class="more"><a href="${SERVICES.slugs[l]}russischsprachige-betriebe/">${l === 'ua' ? 'Сайт і просування в Google для україномовного бізнесу в Німеччині →' : 'Сайт и продвижение в Google для русскоязычного бизнеса в Германии →'}</a></p></div></section>
-<section class="case" id="praxis"><div class="w"><h2>${e(RU.caseH)}</h2>
-<div class="ru-case"><div><h3>${e(RU.caseTask)}</h3><p>${e(RU.caseTaskText)}</p></div>
-<div><h3>${e(RU.caseDone)}</h3><ul>${H.steps.map(([, p]) => `<li>${x(p)}</li>`).join('')}</ul></div>
-<div><h3>${e(RU.caseEffect)}</h3><p>${e(RU.caseEffectText)}</p></div></div>${photos}
+<section class="white ru-aud" id="komu"><div class="w aud-wrap"><div class="aud-head"><h2>${e(RU.audienceH)}</h2><p class="lead">${e(RU.audienceLead)}</p></div>
+<ol class="aud-list">${RU.audience.map(([i, h, ex, pain, f], n) => `<li><span class="aud-n" aria-hidden="true">${String(n + 1).padStart(2, '0')}</span><div class="aud-body"><p class="aud-ex">${icon(i)}<span>${e(ex)}</span></p><h3>${e(h)}</h3><p class="aud-pain">${e(pain)}</p></div><a class="aud-fmt" href="#fmt-${f + 1}"><small>${e(RU.fmtWord)}</small>${e(RU.formats[f][1])}<span aria-hidden="true">→</span></a></li>`).join('')}</ol></div></section>
+<section class="ru-offers-sec" id="leistungen"><div class="w"><div class="off-head"><div><h2>${e(RU.formatsH)}</h2><p class="lead">${e(RU.formatsLead)}</p></div><p class="pledge">${icon('check')}<span>${e(RU.formatsPledge)}</span></p></div>
+<div class="offers">${RU.formats.map(([i, h, [from, amount, what], p, note, items], n) => `<article class="offer${n ? '' : ' feat'}" id="fmt-${n + 1}"><div class="o-price"><span class="o-from">${e(from)}</span><strong>${e(amount)}</strong><span class="o-what">${e(what)}</span></div><div class="o-main"><h3>${icon(i)}<span>${e(h)}</span></h3><p>${e(p)}</p>${note ? `<p class="o-note">${e(note)}</p>` : ''}</div><ul class="o-list">${li(items)}</ul></article>`).join('')}</div>
+<div class="off-more"><a href="${SERVICES.slugs[l]}">${x(H.nav.services)}: ${e(RU.moreServices)} →</a><a href="${SERVICES.slugs[l]}russischsprachige-betriebe/">${l === 'ua' ? 'Сайт і просування в Google для україномовного бізнесу в Німеччині →' : 'Сайт и продвижение в Google для русскоязычного бизнеса в Германии →'}</a></div></div></section>
+<section class="case ru-case-sec" id="praxis"><div class="w"><p class="kicker">${e(RU.caseKicker)}</p><h2>${e(RU.caseH)}</h2>
+<div class="cs-top"><figure class="metric"><div class="m-row"><div class="m-cell"><strong>${e(RU.caseMetric.before)}</strong><span>${e(RU.caseMetric.beforeL)}</span></div><span class="m-arrow" aria-hidden="true">→</span><div class="m-cell m-after"><strong>${e(RU.caseMetric.after)}</strong><span>${e(RU.caseMetric.afterL)}</span></div></div><figcaption>${e(RU.caseMetric.src)}</figcaption></figure>
+<div class="cs-story"><h3>${e(RU.caseTask)}</h3><p>${e(RU.caseTaskText)}</p><h3>${e(RU.caseEffect)}</h3><p>${e(RU.caseEffectText)}</p></div></div>
+<h3 class="cs-doneh">${e(RU.caseDone)}</h3>
+<ol class="caps">${H.steps.map(([hh, p], n) => `<li>${icon(['search', 'calc', 'chat', 'bolt'][n] || 'check')}<h4>${x(hh)}</h4><p>${x(p)}</p></li>`).join('')}</ol>${photos}
 <div class="foot"><a class="btn sun" href="https://kernbohr-expert.de/" target="_blank" rel="noopener">${x(H.live)}</a><a href="${casePath('kernbohr-expert', l)}">${x(H.full)}</a><p>${x(H.pilot)}</p></div>
 <p class="ru-other">${e(RU.caseOther)}</p></div></section>
 ${xray}
-<section id="process"><div class="w"><h2>${e(RU.processH)}</h2>
-<ol class="ru-steps">${RU.process.map(([h, p]) => `<li><h3>${e(h)}</h3><p>${e(p)}</p></li>`).join('')}</ol><p class="more">${e(RU.processNote)}</p></div></section>
+<section class="ru-proc" id="process"><div class="w"><h2>${e(RU.processH)}</h2>
+<ol class="tl">${RU.process.map(([h, p, tag]) => `<li><span class="tl-n" aria-hidden="true"></span><h3>${e(h)}</h3><p>${e(p)}</p><span class="tl-tag">${e(tag)}</span></li>`).join('')}</ol>
+<aside class="why"><h3>${e(RU.processNoteH)}</h3><p>${e(RU.processNote)}</p></aside></div></section>
 <section class="white" id="fit"><div class="w"><h2>${e(RU.fitH)}</h2><div class="two ru-fit">
 <div><h3>${e(RU.fitYesH)}</h3><ul>${li(RU.fitYes)}</ul></div>
 <div class="no"><h3>${e(RU.fitNoH)}</h3><ul>${RU.fitNo.map((i) => `<li>${e(i)}</li>`).join('')}</ul></div></div></div></section>
