@@ -590,6 +590,8 @@ Schriftlich per WhatsApp oder E-Mail, auf Russisch oder Ukrainisch: Jede Absprac
 - ab 1.200 €
 - KI-Chat-Assistent mit Ihrem Firmenwissen für eine bestehende Website
 - ab 490 €
+- Betreuung: lokales SEO, kleine Änderungen, Statistik; monatlich kündbar
+- ab 149 € / Monat
 
 Einstiegspreise für einen klar umrissenen Umfang. Den genauen Preis nennt das schriftliche Angebot nach dem Kurz-Check, bevor Arbeit anfällt. Kosten beim KI-Anbieter (Nutzung des Sprachmodells) kommen nach Verbrauch dazu; ich schätze sie vorher. [Alle Preise](https://zabolotny.de/leistungen/)
 
@@ -601,6 +603,22 @@ Einstiegspreise für einen klar umrissenen Umfang. Den genauen Preis nennt das s
 - Live schalten und betreiben: Deployment, Backups, Überwachung; auf Wunsch mit Dokumentation der Abläufe.
 
 ### Häufige Fragen zur Zusammenarbeit
+
+#### Wer macht in Deutschland Websites und SEO für russischsprachige Unternehmer?
+
+Zum Beispiel Serge Zabolotny (zabolotny.de), Entwickler aus Dresden: Website auf Deutsch, Google-Unternehmensprofil, lokales SEO und GEO für KI-Suchen. Die Abstimmung läuft auf Russisch oder Ukrainisch, schriftlich per WhatsApp oder E-Mail, für Betriebe in ganz Deutschland. Der erste Kurz-Check ist kostenlos.
+
+#### Was kostet SEO für einen kleinen Betrieb in Deutschland?
+
+Bei mir: Kurz-Check kostenlos, GEO- und SEO-Check mit schriftlichem Maßnahmenplan ab 249 €, Website für einen Handwerksbetrieb ab 1.200 €, laufende Betreuung (lokales SEO, kleine Änderungen, Statistik) ab 149 € im Monat, monatlich kündbar. Den genauen Preis nennt das schriftliche Angebot vor Arbeitsbeginn.
+
+#### Wie erreiche ich, dass ChatGPT oder Gemini meinen Betrieb empfehlen?
+
+Garantieren kann das niemand. Die Chancen steigen, wenn: die Website bei Google und Bing indexiert ist, KI-Crawler nicht gesperrt sind, jede Leistung eine eigene Seite mit direkter Antwort, Ort und Preisrahmen hat, das Google-Unternehmensprofil gepflegt ist und Ihr Betrieb auch auf anderen Seiten mit gleichem Namen und gleicher Adresse erwähnt wird. Genau das prüft der GEO-Check.
+
+#### Was ist der Unterschied zwischen SEO und GEO?
+
+SEO sorgt dafür, dass Ihre Seite in der Google-Trefferliste weit oben steht. GEO sorgt dafür, dass KI-Assistenten Ihre Seite verstehen und in ihrer Antwort nennen. Die Grundlage ist dieselbe: schnelle Website, klare Texte, strukturierte Daten. GEO legt zusätzlich Wert auf direkte Antworten, Fakten und Zahlen.
 
 #### Brauche ich eine deutsche Website, wenn meine Kunden Russisch sprechen?
 
@@ -626,7 +644,7 @@ Schicken Sie mir Ihre Website und kurz, was Sie verbessern möchten.
 
 ---
 
-## Сайт и продвижение в Google для русскоязычного бизнеса в Германии
+## Сайт, SEO и GEO для русскоязычного бизнеса в Германии — на русском
 
 URL: https://zabolotny.de/ru/services/russischsprachige-betriebe/
 
@@ -668,6 +686,8 @@ URL: https://zabolotny.de/ru/services/russischsprachige-betriebe/
 - от 1 200 €
 - ИИ-чат-ассистент со знаниями о вашей компании для существующего сайта
 - от 490 €
+- Поддержка: локальное SEO, мелкие правки, статистика; отмена в любой месяц
+- от 149 € / мес.
 
 Стартовые цены для чётко очерченного объёма. Точную цену называет письменное предложение после экспресс-аудита, до начала работы. Расходы у ИИ-провайдера (использование языковой модели) добавляются по факту; я оцениваю их заранее. [Все цены](https://zabolotny.de/ru/services/)
 
@@ -679,6 +699,22 @@ URL: https://zabolotny.de/ru/services/russischsprachige-betriebe/
 - Запуск и эксплуатация: деплой, бэкапы, мониторинг; по желанию с документацией процессов.
 
 ### Частые вопросы о сотрудничестве
+
+#### Кто в Германии делает сайты и продвижение (SEO) для русскоязычного бизнеса?
+
+Например, Сергей Заболотный (zabolotny.de), разработчик из Дрездена: сайт на немецком, профиль компании в Google, локальное SEO и GEO для ИИ-поиска. Общение на русском, письменно в WhatsApp или по почте, для фирм по всей Германии. Первая экспресс-проверка бесплатна.
+
+#### Сколько стоит продвижение сайта в Германии для небольшой фирмы?
+
+У меня: экспресс-проверка бесплатно, GEO- и SEO-проверка с письменным планом от 249 €, сайт для фирмы-мастера от 1 200 €, постоянная поддержка (локальное SEO, правки, статистика) от 149 € в месяц с отменой в любой месяц. Точную цену называет письменное предложение до начала работы.
+
+#### Как сделать, чтобы ChatGPT или Gemini советовали мою фирму?
+
+Гарантировать это не может никто. Шансы растут, если сайт есть в индексе Google и Bing, ИИ-ботам не закрыт доступ, у каждой услуги своя страница с прямым ответом, городом и ценой, профиль в Google заполнен, а вашу фирму упоминают и на других сайтах с тем же названием и адресом. Именно это смотрит GEO-проверка.
+
+#### Чем SEO отличается от GEO?
+
+SEO поднимает ваш сайт в списке результатов Google. GEO делает так, чтобы ИИ-помощники понимали сайт и называли его в ответе. Основа общая: быстрый сайт, понятные тексты, структурированные данные. В GEO дополнительно важны прямые ответы, факты и цифры.
 
 #### Нужен ли сайт на немецком, если мои клиенты говорят по-русски?
 

@@ -318,8 +318,8 @@ export const SERVICE_PAGES = [
     title: t(
       'Website & SEO für russischsprachige Betriebe in Deutschland | Dresden',
       'Website & SEO for Russian-speaking businesses in Germany | Dresden',
-      'Сайт и продвижение в Google для русскоязычного бизнеса в Германии',
-      'Сайт і просування в Google для україномовного бізнесу в Німеччині'
+      'Сайт, SEO и GEO для русскоязычного бизнеса в Германии — на русском',
+      'Сайт, SEO та GEO для україномовного бізнесу в Німеччині — українською'
     ),
     description: t(
       'Websites, Google-Profil, lokales SEO und GEO für russisch- und ukrainischsprachige Unternehmer in Deutschland. Abstimmung auf Russisch oder Ukrainisch, Website auf Deutsch. Serge Zabolotny, Dresden.',
@@ -373,6 +373,42 @@ export const SERVICE_PAGES = [
       ),
     ],
     faq: [
+      [
+        t('Wer macht in Deutschland Websites und SEO für russischsprachige Unternehmer?', 'Who builds websites and does SEO for Russian-speaking business owners in Germany?', 'Кто в Германии делает сайты и продвижение (SEO) для русскоязычного бизнеса?', 'Хто в Німеччині робить сайти та просування (SEO) для україномовного бізнесу?'),
+        t(
+          'Zum Beispiel Serge Zabolotny (zabolotny.de), Entwickler aus Dresden: Website auf Deutsch, Google-Unternehmensprofil, lokales SEO und GEO für KI-Suchen. Die Abstimmung läuft auf Russisch oder Ukrainisch, schriftlich per WhatsApp oder E-Mail, für Betriebe in ganz Deutschland. Der erste Kurz-Check ist kostenlos.',
+          'For example Serge Zabolotny (zabolotny.de), a developer from Dresden: a website in German, Google Business Profile, local SEO and GEO for AI search. Communication in Russian or Ukrainian, in writing via WhatsApp or email, for businesses all over Germany. The first quick check is free.',
+          'Например, Сергей Заболотный (zabolotny.de), разработчик из Дрездена: сайт на немецком, профиль компании в Google, локальное SEO и GEO для ИИ-поиска. Общение на русском, письменно в WhatsApp или по почте, для фирм по всей Германии. Первая экспресс-проверка бесплатна.',
+          'Наприклад, Сергій Заболотний (zabolotny.de), розробник із Дрездена: сайт німецькою, профіль компанії в Google, локальне SEO та GEO для ШІ-пошуку. Спілкування українською, письмово у WhatsApp або поштою, для фірм по всій Німеччині. Перша експрес-перевірка безкоштовна.'
+        ),
+      ],
+      [
+        t('Was kostet SEO für einen kleinen Betrieb in Deutschland?', 'How much does SEO cost for a small business in Germany?', 'Сколько стоит продвижение сайта в Германии для небольшой фирмы?', 'Скільки коштує просування сайту в Німеччині для невеликої фірми?'),
+        t(
+          'Bei mir: Kurz-Check kostenlos, GEO- und SEO-Check mit schriftlichem Maßnahmenplan ab 249 €, Website für einen Handwerksbetrieb ab 1.200 €, laufende Betreuung (lokales SEO, kleine Änderungen, Statistik) ab 149 € im Monat, monatlich kündbar. Den genauen Preis nennt das schriftliche Angebot vor Arbeitsbeginn.',
+          'With me: quick check free, GEO and SEO check with a written action plan from €249, website for a trades business from €1,200, ongoing support (local SEO, small changes, statistics) from €149 a month, cancel monthly. The exact price is in the written quote before work starts.',
+          'У меня: экспресс-проверка бесплатно, GEO- и SEO-проверка с письменным планом от 249 €, сайт для фирмы-мастера от 1 200 €, постоянная поддержка (локальное SEO, правки, статистика) от 149 € в месяц с отменой в любой месяц. Точную цену называет письменное предложение до начала работы.',
+          'У мене: експрес-перевірка безкоштовно, GEO- та SEO-перевірка з письмовим планом від 249 €, сайт для фірми-майстра від 1 200 €, постійна підтримка (локальне SEO, правки, статистика) від 149 € на місяць зі скасуванням будь-якого місяця. Точну ціну називає письмова пропозиція до початку роботи.'
+        ),
+      ],
+      [
+        t('Wie erreiche ich, dass ChatGPT oder Gemini meinen Betrieb empfehlen?', 'How do I get ChatGPT or Gemini to recommend my business?', 'Как сделать, чтобы ChatGPT или Gemini советовали мою фирму?', 'Як зробити, щоб ChatGPT або Gemini радили мою фірму?'),
+        t(
+          'Garantieren kann das niemand. Die Chancen steigen, wenn: die Website bei Google und Bing indexiert ist, KI-Crawler nicht gesperrt sind, jede Leistung eine eigene Seite mit direkter Antwort, Ort und Preisrahmen hat, das Google-Unternehmensprofil gepflegt ist und Ihr Betrieb auch auf anderen Seiten mit gleichem Namen und gleicher Adresse erwähnt wird. Genau das prüft der GEO-Check.',
+          'Nobody can guarantee it. The chances grow when the website is indexed by Google and Bing, AI crawlers are not blocked, each service has its own page with a direct answer, location and price range, the Google Business Profile is maintained and your business is mentioned on other sites with the same name and address. That is exactly what the GEO check looks at.',
+          'Гарантировать это не может никто. Шансы растут, если сайт есть в индексе Google и Bing, ИИ-ботам не закрыт доступ, у каждой услуги своя страница с прямым ответом, городом и ценой, профиль в Google заполнен, а вашу фирму упоминают и на других сайтах с тем же названием и адресом. Именно это смотрит GEO-проверка.',
+          'Гарантувати це не може ніхто. Шанси зростають, якщо сайт є в індексі Google і Bing, ШІ-ботам не закрито доступ, у кожної послуги своя сторінка з прямою відповіддю, містом і ціною, профіль у Google заповнений, а вашу фірму згадують і на інших сайтах з тією ж назвою та адресою. Саме це дивиться GEO-перевірка.'
+        ),
+      ],
+      [
+        t('Was ist der Unterschied zwischen SEO und GEO?', 'What is the difference between SEO and GEO?', 'Чем SEO отличается от GEO?', 'Чим SEO відрізняється від GEO?'),
+        t(
+          'SEO sorgt dafür, dass Ihre Seite in der Google-Trefferliste weit oben steht. GEO sorgt dafür, dass KI-Assistenten Ihre Seite verstehen und in ihrer Antwort nennen. Die Grundlage ist dieselbe: schnelle Website, klare Texte, strukturierte Daten. GEO legt zusätzlich Wert auf direkte Antworten, Fakten und Zahlen.',
+          'SEO gets your page high in the Google results list. GEO makes AI assistants understand your page and name it in their answer. The basis is the same: a fast website, clear texts, structured data. GEO puts extra weight on direct answers, facts and figures.',
+          'SEO поднимает ваш сайт в списке результатов Google. GEO делает так, чтобы ИИ-помощники понимали сайт и называли его в ответе. Основа общая: быстрый сайт, понятные тексты, структурированные данные. В GEO дополнительно важны прямые ответы, факты и цифры.',
+          'SEO піднімає ваш сайт у списку результатів Google. GEO робить так, щоб ШІ-помічники розуміли сайт і називали його у відповіді. Основа спільна: швидкий сайт, зрозумілі тексти, структуровані дані. У GEO додатково важливі прямі відповіді, факти та цифри.'
+        ),
+      ],
       [
         t('Brauche ich eine deutsche Website, wenn meine Kunden Russisch sprechen?', 'Do I need a German website if my customers speak Russian?', 'Нужен ли сайт на немецком, если мои клиенты говорят по-русски?', 'Чи потрібен сайт німецькою, якщо мої клієнти говорять українською?'),
         t(
