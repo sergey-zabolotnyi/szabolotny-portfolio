@@ -183,6 +183,7 @@ ${alt}<link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
+<link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt">
 <meta property="og:type" content="${type}">
 <meta property="og:url" content="${url}">
 <meta property="og:title" content="${escAttr(title)}">
@@ -232,7 +233,7 @@ const foot = (lang = 'de') => `</div>
 <footer><div class="bar">
   <div class="footer-topics" role="navigation" aria-label="${TOPICS_H[lang]}"><strong>${TOPICS_H[lang]}:</strong> <a href="${servicesPath(lang)}">${UI[lang].services}</a> · ${SERVICE_PAGES.map((sp) => `<a href="${servicePagePath(sp.slug, lang)}">${esc(tr(sp.name, lang))}</a>`).join(' · ')} · <a href="${casePath('kernbohr-expert', lang)}">Kernbohr-Expert</a> · ${TOPIC_LINKS.map(([sl, lb]) => `<a href="${seriesPath(sl, lang)}">${lb[lang]}</a>`).join(' · ')} · <a href="${casePath('meistermeld', lang)}">MeisterMeld</a> · <a href="${casePath('pflegeoasis', lang)}">PflegeOasis</a></div>
   <span>© 2026 ${LANG[lang].name} · Dresden</span>
-  <span><a href="${aboutPath(lang)}">${HOME.nav.about[lang]}</a> · <a href="${contactPath(lang)}">${HOME.nav.contact[lang]}</a> · <a href="/impressum.html">Impressum</a> · <a href="/datenschutz.html">Datenschutz</a>${lang === 'ru' || lang === 'ua' ? ` · <a href="${CHANNELS.tg}" target="_blank" rel="noopener">Telegram</a> · <a href="${CHANNELS.yt}" target="_blank" rel="noopener">YouTube</a>` : ''}</span>
+  <span><a href="${aboutPath(lang)}">${HOME.nav.about[lang]}</a> · <a href="${contactPath(lang)}">${HOME.nav.contact[lang]}</a> · <a href="/impressum.html">Impressum</a> · <a href="/datenschutz.html">Datenschutz</a> · <a href="https://linkedin.com/in/szabolotnyi" target="_blank" rel="noopener me">LinkedIn</a> · <a href="https://github.com/sergey-zabolotnyi" target="_blank" rel="noopener me">GitHub</a> · <a href="${CHANNELS.yt}" target="_blank" rel="noopener me">YouTube</a>${lang === 'ru' || lang === 'ua' ? ` · <a href="${CHANNELS.tg}" target="_blank" rel="noopener me">Telegram</a>` : ''}</span>
 </div></footer>
 <script defer src="/js/home.js"></script>
 </body>
