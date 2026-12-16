@@ -25,6 +25,7 @@ import { DIAGRAMS, DIAGRAM_SIZE } from '../content/diagrams.mjs';
 import { SECTORS, SCENARIOS, CALC_UI } from '../content/calculator.mjs';
 import { SERVICES, PRICES, priceText } from '../content/services.mjs';
 import { SERVICE_PAGES } from '../content/service-pages.mjs';
+import { icon } from '../content/icons.mjs';
 import { tourHtml, scoresHtml } from './tour.mjs';
 import { createHome, homePath, projectsPath, aboutPath } from './home.mjs';
 import { HOME } from '../content/home.mjs';
@@ -537,9 +538,14 @@ ${cases}
 }
 
 // ---------- services page ----------
-const priceTable = (rows, lang) => `<table class="narrow prices"><thead><tr><th>${esc(tr(SERVICES.pricesCol[0], lang))}</th><th>${esc(tr(SERVICES.pricesCol[1], lang))}</th></tr></thead><tbody>
-${rows.map((p) => `<tr><td>${esc(tr(p.label, lang))}</td><td><strong>${priceText(p, lang)}</strong></td></tr>`).join('\n')}
-</tbody></table>`;
+const priceTiles = (rows, lang) => `<ul class="price-tiles">
+${rows.map((p) => {
+  const txt = priceText(p, lang);
+  if (p.unit === 'free') return `<li class="free"><span class="pt-label">${esc(tr(p.label, lang))}</span><span class="pt-price"><strong>${esc(txt)}</strong></span></li>`;
+  const m = txt.match(/^(\S+)\s(.*?)(\s\/\s.*)?$/);
+  return `<li${p.unit === 'month' ? ' class="month"' : ''}><span class="pt-label">${esc(tr(p.label, lang))}</span><span class="pt-price"><small>${esc(m[1])}</small><strong>${esc(m[2])}</strong>${m[3] ? `<small>${esc(m[3].trim())}</small>` : ''}</span></li>`;
+}).join('\n')}
+</ul>`;
 const offersLd = (rows, lang) => rows.filter((p) => p.amount > 0).map((p) => ({
   '@type': 'Offer', name: tr(p.label, lang), priceCurrency: 'EUR',
   priceSpecification: p.unit === 'month'
@@ -547,6 +553,11 @@ const offersLd = (rows, lang) => rows.filter((p) => p.amount > 0).map((p) => ({
     : { '@type': 'PriceSpecification', minPrice: p.amount, priceCurrency: 'EUR' },
 }));
 
+const SVC_VIS = [
+  ['kernbohr-xray', 1600, 854, 'wide', { de: 'Strukturierte Daten von kernbohr-expert.de über der sichtbaren Seite', en: 'Structured data of kernbohr-expert.de on top of the visible page', ru: 'Структурированные данные kernbohr-expert.de поверх видимой страницы', ua: 'Структуровані дані kernbohr-expert.de поверх видимої сторінки' }],
+  ['kernbohr-kerni', 780, 1328, 'phone', { de: 'KI-Assistent Kerni im Chat auf kernbohr-expert.de', en: 'AI assistant Kerni in the chat on kernbohr-expert.de', ru: 'ИИ-ассистент Kerni в чате на kernbohr-expert.de', ua: 'ШІ-асистент Kerni у чаті на kernbohr-expert.de' }],
+  ['kernbohr-rechner', 780, 1328, 'phone', { de: 'Richtpreis-Rechner von kernbohr-expert.de auf dem Smartphone', en: 'kernbohr-expert.de price calculator on a smartphone', ru: 'Калькулятор цены kernbohr-expert.de на смартфоне', ua: 'Калькулятор ціни kernbohr-expert.de на смартфоні' }],
+];
 function servicesPage(lang) {
   const L = LANG[lang], U = UI[lang], S = SERVICES;
   const path = servicesPath(lang);
@@ -556,7 +567,6 @@ function servicesPage(lang) {
     return p;
   });
   const crumbs = [[U.start, L.home], [U.services, path]];
-  const cards = (list) => list.map((p) => `  <div class="card">\n    <h3>${esc(tr(p.title, lang))}</h3>\n    <p>${x(p.text)}</p>\n    <p>${x(p.proof)}</p>${(p.more || []).map((m) => `\n    <p><a href="${servicePagePath(m, lang)}">${esc(tr(SERVICE_PAGES.find((o) => o.slug === m).name, lang))} →</a></p>`).join('')}\n  </div>`).join('\n');
   const svcLd = {
     '@context': 'https://schema.org', '@type': 'ItemList', name: tr(S.h1, lang), inLanguage: L.ld,
     itemListElement: S.packages.map((p, i) => ({
@@ -579,11 +589,15 @@ function servicesPage(lang) {
 <h1>${esc(tr(S.h1, lang))}</h1>
 <p class="lead">${esc(tr(S.lead, lang))}</p>
 <h2>${tr(S.packagesH, lang)}</h2>
-<div class="cards">
-${cards(S.packages.filter((p) => !p.group))}
+<div class="svc-panels">
+${S.packages.filter((p) => !p.group).map((p, n) => {
+  const vis = SVC_VIS[n];
+  const img = `<img src="/assets/home/${vis[0]}.webp" width="${vis[1]}" height="${vis[2]}" loading="${n ? 'lazy' : 'eager'}" decoding="async" alt="${escAttr(tr(vis[4], lang))}">`;
+  return `<article class="svc-panel"><div class="sp-vis sp-${vis[3]}">${vis[3] === 'phone' ? `<div class="phone">${img}</div>` : img}</div><div class="sp-body"><span class="sp-n">0${n + 1}</span><h3>${icon(['search', 'chat', 'site'][n])}<span>${esc(tr(p.title, lang))}</span></h3><p>${x(p.text)}</p><p class="sp-proof">${icon('check')}<span>${x(p.proof)}</span></p><p class="sp-links">${(p.more || []).map((m) => `<a href="${servicePagePath(m, lang)}">${esc(tr(SERVICE_PAGES.find((o) => o.slug === m).name, lang))} →</a>`).join('')}</p></div></article>`;
+}).join('\n')}
 </div>
 <h2>${tr(S.pricesH, lang)}</h2>
-${priceTable(PRICES, lang)}
+${priceTiles(PRICES, lang)}
 <p>${esc(tr(S.pricesNote, lang))}</p>
 <h2>${tr(S.processH, lang)}</h2>
 <ol>
@@ -597,8 +611,8 @@ ${S.fit.map((p) => `  <li>${x(p)}</li>`).join('\n')}
 ${S.faq.map(([q, a]) => `<h3>${esc(tr(q, lang))}</h3>\n<p>${x(a)}</p>`).join('\n')}
 <h2>${tr(S.moreH, lang)}</h2>
 <p>${esc(tr(S.moreLead, lang))}</p>
-<div class="cards">
-${cards(S.packages.filter((p) => p.group))}
+<div class="mini-tiles">
+${S.packages.filter((p) => p.group).map((p, n) => `<article>${icon(['bolt', 'chat', 'tool'][n] || 'check')}<h3>${esc(tr(p.title, lang))}</h3><p>${x(p.text)}</p><p class="sp-proof">${x(p.proof)}</p></article>`).join('\n')}
 </div>
 <section class="cta">
   <h2>${tr(S.ctaH, lang)}</h2>
@@ -648,7 +662,7 @@ function servicePage(sp, lang) {
 <p class="lead">${esc(tr(sp.lead, lang))}</p>
 ${renderBody(sp.body, lang)}
 <h2>${tr(S.pricesH, lang)}</h2>
-${priceTable(rows, lang)}
+${priceTiles(rows, lang)}
 <p>${esc(tr(S.pricesNote, lang))} <a href="${servicesPath(lang)}">${esc(tr(S.pricesAll, lang))}</a></p>
 <h2>${tr(S.processH, lang)}</h2>
 <ol>
