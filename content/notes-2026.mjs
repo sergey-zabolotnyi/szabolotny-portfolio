@@ -60,6 +60,22 @@ export const NOTES_2026 = [
         'Але більше кліків ще не означає, що ChatGPT, Perplexity чи Google AI Overviews називають фірму. Тому далі був GEO-аудит: 73 сторінки, шість напрямів, у кожному від 0 до 100 балів. Ваги — мій робочий метод, а не офіційний стандарт.'
       ),
       {
+        chart: {
+          type: 'bars', max: 100, suffix: ' / 100',
+          title: t('GEO-Audit Kernbohr-Expert (04.12.2026): Punkte je Bereich', 'GEO audit Kernbohr-Expert (4 Dec 2026): points per area', 'GEO-аудит Kernbohr-Expert (04.12.2026): баллы по областям', 'GEO-аудит Kernbohr-Expert (04.12.2026): бали за напрямами'),
+          items: [
+            { value: 88, label: t('Technik', 'Technical', 'Техника', 'Техніка') },
+            { value: 80, label: t('Strukturierte Daten', 'Structured data', 'Структурированные данные', 'Структуровані дані') },
+            { value: 74, label: t('Zitierfähigkeit für KI', 'Citability for AI', 'Цитируемость для ИИ', 'Цитованість для ШІ') },
+            { value: 68, label: t('Inhalt und Vertrauen (E-E-A-T)', 'Content and trust (E-E-A-T)', 'Контент и доверие (E-E-A-T)', 'Контент і довіра (E-E-A-T)') },
+            { value: 56, label: t('Plattformen (YouTube, Verzeichnisse)', 'Platforms (YouTube, directories)', 'Платформы (YouTube, каталоги)', 'Платформи (YouTube, каталоги)') },
+            { value: 14, label: t('Bekanntheit außerhalb der Website', 'Presence beyond the website', 'Известность вне сайта', 'Відомість поза сайтом') },
+            { value: 62, label: t('Gesamt (gewichtet)', 'Total (weighted)', 'Итого (с весами)', 'Разом (з вагами)'), hi: true },
+          ],
+          source: t('Eigenes Audit mit 73 Seiten; Gewichtung siehe Tabelle', 'Own audit of 73 pages; weights in the table', 'Собственный аудит 73 страниц; веса — в таблице', 'Власний аудит 73 сторінок; ваги — у таблиці'),
+        },
+      },
+      {
         table: {
           narrow: true,
           head: [t('Bereich', 'Area', 'Область', 'Напрям'), t('Punkte', 'Points', 'Баллы', 'Бали'), t('Gewicht', 'Weight', 'Вес', 'Вага')],

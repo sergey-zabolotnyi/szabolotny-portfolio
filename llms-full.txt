@@ -311,6 +311,8 @@ GEO (Generative Engine Optimization) heißt: Ihre Website, Ihre Daten und Ihre P
 - Bing Webmaster Tools und IndexNow: ChatGPT-Suche und Microsoft Copilot greifen unter anderem auf den Bing-Index zurück
 - Gleiche Firmendaten überall: Website, Google-Unternehmensprofil, Verzeichnisse, YouTube
 
+Was KI-Suchen lesen: strukturierte Daten von kernbohr-expert.de über der sichtbaren Seite
+
 ### Beispiel aus der Praxis
 
 Beim [Pilotprojekt Kernbohr-Expert](https://zabolotny.de/projekte/kernbohr-expert/) in Dresden fand das GEO-Audit unter anderem falsche Preisbeispiele, sechs fast gleiche Ortsseiten und zwei verschiedene E-Mail-Adressen. Was genau gefunden und geändert wurde, steht in der Notiz [GEO-Audit eines Handwerksbetriebs](https://zabolotny.de/notizen/geo-audit-handwerksbetrieb/).
@@ -381,9 +383,19 @@ Lokales SEO sorgt dafür, dass Kunden in Ihrer Region Sie finden, wenn sie nach 
 - Praxen, Studios und Läden mit fester Adresse: Kosmetik, Friseur, Physiotherapie, Nachhilfe, Gastronomie
 - Selbstständige und Privatpersonen mit einem Nebengewerbe, einer Ferienwohnung oder einem Verein, die in ihrer Stadt gefunden werden wollen
 
+Ortsseite mit kurzer Antwort, Durchmessern und Preisrahmen für eine Stadt im Einzugsgebiet
+
 ### Einzugsgebiet
 
 Die Arbeit läuft überwiegend remote – für Betriebe in ganz Deutschland, Österreich und der Schweiz. Vor-Ort-Termine biete ich in Dresden und Umgebung an, zum Beispiel in Radebeul, Coswig, Meißen, Moritzburg, Radeburg, Großenhain, Riesa, Freital, Tharandt, Wilsdruff, Dippoldiswalde, Pirna, Heidenau, Bad Schandau, Sebnitz, Stolpen, Radeberg, Ottendorf-Okrilla, Bischofswerda, Kamenz, Bautzen, Hoyerswerda, Görlitz, Zittau, Freiberg, Chemnitz, Leipzig. Weiter entfernt komme ich nach Absprache auch vor Ort (mit Deutschlandticket oder Auto), wenn es für das Projekt sinnvoll ist; die Reisekosten stehen vorher im Angebot.
+
+Kernbohr-Expert: Klicks aus der Google-Suche je 28 Tage
+
+- 705.10.–01.11.alte WordPress-Seite
+- 31805.11.–02.12.erste 28 Tage nach dem Relaunch
+- 42715.11.–12.12.letzte 28 Tage
+
+Quelle: Google Search Console (Websuche), 2026
 
 ### Beispiel aus der Praxis
 
@@ -458,6 +470,8 @@ Eine Handwerker-Website muss vor allem drei Dinge leisten: auf dem Handy schnell
 - Statistik ohne Cookies (zum Beispiel Umami), deshalb kein Cookie-Banner
 - Impressum und Datenschutzerklärung passend zu den eingesetzten Diensten (keine Rechtsberatung)
 
+Kernbohr-Expert: Rechner nach der echten Preisliste und Ergebnis mit WhatsApp-Anfrage und PDF-Angebot
+
 ### Beispiel aus der Praxis
 
 Kernbohr-Expert in Dresden hat die alte WordPress-Seite durch eine Astro-Website mit Richtpreis-Rechner, Ratgeber und Chat-Assistent ersetzt. Google Search Console, je 28 Tage: 7 Klicks mit der alten WordPress-Seite, 318 Klicks in den ersten 28 Tagen nach dem Relaunch im November 2026, 427 Klicks in den letzten 28 Tagen (15.11.–12.12.2026). Die meisten Klicks nach der Startseite brachten Ratgeber-Artikel. [Zur Fallstudie](https://zabolotny.de/projekte/kernbohr-expert/).
@@ -521,6 +535,8 @@ Ein KI-Assistent beantwortet wiederkehrende Kundenfragen rund um die Uhr, nennt 
 - Richtpreis-Rechner nach Ihrer Preisliste, mit nachvollziehbarer Berechnung
 - E-Mail-Sortierung: Kundenanfragen und Wichtiges kommen als Hinweis per Telegram, Werbung und Newsletter bleiben im Postfach
 - Kennzeichnung als KI und Hinweis in der Datenschutzerklärung
+
+Kernbohr-Expert: KI-Assistent Kerni im Chat und das Ergebnis des Preisrechners
 
 ### Beispiel aus der Praxis
 
@@ -586,9 +602,19 @@ Ich bin Serge Zabolotny, Entwickler aus Dresden. Ich baue Websites, kümmere mic
 - Preisrechner und KI-Assistent auf der Website: Kunden kennen den Richtpreis vor dem Anruf
 - Anfragen ohne Telefonstress: automatische Antworten per WhatsApp Business und Online-Terminbuchung
 
+Kernbohr-Expert: Preisrechner und KI-Assistent auf dem Smartphone
+
 ### Warum die Website auf Deutsch sein sollte
 
 Ihre Kunden in Deutschland suchen meist auf Deutsch: „Elektriker Dresden“, „Kernbohrung Kosten“. Eine Website nur auf Russisch oder Ukrainisch erscheint bei diesen Suchen kaum. Deshalb: Hauptseiten auf Deutsch, zusätzliche Seiten auf Russisch oder Ukrainisch nur dort, wo Ihre Kunden diese Sprache sprechen.
+
+Kernbohr-Expert: Klicks aus der Google-Suche je 28 Tage
+
+- 705.10.–01.11.alte WordPress-Seite
+- 31805.11.–02.12.erste 28 Tage nach dem Relaunch
+- 42715.11.–12.12.letzte 28 Tage
+
+Quelle: Google Search Console (Websuche), 2026
 
 ### Beispiel aus der Praxis
 
@@ -682,9 +708,19 @@ URL: https://zabolotny.de/ru/services/russischsprachige-betriebe/
 - Калькулятор цены и ИИ-помощник на сайте: клиент знает ориентировочную цену ещё до звонка
 - Заявки без звонков: автоответы в WhatsApp Business и онлайн-запись
 
+Kernbohr-Expert: калькулятор цены и ИИ-ассистент на смартфоне
+
 ### Почему сайт должен быть на немецком
 
 Ваши клиенты в Германии ищут в основном по-немецки: «Elektriker Dresden», «Kernbohrung Kosten». Сайт только на русском по таким запросам почти не показывается. Поэтому основные страницы — на немецком, а страницы на русском — только там, где ваши клиенты говорят по-русски.
+
+Kernbohr-Expert: клики из поиска Google за 28 дней
+
+- 705.10–01.11старый сайт на WordPress
+- 31805.11–02.12первые 28 дней после перезапуска
+- 42715.11–12.12последние 28 дней
+
+Источник: Google Search Console (веб-поиск), 2026
 
 ### Пример из практики
 
@@ -847,6 +883,14 @@ Nach Aussage des Inhabers (Dezember 2026) gefallen ihm besonders der Rechner, de
 ### Ergebnis in der Google-Suche
 
 Vorher lief eine WordPress-Seite, die über Google kaum Besucher brachte. Die neue Website ist seit Anfang November 2026 online. Zahlen aus der Google Search Console (Websuche), jeweils 28 Tage:
+
+Kernbohr-Expert: Klicks aus der Google-Suche je 28 Tage
+
+- 705.10.–01.11.alte WordPress-Seite
+- 31805.11.–02.12.erste 28 Tage nach dem Relaunch
+- 42715.11.–12.12.letzte 28 Tage
+
+Quelle: Google Search Console (Websuche), 2026
 
 - Zeitraum
 - Klicks
@@ -1392,6 +1436,18 @@ Serge Zabolotny · 04.12.2026
 Kernbohr-Expert ist ein Dresdner Betrieb für Kernbohrungen und Wanddurchbrüche. Die alte WordPress-Seite brachte über Google kaum Besucher. Seit Anfang November 2026 läuft eine neue Website mit Preisrechner, Ratgeber-Artikeln und Chat-Assistent ([Fallstudie](https://zabolotny.de/projekte/kernbohr-expert/)). Laut Google Search Console kamen in den 28 Tagen vor dem Relaunch 7 Klicks aus der Websuche, in den 28 Tagen danach 318.
 
 Mehr Klicks heißen aber noch nicht, dass ChatGPT, Perplexity oder Google AI Overviews den Betrieb nennen. Deshalb folgte ein GEO-Audit: 73 Seiten, sechs Bereiche, jeweils 0 bis 100 Punkte. Die Gewichtung ist meine Arbeitsmethode, kein offizieller Standard.
+
+GEO-Audit Kernbohr-Expert (04.12.2026): Punkte je Bereich
+
+- Technik88 / 100
+- Strukturierte Daten80 / 100
+- Zitierfähigkeit für KI74 / 100
+- Inhalt und Vertrauen (E-E-A-T)68 / 100
+- Plattformen (YouTube, Verzeichnisse)56 / 100
+- Bekanntheit außerhalb der Website14 / 100
+- Gesamt (gewichtet)62 / 100
+
+Eigenes Audit mit 73 Seiten; Gewichtung siehe Tabelle
 
 - Bereich
 - Punkte

@@ -6,6 +6,7 @@
 
 import { NOTES_2026 } from './notes-2026.mjs';
 
+import { KERNBOHR_CHART } from './visuals.mjs';
 const t = (de, en, ru, ua) => ({ de, en, ru, ua });
 
 export const AUTHOR = { name: 'Serge Zabolotny', url: 'https://zabolotny.de/' };
@@ -527,6 +528,7 @@ export const CASES = [
           'Раніше працював сайт на WordPress, який майже не приводив відвідувачів із Google. Новий сайт працює з початку листопада 2026. Дані Google Search Console (вебпошук), по 28 днів:'
         ),
       },
+      KERNBOHR_CHART,
       {
         table: {
           narrow: true,

@@ -337,6 +337,24 @@ const videoLd = (key, lang, name) => {
   return { '@context': 'https://schema.org', '@type': 'VideoObject', name: v.label[lang], description: v.h2[lang] + ' – ' + name, thumbnailUrl: SITE + v.posterWide, contentUrl: SITE + v.wide, uploadDate: v.uploadDate, duration: v.duration, inLanguage: LANG[lang].ld };
 };
 
+// ---------- charts and screenshots (content/visuals.mjs) ----------
+const num = (v, lang) => v.toLocaleString({ de: 'de-DE', en: 'en-GB', ru: 'ru-RU', ua: 'uk-UA' }[lang]);
+function chartHtml(c, lang) {
+  const max = c.max || Math.max(...c.items.map((i) => i.value));
+  const lab = (v) => (typeof v === 'string' ? v : tr(v, lang));
+  if (c.type === 'bars') {
+    const rows = c.items.map((i) => `<li${i.hi ? ' class="hi"' : ''}><span class="ch-l">${lab(i.label)}${i.sub ? `<small>${esc(lab(i.sub))}</small>` : ''}</span><span class="ch-track"><span class="ch-bar" style="width:${Math.max(2, (i.value / max) * 100).toFixed(1)}%"></span></span><b>${num(i.value, lang)}${c.suffix || ''}</b></li>`).join('');
+    return `<figure class="chart bars"><figcaption>${esc(tr(c.title, lang))}</figcaption><ul>${rows}</ul><p class="ch-src">${esc(tr(c.source, lang))}</p></figure>`;
+  }
+  const cols = c.items.map((i) => `<li${i.hi ? ' class="hi"' : ''}><span class="ch-track"><b>${num(i.value, lang)}</b><span class="ch-col" style="height:${Math.max(2, (i.value / max) * 82).toFixed(1)}%"></span></span><span class="ch-l">${esc(lab(i.label))}<small>${esc(lab(i.sub))}</small></span></li>`).join('');
+  return `<figure class="chart cols" style="--n:${c.items.length}"><figcaption>${esc(tr(c.title, lang))}</figcaption><ul>${cols}</ul><p class="ch-src">${esc(tr(c.source, lang))}</p></figure>`;
+}
+function figureHtml(f, lang) {
+  const im = (i, cls) => `<img src="${i.src}" width="${i.w}" height="${i.h}" loading="lazy" decoding="async" alt="${escAttr(tr(i.alt, lang))}"${cls ? ` class="${cls}"` : ''}>`;
+  const inner = f.kind === 'duo' ? `<div class="duo">${f.imgs.map((i) => `<div class="phone">${im(i)}</div>`).join('')}</div>` : im(f.imgs[0], 'wide-img');
+  return `<figure class="shot shot-${f.kind}">${inner}${f.cap ? `<figcaption>${esc(tr(f.cap, lang))}</figcaption>` : ''}</figure>`;
+}
+
 // ---------- body block renderer ----------
 function renderBody(blocks, lang) {
   const x = (v) => tr(v, lang).replace(/\{\{path:([a-z0-9-]+)\}\}/g, (_, slug) => {
@@ -351,6 +369,8 @@ function renderBody(blocks, lang) {
       if (b.calculator) return calculatorHtml(lang);
       if (b.tour) return tourHtml(lang, { esc, escAttr });
       if (b.scores) return scoresHtml(lang, { esc });
+      if (b.chart) return chartHtml(b.chart, lang);
+      if (b.figure) return figureHtml(b.figure, lang);
       if (b.h2) return `<h2>${x(b.h2)}</h2>`;
       if (b.p) return `<p>${x(b.p)}</p>`;
       if (b.ul) return `<ul>\n${b.ul.map((i) => `  <li>${x(i)}</li>`).join('\n')}\n</ul>`;

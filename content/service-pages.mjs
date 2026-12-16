@@ -1,6 +1,7 @@
 // Einzelseiten für Leistungen (/leistungen/<slug>/), je eine Suchabsicht. 4 Sprachen.
 // Regeln wie in services.mjs: keine Preise, keine erfundenen Kundenzahlen. Belege nur aus der Fallstudie Kernbohr-Expert
 // (Search Console vom 04.12.2026) und den Projekten auf dieser Website.
+import { KERNBOHR_CHART, SHOT_CALC, SHOT_RESULT, SHOT_CHAT, SHOT_CITY, SHOT_XRAY, duo, wide } from './visuals.mjs';
 const t = (de, en, ru, ua) => ({ de, en, ru, ua });
 const P = (de, en, ru, ua) => ({ p: t(de, en, ru, ua) });
 const H = (de, en, ru, ua) => ({ h2: t(de, en, ru, ua) });
@@ -50,6 +51,7 @@ export const SERVICE_PAGES = [
           t('<strong>Gleiche Firmendaten überall:</strong> Website, Google-Unternehmensprofil, Verzeichnisse, YouTube', '<strong>The same company details everywhere:</strong> website, Google Business Profile, directories, YouTube', '<strong>Одинаковые данные везде:</strong> сайт, карточка Google, каталоги, YouTube', '<strong>Однакові дані скрізь:</strong> сайт, картка Google, каталоги, YouTube'),
         ],
       },
+      wide(SHOT_XRAY, t('Was KI-Suchen lesen: strukturierte Daten von kernbohr-expert.de über der sichtbaren Seite', 'What AI search reads: structured data of kernbohr-expert.de on top of the visible page', 'Что читает ИИ-поиск: структурированные данные kernbohr-expert.de поверх видимой страницы', 'Що читає ШІ-пошук: структуровані дані kernbohr-expert.de поверх видимої сторінки')),
       H('Beispiel aus der Praxis', 'Example from practice', 'Пример из практики', 'Приклад із практики'),
       P(
         'Beim <a href="{{path:kernbohr-expert}}">Pilotprojekt Kernbohr-Expert</a> in Dresden fand das GEO-Audit unter anderem falsche Preisbeispiele, sechs fast gleiche Ortsseiten und zwei verschiedene E-Mail-Adressen. Was genau gefunden und geändert wurde, steht in der Notiz <a href="{{path:geo-audit-handwerksbetrieb}}">GEO-Audit eines Handwerksbetriebs</a>.',
@@ -133,6 +135,7 @@ export const SERVICE_PAGES = [
           t('<strong>Selbstständige und Privatpersonen</strong> mit einem Nebengewerbe, einer Ferienwohnung oder einem Verein, die in ihrer Stadt gefunden werden wollen', '<strong>Freelancers and private individuals</strong> with a side business, a holiday flat or a club who want to be found in their town', '<strong>Самозанятые и частные лица</strong> с подработкой (Nebengewerbe), квартирой для отдыха или клубом, которых должны находить в их городе', '<strong>Самозайняті та приватні особи</strong> з підробітком (Nebengewerbe), квартирою для відпочинку чи клубом, яких мають знаходити в їхньому місті'),
         ],
       },
+      { figure: { kind: 'duo', imgs: [SHOT_CITY], cap: t('Ortsseite mit kurzer Antwort, Durchmessern und Preisrahmen für eine Stadt im Einzugsgebiet', 'Location page with a short answer, diameters and price range for a town in the service area', 'Страница города: короткий ответ, диаметры и цены для одного города из района работы', 'Сторінка міста: коротка відповідь, діаметри й ціни для одного міста з району роботи') } },
       H('Einzugsgebiet', 'Service area', 'Где я работаю', 'Де я працюю'),
       P(
         'Die Arbeit läuft überwiegend remote – für Betriebe in ganz Deutschland, Österreich und der Schweiz. Vor-Ort-Termine biete ich in Dresden und Umgebung an, zum Beispiel in ' + LOCAL_CITIES.slice(1).join(', ') + '. Weiter entfernt komme ich nach Absprache auch vor Ort (mit Deutschlandticket oder Auto), wenn es für das Projekt sinnvoll ist; die Reisekosten stehen vorher im Angebot.',
@@ -140,6 +143,7 @@ export const SERVICE_PAGES = [
         'Работа в основном удалённая — для фирм по всей Германии, в Австрии и Швейцарии. Встречи на месте — в Дрездене и окрестностях, например: ' + LOCAL_CITIES.slice(1).join(', ') + '. Дальше тоже могу приехать по договорённости (на поезде по Deutschlandticket или на машине), если это оправдано для проекта; дорожные расходы заранее указаны в предложении.',
         'Робота здебільшого віддалена — для фірм по всій Німеччині, в Австрії та Швейцарії. Зустрічі на місці — у Дрездені й околицях, наприклад: ' + LOCAL_CITIES.slice(1).join(', ') + '. Далі теж можу приїхати за домовленістю (потягом за Deutschlandticket або автомобілем), якщо це виправдано для проєкту; дорожні витрати заздалегідь зазначені в пропозиції.'
       ),
+      KERNBOHR_CHART,
       H('Beispiel aus der Praxis', 'Example from practice', 'Пример из практики', 'Приклад із практики'),
       P(
         'Kernbohr-Expert in Dresden: neue Website mit Seiten zu Leistungen, Durchmessern und Orten, parallel ein gepflegtes Google-Unternehmensprofil. ' + KERNBOHR_ZAHLEN.de + ' Für die Suche „kernbohrung dresden“ lag die durchschnittliche Position zuletzt bei 1,6. Details in der <a href="{{path:kernbohr-expert}}">Fallstudie</a>.',
@@ -233,6 +237,7 @@ export const SERVICE_PAGES = [
           t('<strong>Impressum und Datenschutzerklärung</strong> passend zu den eingesetzten Diensten (keine Rechtsberatung)', '<strong>Legal notice and privacy policy</strong> matching the services used (not legal advice)', '<strong>Impressum и Datenschutz</strong> в соответствии с используемыми сервисами (не юридическая консультация)', '<strong>Impressum і Datenschutz</strong> відповідно до використаних сервісів (не юридична консультація)'),
         ],
       },
+      duo(SHOT_CALC, SHOT_RESULT, t('Kernbohr-Expert: Rechner nach der echten Preisliste und Ergebnis mit WhatsApp-Anfrage und PDF-Angebot', 'Kernbohr-Expert: calculator based on the real price list and the result with WhatsApp enquiry and PDF quote', 'Kernbohr-Expert: калькулятор по настоящему прайсу и результат с заявкой в WhatsApp и PDF-предложением', 'Kernbohr-Expert: калькулятор за справжнім прайсом і результат із заявкою у WhatsApp та PDF-пропозицією')),
       H('Beispiel aus der Praxis', 'Example from practice', 'Пример из практики', 'Приклад із практики'),
       P(
         'Kernbohr-Expert in Dresden hat die alte WordPress-Seite durch eine Astro-Website mit Richtpreis-Rechner, Ratgeber und Chat-Assistent ersetzt. ' + KERNBOHR_ZAHLEN.de + ' Die meisten Klicks nach der Startseite brachten Ratgeber-Artikel. <a href="{{path:kernbohr-expert}}">Zur Fallstudie</a>.',
@@ -307,6 +312,7 @@ export const SERVICE_PAGES = [
           t('<strong>Kennzeichnung als KI</strong> und Hinweis in der Datenschutzerklärung', '<strong>Labelling as AI</strong> and a note in the privacy policy', '<strong>Пометка, что это ИИ,</strong> и пункт в политике конфиденциальности', '<strong>Позначка, що це ШІ,</strong> і пункт у політиці конфіденційності'),
         ],
       },
+      duo(SHOT_CHAT, SHOT_RESULT, t('Kernbohr-Expert: KI-Assistent Kerni im Chat und das Ergebnis des Preisrechners', 'Kernbohr-Expert: AI assistant Kerni in the chat and the price calculator result', 'Kernbohr-Expert: ИИ-ассистент Kerni в чате и результат калькулятора цены', 'Kernbohr-Expert: ШІ-асистент Kerni у чаті та результат калькулятора ціни')),
       H('Beispiel aus der Praxis', 'Example from practice', 'Пример из практики', 'Приклад із практики'),
       P(
         'Bei Kernbohr-Expert in Dresden beantwortet der Assistent „Kerni“ Fragen zu Kernbohrungen, Preisen und Ablauf, auch außerhalb der Geschäftszeiten. Nach Aussage des Inhabers gehören Rechner, Assistent und E-Mail-Sortierung zu den Teilen, die ihm am meisten gefallen. <a href="{{path:kernbohr-expert}}">Zur Fallstudie</a>.',
@@ -385,6 +391,7 @@ export const SERVICE_PAGES = [
           t('<strong>Anfragen ohne Telefonstress:</strong> automatische Antworten per WhatsApp Business und Online-Terminbuchung', '<strong>Enquiries without phone stress:</strong> automatic replies via WhatsApp Business and online booking', '<strong>Заявки без звонков:</strong> автоответы в WhatsApp Business и онлайн-запись', '<strong>Заявки без дзвінків:</strong> автовідповіді у WhatsApp Business та онлайн-запис'),
         ],
       },
+      duo(SHOT_CALC, SHOT_CHAT, t('Kernbohr-Expert: Preisrechner und KI-Assistent auf dem Smartphone', 'Kernbohr-Expert: price calculator and AI assistant on a smartphone', 'Kernbohr-Expert: калькулятор цены и ИИ-ассистент на смартфоне', 'Kernbohr-Expert: калькулятор ціни та ШІ-асистент на смартфоні')),
       H('Warum die Website auf Deutsch sein sollte', 'Why the website should be in German', 'Почему сайт должен быть на немецком', 'Чому сайт має бути німецькою'),
       P(
         'Ihre Kunden in Deutschland suchen meist auf Deutsch: „Elektriker Dresden“, „Kernbohrung Kosten“. Eine Website nur auf Russisch oder Ukrainisch erscheint bei diesen Suchen kaum. Deshalb: Hauptseiten auf Deutsch, zusätzliche Seiten auf Russisch oder Ukrainisch nur dort, wo Ihre Kunden diese Sprache sprechen.',
@@ -392,6 +399,7 @@ export const SERVICE_PAGES = [
         'Ваши клиенты в Германии ищут в основном по-немецки: «Elektriker Dresden», «Kernbohrung Kosten». Сайт только на русском по таким запросам почти не показывается. Поэтому основные страницы — на немецком, а страницы на русском — только там, где ваши клиенты говорят по-русски.',
         'Ваші клієнти в Німеччині шукають здебільшого німецькою: «Elektriker Dresden», «Kernbohrung Kosten». Сайт лише українською за такими запитами майже не показується. Тому основні сторінки — німецькою, а сторінки українською — лише там, де ваші клієнти говорять українською.'
       ),
+      KERNBOHR_CHART,
       H('Beispiel aus der Praxis', 'Example from practice', 'Пример из практики', 'Приклад із практики'),
       P(
         '<a href="{{path:kernbohr-expert}}">Kernbohr-Expert</a>, ein Betrieb für Kernbohrungen in Dresden: neue Website mit Preisrechner, Ratgeber und Chat-Assistent, Google-Profil und YouTube-Kanal. ' + KERNBOHR_ZAHLEN.de,
