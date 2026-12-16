@@ -11,6 +11,8 @@ const PAGES = [
   '/leistungen/lokales-seo-dresden/',
   '/leistungen/website-handwerk/',
   '/leistungen/ki-assistent-website/',
+  '/leistungen/russischsprachige-betriebe/',
+  '/ru/services/russischsprachige-betriebe/',
   '/projekte/kernbohr-expert/',
   '/projekte/meistermeld/',
   '/projekte/pflegeoasis/',

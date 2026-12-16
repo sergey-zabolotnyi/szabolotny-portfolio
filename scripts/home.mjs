@@ -194,7 +194,8 @@ ${H.faq.map(([q, a], i) => `<details${i ? '' : ' open'}><summary>${x(q)}</summar
 <div class="ru-grid">${RU.audience.map(([i, h, p]) => `<article><h3>${icon(i)}${e(h)}</h3><p>${e(p)}</p></article>`).join('')}</div></div></section>
 <section id="leistungen"><div class="w"><h2>${e(RU.formatsH)}</h2><p class="lead">${e(RU.formatsLead)}</p>
 <div class="ru-grid ru-fmt">${RU.formats.map(([i, h, price, p, items]) => `<article><h3>${icon(i)}${e(h)}</h3><p class="price">${e(price)}</p><p>${e(p)}</p><ul>${li(items)}</ul></article>`).join('')}</div>
-<p class="more"><a href="${SERVICES.slugs[l]}">${x(H.nav.services)}: ${e(RU.moreServices)}</a></p></div></section>
+<p class="more"><a href="${SERVICES.slugs[l]}">${x(H.nav.services)}: ${e(RU.moreServices)}</a></p>
+<p class="more"><a href="${SERVICES.slugs[l]}russischsprachige-betriebe/">${l === 'ua' ? 'Сайт і просування в Google для україномовного бізнесу в Німеччині →' : 'Сайт и продвижение в Google для русскоязычного бизнеса в Германии →'}</a></p></div></section>
 <section class="case" id="praxis"><div class="w"><h2>${e(RU.caseH)}</h2>
 <div class="ru-case"><div><h3>${e(RU.caseTask)}</h3><p>${e(RU.caseTaskText)}</p></div>
 <div><h3>${e(RU.caseDone)}</h3><ul>${H.steps.map(([, p]) => `<li>${x(p)}</li>`).join('')}</ul></div>
