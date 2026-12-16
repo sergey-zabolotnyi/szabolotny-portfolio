@@ -202,7 +202,7 @@ ${H.faq.map(([q, a], i) => `<details${i ? '' : ' open'}><summary>${x(q)}</summar
 <div class="cs-top"><figure class="metric"><div class="m-row"><div class="m-cell"><strong>${e(RU.caseMetric.before)}</strong><span>${e(RU.caseMetric.beforeL)}</span></div><span class="m-arrow" aria-hidden="true">→</span><div class="m-cell m-after"><strong>${e(RU.caseMetric.after)}</strong><span>${e(RU.caseMetric.afterL)}</span></div></div><figcaption>${e(RU.caseMetric.src)}</figcaption></figure>
 <div class="cs-story"><h3>${e(RU.caseTask)}</h3><p>${e(RU.caseTaskText)}</p><h3>${e(RU.caseEffect)}</h3><p>${e(RU.caseEffectText)}</p></div></div>
 <h3 class="cs-doneh">${e(RU.caseDone)}</h3>
-<ol class="caps">${H.steps.map(([hh, p], n) => `<li>${icon(['search', 'calc', 'chat', 'bolt'][n] || 'check')}<h4>${x(hh)}</h4><p>${x(p)}</p></li>`).join('')}</ol>${photos}
+<ul class="caps">${RU.caseCaps.map(([i, q, ans]) => `<li>${icon(i)}<p class="cap-k">${e(RU.caseQ)}</p><h4>${e(q)}</h4><p class="cap-k cap-a">${e(RU.caseA)}</p><p>${e(ans)}</p></li>`).join('')}</ul>${photos}
 <div class="foot"><a class="btn sun" href="https://kernbohr-expert.de/" target="_blank" rel="noopener">${x(H.live)}</a><a href="${casePath('kernbohr-expert', l)}">${x(H.full)}</a><p>${x(H.pilot)}</p></div>
 <p class="ru-other">${e(RU.caseOther)}</p></div></section>
 ${xray}
