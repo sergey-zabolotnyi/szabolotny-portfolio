@@ -1,0 +1,31 @@
+name: IndexNow
+# Meldet nach jedem Deploy alle URLs aus der Sitemap an IndexNow (Bing, Yandex, Seznam u. a.).
+# Bing-Index ist eine der Quellen für ChatGPT-Suche und Microsoft Copilot.
+on:
+  push:
+    branches: [main]
+    paths: ['sitemap.xml']
+  workflow_dispatch:
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Warten, bis Vercel deployt hat
+        run: sleep 90
+      - name: URLs an IndexNow senden
+        run: |
+          python3 - <<'PY'
+          import json, re, urllib.request
+          urls = re.findall(r'<loc>(.*?)</loc>', open('sitemap.xml', encoding='utf-8').read())
+          body = json.dumps({
+              'host': 'zabolotny.de',
+              'key': '7c4d1db61892359b06d3630f95725657',
+              'keyLocation': 'https://zabolotny.de/7c4d1db61892359b06d3630f95725657.txt',
+              'urlList': urls[:10000],
+          }).encode()
+          req = urllib.request.Request('https://api.indexnow.org/indexnow', data=body,
+                                       headers={'Content-Type': 'application/json; charset=utf-8'})
+          with urllib.request.urlopen(req, timeout=30) as r:
+              print('IndexNow:', r.status, len(urls), 'URLs')
+          PY

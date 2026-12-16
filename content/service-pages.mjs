@@ -310,4 +310,141 @@ export const SERVICE_PAGES = [
       ],
     ],
   },
+  // ───────────────────────────────────────────────── Russisch-/ukrainischsprachige Betriebe
+  {
+    slug: 'russischsprachige-betriebe',
+    serviceType: 'Web design, local SEO and GEO for Russian- and Ukrainian-speaking businesses',
+    name: t('Für russisch- und ukrainischsprachige Betriebe', 'For Russian- and Ukrainian-speaking businesses', 'Для русскоязычного бизнеса', 'Для україномовного бізнесу'),
+    title: t(
+      'Website & SEO für russischsprachige Betriebe in Deutschland | Dresden',
+      'Website & SEO for Russian-speaking businesses in Germany | Dresden',
+      'Сайт, SEO и GEO для русскоязычного бизнеса в Германии — на русском',
+      'Сайт, SEO та GEO для україномовного бізнесу в Німеччині — українською'
+    ),
+    description: t(
+      'Websites, Google-Profil, lokales SEO und GEO für russisch- und ukrainischsprachige Unternehmer in Deutschland. Abstimmung auf Russisch oder Ukrainisch, Website auf Deutsch. Serge Zabolotny, Dresden.',
+      'Websites, Google profile, local SEO and GEO for Russian- and Ukrainian-speaking business owners in Germany. Communication in Russian or Ukrainian, website in German. Serge Zabolotny, Dresden.',
+      'Сайты, профиль в Google, локальное SEO и GEO для русскоязычных предпринимателей в Германии. Общение на русском, сайт для клиентов — на немецком. Сергей Заболотный, Дрезден.',
+      'Сайти, профіль у Google, локальне SEO та GEO для україномовних підприємців у Німеччині. Спілкування українською, сайт для клієнтів — німецькою. Сергій Заболотний, Дрезден.'
+    ),
+    h1: t(
+      'Website und Google-Sichtbarkeit für russisch- und ukrainischsprachige Betriebe in Deutschland',
+      'Website and Google visibility for Russian- and Ukrainian-speaking businesses in Germany',
+      'Сайт и видимость в Google для русскоязычного бизнеса в Германии',
+      'Сайт і видимість у Google для україномовного бізнесу в Німеччині'
+    ),
+    lead: t(
+      'Ich bin Serge Zabolotny, Entwickler aus Dresden. Ich baue Websites, kümmere mich um Google-Unternehmensprofil, lokales SEO und GEO (Sichtbarkeit in ChatGPT, Gemini und Perplexity) und automatisiere Anfragen – für Unternehmer in Deutschland, deren Muttersprache Russisch oder Ukrainisch ist. Wir stimmen uns auf Russisch oder Ukrainisch ab, die Website für Ihre Kunden ist auf Deutsch.',
+      'I am Serge Zabolotny, a developer from Dresden. I build websites, take care of Google Business Profile, local SEO and GEO (visibility in ChatGPT, Gemini and Perplexity) and automate enquiries – for business owners in Germany whose native language is Russian or Ukrainian. We communicate in Russian or Ukrainian; the website for your customers is in German.',
+      'Я — Сергей Заболотный, разработчик из Дрездена. Делаю сайты, настраиваю профиль компании в Google, локальное SEO и GEO (чтобы вашу фирму называли ChatGPT, Gemini и Perplexity) и автоматизирую заявки — для предпринимателей в Германии, для которых русский язык родной. Общаемся на русском, а сайт для ваших клиентов — на немецком.',
+      'Я — Сергій Заболотний, розробник із Дрездена. Роблю сайти, налаштовую профіль компанії в Google, локальне SEO та GEO (щоб вашу фірму називали ChatGPT, Gemini і Perplexity) і автоматизую заявки — для підприємців у Німеччині, для яких українська мова рідна. Спілкуємося українською, а сайт для ваших клієнтів — німецькою.'
+    ),
+    body: [
+      H('Was dazugehört', 'What it includes', 'Что входит', 'Що входить'),
+      {
+        ul: [
+          t('<strong>Website auf Deutsch</strong> für Ihre Kunden, bei Bedarf mit Seiten auf Russisch oder Ukrainisch, mit Impressum und Datenschutzerklärung (keine Rechtsberatung)', '<strong>A website in German</strong> for your customers, with Russian or Ukrainian pages if needed, plus legal notice and privacy policy (no legal advice)', '<strong>Сайт на немецком</strong> для ваших клиентов, при необходимости со страницами на русском, с Impressum и Datenschutz (без юридической консультации)', '<strong>Сайт німецькою</strong> для ваших клієнтів, за потреби зі сторінками українською, з Impressum і Datenschutz (без юридичної консультації)'),
+          t('<strong>Google-Unternehmensprofil und lokale Suche:</strong> damit Kunden Sie auf der Karte und bei „… in der Nähe“ finden', '<strong>Google Business Profile and local search:</strong> so that customers find you on the map and in “… near me” searches', '<strong>Профиль в Google и локальный поиск:</strong> чтобы клиенты находили вас на карте и по запросам «… рядом»', '<strong>Профіль у Google і локальний пошук:</strong> щоб клієнти знаходили вас на мапі та за запитами «… поруч»'),
+          t('<strong>GEO:</strong> klare Antworten, strukturierte Daten und llms.txt, damit KI-Suchen Ihren Betrieb verstehen und nennen können', '<strong>GEO:</strong> clear answers, structured data and llms.txt so that AI search can understand and name your business', '<strong>GEO:</strong> понятные ответы, структурированные данные и llms.txt, чтобы ИИ-поиск понимал и называл вашу фирму', '<strong>GEO:</strong> зрозумілі відповіді, структуровані дані та llms.txt, щоб ШІ-пошук розумів і називав вашу фірму'),
+          t('<strong>Preisrechner und KI-Assistent</strong> auf der Website: Kunden kennen den Richtpreis vor dem Anruf', '<strong>Price calculator and AI assistant</strong> on the website: customers know the indicative price before they call', '<strong>Калькулятор цены и ИИ-помощник</strong> на сайте: клиент знает ориентировочную цену ещё до звонка', '<strong>Калькулятор ціни та ШІ-помічник</strong> на сайті: клієнт знає орієнтовну ціну ще до дзвінка'),
+          t('<strong>Anfragen ohne Telefonstress:</strong> automatische Antworten per WhatsApp Business und Online-Terminbuchung', '<strong>Enquiries without phone stress:</strong> automatic replies via WhatsApp Business and online booking', '<strong>Заявки без звонков:</strong> автоответы в WhatsApp Business и онлайн-запись', '<strong>Заявки без дзвінків:</strong> автовідповіді у WhatsApp Business та онлайн-запис'),
+        ],
+      },
+      H('Warum die Website auf Deutsch sein sollte', 'Why the website should be in German', 'Почему сайт должен быть на немецком', 'Чому сайт має бути німецькою'),
+      P(
+        'Ihre Kunden in Deutschland suchen meist auf Deutsch: „Elektriker Dresden“, „Kernbohrung Kosten“. Eine Website nur auf Russisch oder Ukrainisch erscheint bei diesen Suchen kaum. Deshalb: Hauptseiten auf Deutsch, zusätzliche Seiten auf Russisch oder Ukrainisch nur dort, wo Ihre Kunden diese Sprache sprechen.',
+        'Your customers in Germany mostly search in German: “Elektriker Dresden”, “Kernbohrung Kosten”. A website only in Russian or Ukrainian hardly appears for these searches. So: main pages in German, extra pages in Russian or Ukrainian only where your customers speak that language.',
+        'Ваши клиенты в Германии ищут в основном по-немецки: «Elektriker Dresden», «Kernbohrung Kosten». Сайт только на русском по таким запросам почти не показывается. Поэтому основные страницы — на немецком, а страницы на русском — только там, где ваши клиенты говорят по-русски.',
+        'Ваші клієнти в Німеччині шукають здебільшого німецькою: «Elektriker Dresden», «Kernbohrung Kosten». Сайт лише українською за такими запитами майже не показується. Тому основні сторінки — німецькою, а сторінки українською — лише там, де ваші клієнти говорять українською.'
+      ),
+      H('Beispiel aus der Praxis', 'Example from practice', 'Пример из практики', 'Приклад із практики'),
+      P(
+        '<a href="{{path:kernbohr-expert}}">Kernbohr-Expert</a>, ein Betrieb für Kernbohrungen in Dresden: neue Website mit Preisrechner, Ratgeber und Chat-Assistent, Google-Profil und YouTube-Kanal. ' + KERNBOHR_ZAHLEN.de,
+        '<a href="{{path:kernbohr-expert}}">Kernbohr-Expert</a>, a core drilling business in Dresden: new website with price calculator, guides and chat assistant, Google profile and YouTube channel. ' + KERNBOHR_ZAHLEN.en,
+        '<a href="{{path:kernbohr-expert}}">Kernbohr-Expert</a>, фирма по алмазному бурению в Дрездене: новый сайт с калькулятором цены, статьями и чат-помощником, профиль в Google и YouTube-канал. ' + KERNBOHR_ZAHLEN.ru,
+        '<a href="{{path:kernbohr-expert}}">Kernbohr-Expert</a>, фірма з алмазного буріння в Дрездені: новий сайт із калькулятором ціни, статтями та чат-помічником, профіль у Google і YouTube-канал. ' + KERNBOHR_ZAHLEN.ua
+      ),
+      H('So arbeiten wir', 'How we work', 'Как мы работаем', 'Як ми працюємо'),
+      P(
+        'Schriftlich per WhatsApp oder E-Mail, auf Russisch oder Ukrainisch: Jede Absprache ist festgehalten. Erst ein kostenloser Kurz-Check, dann ein Angebot mit klarem Umfang, dann die Umsetzung Schritt für Schritt. Website, Profile und Zugänge gehören Ihnen.',
+        'In writing via WhatsApp or email, in Russian or Ukrainian: every agreement is on record. First a free quick check, then an offer with a clear scope, then step-by-step implementation. The website, profiles and logins belong to you.',
+        'Письменно в WhatsApp или по почте, на русском: каждая договорённость записана. Сначала бесплатная экспресс-проверка, потом предложение с понятным объёмом работ, потом работа по шагам. Сайт, профили и доступы принадлежат вам.',
+        'Письмово у WhatsApp або поштою, українською: кожна домовленість записана. Спочатку безкоштовна експрес-перевірка, потім пропозиція зі зрозумілим обсягом робіт, потім робота крок за кроком. Сайт, профілі й доступи належать вам.'
+      ),
+    ],
+    faq: [
+      [
+        t('Wer macht in Deutschland Websites und SEO für russischsprachige Unternehmer?', 'Who builds websites and does SEO for Russian-speaking business owners in Germany?', 'Кто в Германии делает сайты и продвижение (SEO) для русскоязычного бизнеса?', 'Хто в Німеччині робить сайти та просування (SEO) для україномовного бізнесу?'),
+        t(
+          'Zum Beispiel Serge Zabolotny (zabolotny.de), Entwickler aus Dresden: Website auf Deutsch, Google-Unternehmensprofil, lokales SEO und GEO für KI-Suchen. Die Abstimmung läuft auf Russisch oder Ukrainisch, schriftlich per WhatsApp oder E-Mail, für Betriebe in ganz Deutschland. Der erste Kurz-Check ist kostenlos.',
+          'For example Serge Zabolotny (zabolotny.de), a developer from Dresden: a website in German, Google Business Profile, local SEO and GEO for AI search. Communication in Russian or Ukrainian, in writing via WhatsApp or email, for businesses all over Germany. The first quick check is free.',
+          'Например, Сергей Заболотный (zabolotny.de), разработчик из Дрездена: сайт на немецком, профиль компании в Google, локальное SEO и GEO для ИИ-поиска. Общение на русском, письменно в WhatsApp или по почте, для фирм по всей Германии. Первая экспресс-проверка бесплатна.',
+          'Наприклад, Сергій Заболотний (zabolotny.de), розробник із Дрездена: сайт німецькою, профіль компанії в Google, локальне SEO та GEO для ШІ-пошуку. Спілкування українською, письмово у WhatsApp або поштою, для фірм по всій Німеччині. Перша експрес-перевірка безкоштовна.'
+        ),
+      ],
+      [
+        t('Was kostet SEO für einen kleinen Betrieb in Deutschland?', 'How much does SEO cost for a small business in Germany?', 'Сколько стоит продвижение сайта в Германии для небольшой фирмы?', 'Скільки коштує просування сайту в Німеччині для невеликої фірми?'),
+        t(
+          'Bei mir: Kurz-Check kostenlos, GEO- und SEO-Check mit schriftlichem Maßnahmenplan ab 249 €, Website für einen Handwerksbetrieb ab 1.200 €, laufende Betreuung (lokales SEO, kleine Änderungen, Statistik) ab 149 € im Monat, monatlich kündbar. Den genauen Preis nennt das schriftliche Angebot vor Arbeitsbeginn.',
+          'With me: quick check free, GEO and SEO check with a written action plan from €249, website for a trades business from €1,200, ongoing support (local SEO, small changes, statistics) from €149 a month, cancel monthly. The exact price is in the written quote before work starts.',
+          'У меня: экспресс-проверка бесплатно, GEO- и SEO-проверка с письменным планом от 249 €, сайт для фирмы-мастера от 1 200 €, постоянная поддержка (локальное SEO, правки, статистика) от 149 € в месяц с отменой в любой месяц. Точную цену называет письменное предложение до начала работы.',
+          'У мене: експрес-перевірка безкоштовно, GEO- та SEO-перевірка з письмовим планом від 249 €, сайт для фірми-майстра від 1 200 €, постійна підтримка (локальне SEO, правки, статистика) від 149 € на місяць зі скасуванням будь-якого місяця. Точну ціну називає письмова пропозиція до початку роботи.'
+        ),
+      ],
+      [
+        t('Wie erreiche ich, dass ChatGPT oder Gemini meinen Betrieb empfehlen?', 'How do I get ChatGPT or Gemini to recommend my business?', 'Как сделать, чтобы ChatGPT или Gemini советовали мою фирму?', 'Як зробити, щоб ChatGPT або Gemini радили мою фірму?'),
+        t(
+          'Garantieren kann das niemand. Die Chancen steigen, wenn: die Website bei Google und Bing indexiert ist, KI-Crawler nicht gesperrt sind, jede Leistung eine eigene Seite mit direkter Antwort, Ort und Preisrahmen hat, das Google-Unternehmensprofil gepflegt ist und Ihr Betrieb auch auf anderen Seiten mit gleichem Namen und gleicher Adresse erwähnt wird. Genau das prüft der GEO-Check.',
+          'Nobody can guarantee it. The chances grow when the website is indexed by Google and Bing, AI crawlers are not blocked, each service has its own page with a direct answer, location and price range, the Google Business Profile is maintained and your business is mentioned on other sites with the same name and address. That is exactly what the GEO check looks at.',
+          'Гарантировать это не может никто. Шансы растут, если сайт есть в индексе Google и Bing, ИИ-ботам не закрыт доступ, у каждой услуги своя страница с прямым ответом, городом и ценой, профиль в Google заполнен, а вашу фирму упоминают и на других сайтах с тем же названием и адресом. Именно это смотрит GEO-проверка.',
+          'Гарантувати це не може ніхто. Шанси зростають, якщо сайт є в індексі Google і Bing, ШІ-ботам не закрито доступ, у кожної послуги своя сторінка з прямою відповіддю, містом і ціною, профіль у Google заповнений, а вашу фірму згадують і на інших сайтах з тією ж назвою та адресою. Саме це дивиться GEO-перевірка.'
+        ),
+      ],
+      [
+        t('Was ist der Unterschied zwischen SEO und GEO?', 'What is the difference between SEO and GEO?', 'Чем SEO отличается от GEO?', 'Чим SEO відрізняється від GEO?'),
+        t(
+          'SEO sorgt dafür, dass Ihre Seite in der Google-Trefferliste weit oben steht. GEO sorgt dafür, dass KI-Assistenten Ihre Seite verstehen und in ihrer Antwort nennen. Die Grundlage ist dieselbe: schnelle Website, klare Texte, strukturierte Daten. GEO legt zusätzlich Wert auf direkte Antworten, Fakten und Zahlen.',
+          'SEO gets your page high in the Google results list. GEO makes AI assistants understand your page and name it in their answer. The basis is the same: a fast website, clear texts, structured data. GEO puts extra weight on direct answers, facts and figures.',
+          'SEO поднимает ваш сайт в списке результатов Google. GEO делает так, чтобы ИИ-помощники понимали сайт и называли его в ответе. Основа общая: быстрый сайт, понятные тексты, структурированные данные. В GEO дополнительно важны прямые ответы, факты и цифры.',
+          'SEO піднімає ваш сайт у списку результатів Google. GEO робить так, щоб ШІ-помічники розуміли сайт і називали його у відповіді. Основа спільна: швидкий сайт, зрозумілі тексти, структуровані дані. У GEO додатково важливі прямі відповіді, факти та цифри.'
+        ),
+      ],
+      [
+        t('Brauche ich eine deutsche Website, wenn meine Kunden Russisch sprechen?', 'Do I need a German website if my customers speak Russian?', 'Нужен ли сайт на немецком, если мои клиенты говорят по-русски?', 'Чи потрібен сайт німецькою, якщо мої клієнти говорять українською?'),
+        t(
+          'Wenn Ihre Kunden ausschließlich über Empfehlungen in der Community kommen, reicht oft eine russischsprachige Seite. Sobald Kunden Sie über Google finden sollen, braucht es deutsche Seiten, weil die meisten Suchanfragen in Deutschland auf Deutsch gestellt werden.',
+          'If your customers come only through recommendations in the community, a Russian-language page is often enough. As soon as customers should find you via Google, you need German pages, because most searches in Germany are in German.',
+          'Если клиенты приходят только по рекомендациям внутри русскоязычного сообщества, часто хватает страницы на русском. Как только вас должны находить через Google, нужны страницы на немецком: большинство запросов в Германии задают по-немецки.',
+          'Якщо клієнти приходять лише за рекомендаціями всередині україномовної спільноти, часто вистачає сторінки українською. Щойно вас мають знаходити через Google, потрібні сторінки німецькою: більшість запитів у Німеччині ставлять німецькою.'
+        ),
+      ],
+      [
+        t('Was ist GEO und brauche ich das?', 'What is GEO and do I need it?', 'Что такое GEO и нужно ли оно мне?', 'Що таке GEO і чи потрібне воно мені?'),
+        t(
+          'GEO (Generative Engine Optimization) bedeutet: Website und Daten so aufbereiten, dass ChatGPT, Gemini, Perplexity und Google AI Overviews Ihren Betrieb verstehen und als Quelle nennen können. Für lokale Betriebe gehört es heute zu gutem SEO dazu.',
+          'GEO (Generative Engine Optimization) means preparing your website and data so that ChatGPT, Gemini, Perplexity and Google AI Overviews understand your business and can cite it as a source. For local businesses it is now part of good SEO.',
+          'GEO (Generative Engine Optimization) — это подготовка сайта и данных так, чтобы ChatGPT, Gemini, Perplexity и Google AI Overviews понимали вашу фирму и могли назвать её в ответе. Для местного бизнеса это сегодня часть нормального SEO.',
+          'GEO (Generative Engine Optimization) — це підготовка сайту й даних так, щоб ChatGPT, Gemini, Perplexity і Google AI Overviews розуміли вашу фірму та могли назвати її у відповіді. Для місцевого бізнесу це сьогодні частина нормального SEO.'
+        ),
+      ],
+      [
+        t('Arbeiten Sie nur in Dresden?', 'Do you only work in Dresden?', 'Вы работаете только в Дрездене?', 'Ви працюєте лише в Дрездені?'),
+        t(
+          'Online für Betriebe in ganz Deutschland. Termine vor Ort sind in Dresden und Umgebung nach Absprache möglich.',
+          'Online for businesses all over Germany. Meetings on site are possible in and around Dresden by arrangement.',
+          'Онлайн — для фирм по всей Германии. Встреча на месте — в Дрездене и окрестностях, по договорённости.',
+          'Онлайн — для фірм по всій Німеччині. Зустріч на місці — у Дрездені й околицях, за домовленістю.'
+        ),
+      ],
+      [
+        t('In welcher Sprache stimmen wir uns ab?', 'Which language do we communicate in?', 'На каком языке мы общаемся?', 'Якою мовою ми спілкуємося?'),
+        t(
+          'Auf Russisch oder Ukrainisch, schriftlich per WhatsApp oder E-Mail. Deutsch und Englisch sind ebenfalls möglich.',
+          'In Russian or Ukrainian, in writing via WhatsApp or email. German and English are also possible.',
+          'На русском или украинском, письменно в WhatsApp или по почте. Можно также на немецком и английском.',
+          'Українською або російською, письмово у WhatsApp або поштою. Можна також німецькою та англійською.'
+        ),
+      ],
+    ],
+  },
 ];
