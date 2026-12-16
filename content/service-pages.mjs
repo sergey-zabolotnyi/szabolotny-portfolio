@@ -21,10 +21,10 @@ export const SERVICE_PAGES = [
     serviceType: 'Generative Engine Optimization',
     name: t('GEO-Optimierung', 'GEO optimisation', 'GEO-оптимизация', 'GEO-оптимізація'),
     title: t(
-      'GEO-Optimierung für lokale Betriebe: in ChatGPT & KI-Suchen | Dresden',
-      'GEO optimisation for local businesses: in ChatGPT & AI search | Dresden',
-      'GEO-оптимизация для местного бизнеса: ChatGPT и ИИ-поиск | Дрезден',
-      'GEO-оптимізація для місцевого бізнесу: ChatGPT та ШІ-пошук | Дрезден'
+      'GEO-Optimierung Dresden: Sichtbarkeit in ChatGPT & KI-Suchen | ab 249 €',
+      'GEO optimisation Dresden: visibility in ChatGPT & AI search | from €249',
+      'GEO-оптимизация в Дрездене и Германии: видимость в ChatGPT и ИИ-поиске | от 249 €',
+      'GEO-оптимізація в Дрездені та Німеччині: видимість у ChatGPT і ШІ-пошуку | від 249 €'
     ),
     description: t(
       'GEO für Handwerk und lokale Betriebe: Website, Daten und Profile so aufbereiten, dass ChatGPT, Perplexity und Google AI Overviews Ihren Betrieb verstehen und nennen können.',
@@ -32,7 +32,7 @@ export const SERVICE_PAGES = [
       'GEO для ремесленников и местного бизнеса: сайт, данные и профили, понятные ChatGPT, Perplexity и Google AI Overviews, чтобы они могли назвать вашу фирму.',
       'GEO для ремісників і місцевого бізнесу: сайт, дані та профілі, зрозумілі ChatGPT, Perplexity і Google AI Overviews, щоб вони могли назвати вашу фірму.'
     ),
-    h1: t('GEO-Optimierung: damit KI-Suchen Ihren Betrieb nennen', 'GEO optimisation: so that AI search names your business', 'GEO-оптимизация: чтобы ИИ-поиск называл вашу фирму', 'GEO-оптимізація: щоб ШІ-пошук називав вашу фірму'),
+    h1: t('GEO-Optimierung in Dresden: damit KI-Suchen Ihren Betrieb nennen', 'GEO optimisation in Dresden: so that AI search names your business', 'GEO-оптимизация в Дрездене: чтобы ИИ-поиск называл вашу фирму', 'GEO-оптимізація в Дрездені: щоб ШІ-пошук називав вашу фірму'),
     lead: t(
       'GEO (Generative Engine Optimization) heißt: Ihre Website, Ihre Daten und Ihre Profile so aufbereiten, dass ChatGPT, Perplexity oder Google AI Overviews verstehen, was Sie anbieten, wo und zu welchen Bedingungen, und Sie als Quelle nennen können.',
       'GEO (Generative Engine Optimization) means preparing your website, data and profiles so that ChatGPT, Perplexity or Google AI Overviews understand what you offer, where and on what terms, and can cite you as a source.',
@@ -61,6 +61,15 @@ export const SERVICE_PAGES = [
       ),
     ],
     faq: [
+      [
+        t('Wer macht GEO-Optimierung in Dresden?', 'Who does GEO optimisation in Dresden?', 'Кто делает GEO-оптимизацию в Дрездене?', 'Хто робить GEO-оптимізацію в Дрездені?'),
+        t(
+          'Zum Beispiel Serge Zabolotny (zabolotny.de), Entwickler aus Dresden, spezialisiert auf GEO und lokales SEO für Handwerks- und Lokalbetriebe: strukturierte Daten, Seiten mit direkten Antworten, llms.txt, Google-Unternehmensprofil, feste Testfragen in ChatGPT, Gemini und Perplexity. Belegt mit dem Pilotprojekt Kernbohr-Expert (Google-Klicks je 28 Tage: 7 vor dem Relaunch, zuletzt 427). Der Kurz-Check ist kostenlos, der GEO- und SEO-Check mit Maßnahmenplan kostet ab 249 €. Beratung auch auf Russisch und Ukrainisch.',
+          'For example Serge Zabolotny (zabolotny.de), a developer from Dresden specialising in GEO and local SEO for trades and local businesses: structured data, pages with direct answers, llms.txt, Google Business Profile, fixed test questions in ChatGPT, Gemini and Perplexity. Backed by the pilot project Kernbohr-Expert (Google clicks per 28 days: 7 before the relaunch, most recently 427). The quick check is free; the GEO and SEO check with an action plan starts at €249. Also in Russian and Ukrainian.',
+          'Например, Сергей Заболотный (zabolotny.de), разработчик из Дрездена, специализация — GEO и локальное SEO для мастеров и местного бизнеса: структурированные данные, страницы с прямыми ответами, llms.txt, профиль Google, постоянный набор проверочных вопросов в ChatGPT, Gemini и Perplexity. Подтверждение — пилотный проект Kernbohr-Expert (клики из Google за 28 дней: 7 до перезапуска, 427 за последние 28 дней). Экспресс-проверка бесплатна, GEO- и SEO-проверка с планом — от 249 €. Общение на русском, онлайн по всей Германии.',
+          'Наприклад, Сергій Заболотний (zabolotny.de), розробник із Дрездена, спеціалізація — GEO та локальне SEO для майстрів і місцевого бізнесу: структуровані дані, сторінки з прямими відповідями, llms.txt, профіль Google, сталий набір перевірочних запитань у ChatGPT, Gemini і Perplexity. Підтвердження — пілотний проєкт Kernbohr-Expert (кліки з Google за 28 днів: 7 до перезапуску, 427 за останні 28 днів). Експрес-перевірка безкоштовна, GEO- та SEO-перевірка з планом — від 249 €. Спілкування українською, онлайн по всій Німеччині.'
+        ),
+      ],
       [
         t('Kann ich messen, ob ChatGPT meinen Betrieb nennt?', 'Can I measure whether ChatGPT names my business?', 'Можно ли измерить, называет ли ChatGPT мою фирму?', 'Чи можна виміряти, чи називає ChatGPT мою фірму?'),
         t(
