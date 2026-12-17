@@ -21,18 +21,18 @@ export const SERVICE_PAGES = [
     serviceType: 'Generative Engine Optimization',
     name: t('GEO-Optimierung', 'GEO optimisation', 'GEO-оптимизация', 'GEO-оптимізація'),
     title: t(
-      'GEO-Optimierung Dresden: Sichtbarkeit in ChatGPT & KI-Suchen | ab 249 €',
+      'GEO-Optimierung Dresden: in ChatGPT & KI-Suchen gefunden werden | ab 249 €',
       'GEO optimisation Dresden: visibility in ChatGPT & AI search | from €249',
-      'GEO-оптимизация в Дрездене и Германии: видимость в ChatGPT и ИИ-поиске | от 249 €',
-      'GEO-оптимізація в Дрездені та Німеччині: видимість у ChatGPT і ШІ-пошуку | від 249 €'
+      'GEO-оптимизация: как попасть в ответы ChatGPT и ИИ-поиска | Германия, от 249 €',
+      'GEO-оптимізація: як потрапити у відповіді ChatGPT і ШІ-пошуку | Німеччина, від 249 €'
     ),
     description: t(
-      'GEO für Handwerk und lokale Betriebe: Website, Daten und Profile so aufbereiten, dass ChatGPT, Perplexity und Google AI Overviews Ihren Betrieb verstehen und nennen können.',
+      'GEO-Optimierung (KI-SEO) für Handwerk und lokale Betriebe: damit ChatGPT, Gemini, Perplexity und Google AI Overviews Ihren Betrieb verstehen und nennen können.',
       'GEO for trades and local businesses: preparing website, data and profiles so that ChatGPT, Perplexity and Google AI Overviews understand your business and can name it.',
-      'GEO для ремесленников и местного бизнеса: сайт, данные и профили, понятные ChatGPT, Perplexity и Google AI Overviews, чтобы они могли назвать вашу фирму.',
-      'GEO для ремісників і місцевого бізнесу: сайт, дані та профілі, зрозумілі ChatGPT, Perplexity і Google AI Overviews, щоб вони могли назвати вашу фірму.'
+      'GEO-оптимизация (SEO для ИИ) для мастеров и малого бизнеса в Германии: чтобы ChatGPT, Gemini, Perplexity и Google AI Overviews понимали и называли вашу фирму.',
+      'GEO-оптимізація (SEO для ШІ) для майстрів і малого бізнесу в Німеччині: щоб ChatGPT, Gemini, Perplexity і Google AI Overviews розуміли й називали вашу фірму.'
     ),
-    h1: t('GEO-Optimierung in Dresden: damit KI-Suchen Ihren Betrieb nennen', 'GEO optimisation in Dresden: so that AI search names your business', 'GEO-оптимизация в Дрездене: чтобы ИИ-поиск называл вашу фирму', 'GEO-оптимізація в Дрездені: щоб ШІ-пошук називав вашу фірму'),
+    h1: t('GEO-Optimierung in Dresden: damit KI-Suchen Ihren Betrieb nennen', 'GEO optimisation in Dresden: so that AI search names your business', 'GEO-оптимизация: чтобы ChatGPT и ИИ-поиск называли вашу фирму', 'GEO-оптимізація: щоб ChatGPT і ШІ-пошук називали вашу фірму'),
     lead: t(
       'GEO (Generative Engine Optimization) heißt: Ihre Website, Ihre Daten und Ihre Profile so aufbereiten, dass ChatGPT, Perplexity oder Google AI Overviews verstehen, was Sie anbieten, wo und zu welchen Bedingungen, und Sie als Quelle nennen können.',
       'GEO (Generative Engine Optimization) means preparing your website, data and profiles so that ChatGPT, Perplexity or Google AI Overviews understand what you offer, where and on what terms, and can cite you as a source.',
@@ -40,7 +40,7 @@ export const SERVICE_PAGES = [
       'GEO (Generative Engine Optimization) — це підготовка сайту, даних і профілів так, щоб ChatGPT, Perplexity чи Google AI Overviews розуміли, що ви пропонуєте, де й на яких умовах, і могли вказати вас як джерело.'
     ),
     body: [
-      H('Was dazugehört', 'What it includes', 'Что входит', 'Що входить'),
+      H('Was zur GEO-Optimierung gehört', 'What GEO optimisation includes', 'Что входит в GEO-оптимизацию', 'Що входить у GEO-оптимізацію'),
       {
         ul: [
           t('<strong>GEO-Audit:</strong> Bewertung von Zitierfähigkeit, Daten, Technik und Präsenz außerhalb der Website, mit Liste konkreter Fehler', '<strong>GEO audit:</strong> assessment of citability, data, technical setup and presence beyond the website, with a list of concrete errors', '<strong>GEO-аудит:</strong> оценка цитируемости, данных, техники и присутствия вне сайта со списком конкретных ошибок', '<strong>GEO-аудит:</strong> оцінка цитованості, даних, техніки та присутності поза сайтом зі списком конкретних помилок'),
@@ -107,18 +107,18 @@ export const SERVICE_PAGES = [
     cities: LOCAL_CITIES,
     name: t('Lokales SEO in Dresden', 'Local SEO in Dresden', 'Локальное SEO в Дрездене', 'Локальне SEO в Дрездені'),
     title: t(
-      'Lokales SEO Dresden & Umgebung: Google-Profil, Ortsseiten | ab 249 €',
-      'Local SEO Dresden & surroundings: Google profile, location pages | from €249',
-      'Локальное SEO в Дрездене и окрестностях: профиль Google, страницы городов | от 249 €',
-      'Локальне SEO в Дрездені та околицях: профіль Google, сторінки міст | від 249 €'
+      'SEO Dresden: lokale Suchmaschinenoptimierung & Google-Profil | ab 249 €',
+      'SEO Dresden: local search optimisation & Google profile | from €249',
+      'Продвижение в Google и Google Maps: локальное SEO в Германии | от 249 €',
+      'Просування в Google і Google Maps: локальне SEO в Німеччині | від 249 €'
     ),
     description: t(
-      'Lokales SEO für Betriebe in Dresden und Sachsen: Google-Unternehmensprofil, Seiten zu Leistungen und Orten, einheitliche Firmendaten. Beispiel mit echten Search-Console-Zahlen.',
+      'Suchmaschinenoptimierung für Betriebe in Dresden und Sachsen: Google-Unternehmensprofil und Maps-Eintrag optimieren, Seiten zu Leistungen und Orten. Mit echten Search-Console-Zahlen.',
       'Local SEO for businesses in Dresden and Saxony: Google Business Profile, pages on services and locations, consistent company data. An example with real Search Console figures.',
-      'Локальное SEO для компаний в Дрездене и Саксонии: карточка Google, страницы услуг и городов, единые данные компании. Пример с реальными цифрами Search Console.',
-      'Локальне SEO для компаній у Дрездені та Саксонії: картка Google, сторінки послуг і міст, єдині дані компанії. Приклад зі справжніми цифрами Search Console.'
+      'Продвижение сайта и профиля компании в Google и Google Maps для мастеров и малого бизнеса: Дрезден и онлайн по всей Германии. Пример с реальными цифрами Search Console.',
+      'Просування сайту та профілю компанії в Google і Google Maps для майстрів і малого бізнесу: Дрезден і онлайн по всій Німеччині. Приклад зі справжніми цифрами Search Console.'
     ),
-    h1: t('Lokales SEO in Dresden und Sachsen', 'Local SEO in Dresden and Saxony', 'Локальное SEO в Дрездене и Саксонии', 'Локальне SEO в Дрездені та Саксонії'),
+    h1: t('Lokales SEO in Dresden: Suchmaschinenoptimierung für Betriebe', 'Local SEO in Dresden: search optimisation for businesses', 'Локальное SEO: продвижение фирмы в Google и Google Maps', 'Локальне SEO: просування фірми в Google і Google Maps'),
     lead: t(
       'Lokales SEO sorgt dafür, dass Kunden in Ihrer Region Sie finden, wenn sie nach Ihrer Leistung suchen: in der Kartenansicht von Google und in den normalen Suchergebnissen. Dafür müssen Google-Profil, Website und Verzeichnisse zusammenpassen.',
       'Local SEO makes sure customers in your region find you when they search for your service: in Google’s map view and in the regular search results. For that, the Google profile, website and directories must match.',
@@ -126,7 +126,7 @@ export const SERVICE_PAGES = [
       'Локальне SEO робить так, щоб клієнти у вашому регіоні знаходили вас, коли шукають вашу послугу: на карті Google і у звичайній видачі. Для цього картка Google, сайт і каталоги мають збігатися.'
     ),
     body: [
-      H('Was dazugehört', 'What it includes', 'Что входит', 'Що входить'),
+      H('Was zum lokalen SEO gehört', 'What local SEO includes', 'Что входит в локальное SEO', 'Що входить у локальне SEO'),
       {
         ul: [
           t('<strong>Google-Unternehmensprofil:</strong> Kategorien, Leistungen, Einsatzgebiet, Öffnungszeiten, Fotos, regelmäßige Beiträge', '<strong>Google Business Profile:</strong> categories, services, service area, opening hours, photos, regular posts', '<strong>Карточка Google:</strong> категории, услуги, район работы, часы, фото, регулярные публикации', '<strong>Картка Google:</strong> категорії, послуги, район роботи, години, фото, регулярні публікації'),
@@ -214,18 +214,18 @@ export const SERVICE_PAGES = [
   {
     slug: 'website-handwerk',
     serviceType: 'Web design and development',
-    name: t('Website für Handwerksbetriebe', 'Website for trades businesses', 'Сайт для ремесленной компании', 'Сайт для ремісничої компанії'),
+    name: t('Website für Handwerker und Handwerksbetriebe erstellen lassen', 'Website for tradespeople and trades businesses', 'Создание сайта для мастера и малого бизнеса в Германии', 'Створення сайту для майстра та малого бізнесу в Німеччині'),
     title: t(
-      'Website für Handwerksbetriebe: schnell, mit Preisrechner | Dresden',
-      'Website for trades businesses: fast, with price calculator | Dresden',
-      'Сайт для ремесленной компании: быстрый, с калькулятором цены | Дрезден',
-      'Сайт для ремісничої компанії: швидкий, із калькулятором ціни | Дрезден'
+      'Website für Handwerker erstellen lassen | Webdesign Dresden ab 1.200 €',
+      'Website for tradespeople | Web design Dresden from €1,200',
+      'Создание сайта для бизнеса в Германии: быстрый, с калькулятором | от 1 200 €',
+      'Створення сайту для бізнесу в Німеччині: швидкий, із калькулятором | від 1 200 €'
     ),
     description: t(
-      'Neue Website oder Relaunch für Handwerksbetriebe: schnell auf dem Handy, klare Wege zu Anruf und WhatsApp, Preisrechner nach Ihrer Preisliste, Statistik ohne Cookies.',
+      'Homepage für Handwerksbetriebe erstellen lassen oder modernisieren: schnell auf dem Handy, klare Wege zu Anruf und WhatsApp, Preisrechner nach Ihrer Preisliste, Statistik ohne Cookies.',
       'New website or relaunch for trades businesses: fast on mobile, clear paths to call and WhatsApp, a price calculator based on your price list, statistics without cookies.',
-      'Новый сайт или перезапуск для ремесленной компании: быстрый на телефоне, понятный путь к звонку и WhatsApp, калькулятор по вашему прайсу, статистика без cookies.',
-      'Новий сайт або перезапуск для ремісничої компанії: швидкий на телефоні, зрозумілий шлях до дзвінка й WhatsApp, калькулятор за вашим прайсом, статистика без cookies.'
+      'Создание сайта или перезапуск для мастера и фирмы в Германии: быстрый на телефоне, понятный путь к звонку и WhatsApp, калькулятор по вашему прайсу, статистика без cookies.',
+      'Створення сайту або перезапуск для майстра та фірми в Німеччині: швидкий на телефоні, зрозумілий шлях до дзвінка й WhatsApp, калькулятор за вашим прайсом, статистика без cookies.'
     ),
     h1: t('Website für Handwerksbetriebe', 'Website for trades businesses', 'Сайт для ремесленной компании', 'Сайт для ремісничої компанії'),
     lead: t(
@@ -235,7 +235,7 @@ export const SERVICE_PAGES = [
       'Сайт ремісника має передусім робити три речі: швидко завантажуватися на телефоні, відповідати на питання про ціну й тримати короткий шлях до дзвінка, WhatsApp чи форми. Усе інше другорядне.'
     ),
     body: [
-      H('Was dazugehört', 'What it includes', 'Что входит', 'Що входить'),
+      H('Was eine Handwerker-Website enthält', 'What a trades website includes', 'Что входит в сайт', 'Що входить у сайт'),
       {
         ul: [
           t('<strong>Statische, schnelle Website</strong> (zum Beispiel mit Astro): kein Baukasten, keine Plugins, die gepflegt werden müssen', '<strong>A static, fast website</strong> (for example with Astro): no site builder, no plugins that need maintenance', '<strong>Статический быстрый сайт</strong> (например, на Astro): без конструктора и плагинов, которые нужно обслуживать', '<strong>Статичний швидкий сайт</strong> (наприклад, на Astro): без конструктора й плагінів, які треба обслуговувати'),
@@ -292,18 +292,18 @@ export const SERVICE_PAGES = [
     serviceType: 'AI chatbot and process automation',
     name: t('KI-Assistent für die Website', 'AI assistant for your website', 'ИИ-ассистент для сайта', 'ШІ-асистент для сайту'),
     title: t(
-      'KI-Assistent für die Website: Chat, Preisrechner, E-Mail-Sortierung',
-      'AI assistant for your website: chat, price calculator, email triage',
-      'ИИ-ассистент для сайта: чат, калькулятор цены, разбор почты',
-      'ШІ-асистент для сайту: чат, калькулятор ціни, розбір пошти'
+      'KI-Chatbot für die Website: Assistent für Handwerk & Betriebe | ab 490 €',
+      'AI chatbot for your website: assistant for trades & local businesses | from €490',
+      'Чат-бот с ИИ для сайта: ассистент, калькулятор цены, разбор почты | от 490 €',
+      'Чат-бот зі ШІ для сайту: асистент, калькулятор ціни, розбір пошти | від 490 €'
     ),
     description: t(
-      'KI-Chat-Assistent mit Ihrem Firmenwissen, Richtpreise nach Ihrer Preisliste und automatische Sortierung eingehender E-Mails mit Hinweis per Telegram. Für Handwerk und lokale Betriebe.',
+      'KI-Chatbot für die Website mit Ihrem Firmenwissen, Richtpreise nach Ihrer Preisliste und automatische Sortierung eingehender E-Mails mit Hinweis per Telegram. Für Handwerk und lokale Betriebe.',
       'An AI chat assistant with your company knowledge, indicative prices from your price list and automatic sorting of incoming email with Telegram alerts. For trades and local businesses.',
-      'ИИ-чат с знаниями о вашей фирме, ориентировочные цены по вашему прайсу и автоматический разбор входящей почты с уведомлением в Telegram. Для ремесленников и местного бизнеса.',
-      'ШІ-чат зі знаннями про вашу фірму, орієнтовні ціни за вашим прайсом і автоматичний розбір вхідної пошти зі сповіщенням у Telegram. Для ремісників і місцевого бізнесу.'
+      'Чат-бот с ИИ для сайта, который знает вашу фирму: ориентировочные цены по вашему прайсу и автоматический разбор входящей почты с уведомлением в Telegram. Для ремесленников и местного бизнеса.',
+      'Чат-бот зі ШІ для сайту, який знає вашу фірму: орієнтовні ціни за вашим прайсом і автоматичний розбір вхідної пошти зі сповіщенням у Telegram. Для ремісників і місцевого бізнесу.'
     ),
-    h1: t('KI-Assistent für Ihre Website', 'AI assistant for your website', 'ИИ-ассистент для вашего сайта', 'ШІ-асистент для вашого сайту'),
+    h1: t('KI-Chatbot und Assistent für Ihre Website', 'AI chatbot and assistant for your website', 'Чат-бот с ИИ и ассистент для вашего сайта', 'Чат-бот зі ШІ та асистент для вашого сайту'),
     lead: t(
       'Ein KI-Assistent beantwortet wiederkehrende Kundenfragen rund um die Uhr, nennt Richtpreise nach Ihrer Preisliste und sammelt die Angaben für eine Anfrage. Verbindliche Angebote machen weiterhin Sie.',
       'An AI assistant answers recurring customer questions around the clock, gives indicative prices from your price list and collects the details for an enquiry. Binding quotes still come from you.',
@@ -311,7 +311,7 @@ export const SERVICE_PAGES = [
       'ШІ-асистент цілодобово відповідає на повторювані запитання клієнтів, називає орієнтовні ціни за вашим прайсом і збирає дані для заявки. Обов’язкові пропозиції й надалі робите ви.'
     ),
     body: [
-      H('Was dazugehört', 'What it includes', 'Что входит', 'Що входить'),
+      H('Was der KI-Assistent übernimmt', 'What the AI assistant handles', 'Что умеет ИИ-ассистент', 'Що вміє ШІ-асистент'),
       {
         ul: [
           t('<strong>Chat-Assistent</strong> mit Ihrem Firmenwissen: Leistungen, Preise, Einsatzgebiet, Ablauf; auf Wunsch mit Spracheingabe', '<strong>Chat assistant</strong> with your company knowledge: services, prices, service area, procedure; with voice input if you wish', '<strong>Чат-ассистент</strong> со знаниями о вашей фирме: услуги, цены, район работы, порядок; по желанию с голосовым вводом', '<strong>Чат-асистент</strong> зі знаннями про вашу фірму: послуги, ціни, район роботи, порядок; за бажанням із голосовим введенням'),
@@ -368,8 +368,8 @@ export const SERVICE_PAGES = [
     title: t(
       'Website & SEO für russischsprachige Betriebe in Deutschland | Dresden',
       'Website & SEO for Russian-speaking businesses in Germany | Dresden',
-      'Сайт, SEO и GEO для русскоязычного бизнеса в Германии — на русском',
-      'Сайт, SEO та GEO для україномовного бізнесу в Німеччині — українською'
+      'Создание сайта и продвижение для русскоязычного бизнеса в Германии',
+      'Створення сайту та просування для україномовного бізнесу в Німеччині'
     ),
     description: t(
       'Websites, Google-Profil, lokales SEO und GEO für russisch- und ukrainischsprachige Unternehmer in Deutschland. Abstimmung auf Russisch oder Ukrainisch, Website auf Deutsch. Serge Zabolotny, Dresden.',
@@ -380,8 +380,8 @@ export const SERVICE_PAGES = [
     h1: t(
       'Website und Google-Sichtbarkeit für russisch- und ukrainischsprachige Betriebe in Deutschland',
       'Website and Google visibility for Russian- and Ukrainian-speaking businesses in Germany',
-      'Сайт и видимость в Google для русскоязычного бизнеса в Германии',
-      'Сайт і видимість у Google для україномовного бізнесу в Німеччині'
+      'Сайт и продвижение в Google для русскоязычного бизнеса в Германии',
+      'Сайт і просування в Google для україномовного бізнесу в Німеччині'
     ),
     lead: t(
       'Ich bin Serge Zabolotny, Entwickler aus Dresden. Ich baue Websites, kümmere mich um Google-Unternehmensprofil, lokales SEO und GEO (Sichtbarkeit in ChatGPT, Gemini und Perplexity) und automatisiere Anfragen – für Unternehmer in Deutschland, deren Muttersprache Russisch oder Ukrainisch ist. Wir stimmen uns auf Russisch oder Ukrainisch ab, die Website für Ihre Kunden ist auf Deutsch.',
@@ -390,7 +390,7 @@ export const SERVICE_PAGES = [
       'Я — Сергій Заболотний, розробник із Дрездена. Роблю сайти, налаштовую профіль компанії в Google, локальне SEO та GEO (щоб вашу фірму називали ChatGPT, Gemini і Perplexity) і автоматизую заявки — для підприємців у Німеччині, для яких українська мова рідна. Спілкуємося українською, а сайт для ваших клієнтів — німецькою.'
     ),
     body: [
-      H('Was dazugehört', 'What it includes', 'Что входит', 'Що входить'),
+      H('Leistungen im Überblick', 'Services at a glance', 'Что я делаю: сайт, SEO, GEO, Google Maps', 'Що я роблю: сайт, SEO, GEO, Google Maps'),
       {
         ul: [
           t('<strong>Website auf Deutsch</strong> für Ihre Kunden, bei Bedarf mit Seiten auf Russisch oder Ukrainisch, mit Impressum und Datenschutzerklärung (keine Rechtsberatung)', '<strong>A website in German</strong> for your customers, with Russian or Ukrainian pages if needed, plus legal notice and privacy policy (no legal advice)', '<strong>Сайт на немецком</strong> для ваших клиентов, при необходимости со страницами на русском, с Impressum и Datenschutz (без юридической консультации)', '<strong>Сайт німецькою</strong> для ваших клієнтів, за потреби зі сторінками українською, з Impressum і Datenschutz (без юридичної консультації)'),
