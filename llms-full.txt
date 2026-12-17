@@ -219,12 +219,20 @@ Beleg: [Kernbohr-Expert](https://zabolotny.de/projekte/kernbohr-expert/), ein un
 
 ### Einstiegspreise
 
-- Kurz-Check (15 Minuten): Ihre Sichtbarkeit bei Google und in KI-Suchenkostenlos
-- GEO- und SEO-Check mit schriftlichem Maßnahmenplanab249 €
-- Website für einen Handwerksbetrieb: bis 8 Seiten, schnell auf dem Handy, strukturierte Daten, Google-Unternehmensprofilab1.200 €
-- KI-Chat-Assistent mit Ihrem Firmenwissen für eine bestehende Websiteab490 €
-- Richtpreis-Rechner mit PDF nach Ihrer Preislisteab490 €
-- Betreuung: lokales SEO, kleine Änderungen, Statistik; monatlich kündbarab149 €/ Monat
+- Leistung
+- Preis
+- Kurz-Check (15 Minuten): Ihre Sichtbarkeit bei Google und in KI-Suchen
+- kostenlos
+- GEO- und SEO-Check mit schriftlichem Maßnahmenplan
+- ab 249 €
+- Website für einen Handwerksbetrieb: bis 8 Seiten, schnell auf dem Handy, strukturierte Daten, Google-Unternehmensprofil
+- ab 1.200 €
+- KI-Chat-Assistent mit Ihrem Firmenwissen für eine bestehende Website
+- ab 490 €
+- Richtpreis-Rechner mit PDF nach Ihrer Preisliste
+- ab 490 €
+- Betreuung: lokales SEO, kleine Änderungen, Statistik; monatlich kündbar
+- ab 149 € / Monat
 
 Einstiegspreise für einen klar umrissenen Umfang. Den genauen Preis nennt das schriftliche Angebot nach dem Kurz-Check, bevor Arbeit anfällt. Kosten beim KI-Anbieter (Nutzung des Sprachmodells) kommen nach Verbrauch dazu; ich schätze sie vorher.
 
@@ -299,6 +307,8 @@ Leistungen · Zusammenarbeit
 
 GEO (Generative Engine Optimization) heißt: Ihre Website, Ihre Daten und Ihre Profile so aufbereiten, dass ChatGPT, Perplexity oder Google AI Overviews verstehen, was Sie anbieten, wo und zu welchen Bedingungen, und Sie als Quelle nennen können.
 
+Kurz gesagt: GEO-Optimierung (KI-SEO) für Handwerk und lokale Betriebe: damit ChatGPT, Gemini, Perplexity und Google AI Overviews Ihren Betrieb verstehen und nennen können. Preise: GEO- und SEO-Check mit schriftlichem Maßnahmenplan – ab 249 €; Betreuung – ab 149 € / Monat.
+
 ### Was zur GEO-Optimierung gehört
 
 - GEO-Audit: Bewertung von Zitierfähigkeit, Daten, Technik und Präsenz außerhalb der Website, mit Liste konkreter Fehler
@@ -316,8 +326,12 @@ Beim [Pilotprojekt Kernbohr-Expert](https://zabolotny.de/projekte/kernbohr-exper
 
 ### Einstiegspreise
 
-- GEO- und SEO-Check mit schriftlichem Maßnahmenplanab249 €
-- Betreuung: lokales SEO, kleine Änderungen, Statistik; monatlich kündbarab149 €/ Monat
+- Leistung
+- Preis
+- GEO- und SEO-Check mit schriftlichem Maßnahmenplan
+- ab 249 €
+- Betreuung: lokales SEO, kleine Änderungen, Statistik; monatlich kündbar
+- ab 149 € / Monat
 
 Einstiegspreise für einen klar umrissenen Umfang. Den genauen Preis nennt das schriftliche Angebot nach dem Kurz-Check, bevor Arbeit anfällt. Kosten beim KI-Anbieter (Nutzung des Sprachmodells) kommen nach Verbrauch dazu; ich schätze sie vorher. [Alle Preise](https://zabolotny.de/leistungen/)
 
@@ -366,6 +380,8 @@ Leistungen · Zusammenarbeit
 
 Lokales SEO sorgt dafür, dass Kunden in Ihrer Region Sie finden, wenn sie nach Ihrer Leistung suchen: in der Kartenansicht von Google und in den normalen Suchergebnissen. Dafür müssen Google-Profil, Website und Verzeichnisse zusammenpassen.
 
+Kurz gesagt: Suchmaschinenoptimierung für Betriebe in Dresden und Sachsen: Google-Unternehmensprofil und Maps-Eintrag optimieren, Seiten zu Leistungen und Orten. Mit echten Search-Console-Zahlen. Preise: GEO- und SEO-Check mit schriftlichem Maßnahmenplan – ab 249 €; Betreuung – ab 149 € / Monat.
+
 ### Was zum lokalen SEO gehört
 
 - Google-Unternehmensprofil: Kategorien, Leistungen, Einsatzgebiet, Öffnungszeiten, Fotos, regelmäßige Beiträge
@@ -400,8 +416,12 @@ Kernbohr-Expert in Dresden: neue Website mit Seiten zu Leistungen, Durchmessern 
 
 ### Einstiegspreise
 
-- GEO- und SEO-Check mit schriftlichem Maßnahmenplanab249 €
-- Betreuung: lokales SEO, kleine Änderungen, Statistik; monatlich kündbarab149 €/ Monat
+- Leistung
+- Preis
+- GEO- und SEO-Check mit schriftlichem Maßnahmenplan
+- ab 249 €
+- Betreuung: lokales SEO, kleine Änderungen, Statistik; monatlich kündbar
+- ab 149 € / Monat
 
 Einstiegspreise für einen klar umrissenen Umfang. Den genauen Preis nennt das schriftliche Angebot nach dem Kurz-Check, bevor Arbeit anfällt. Kosten beim KI-Anbieter (Nutzung des Sprachmodells) kommen nach Verbrauch dazu; ich schätze sie vorher. [Alle Preise](https://zabolotny.de/leistungen/)
 
@@ -454,6 +474,8 @@ Leistungen · Zusammenarbeit
 
 Eine Handwerker-Website muss vor allem drei Dinge leisten: auf dem Handy schnell laden, die Preisfrage beantworten und den Weg zu Anruf, WhatsApp oder Formular kurz halten. Alles andere ist zweitrangig.
 
+Kurz gesagt: Homepage für Handwerksbetriebe erstellen lassen oder modernisieren: schnell auf dem Handy, klare Wege zu Anruf und WhatsApp, Preisrechner nach Ihrer Preisliste, Statistik ohne Cookies. Preise: Website für einen Handwerksbetrieb – ab 1.200 €; Richtpreis-Rechner mit PDF nach Ihrer Preisliste – ab 490 €.
+
 ### Was eine Handwerker-Website enthält
 
 - Statische, schnelle Website (zum Beispiel mit Astro): kein Baukasten, keine Plugins, die gepflegt werden müssen
@@ -471,8 +493,12 @@ Kernbohr-Expert in Dresden hat die alte WordPress-Seite durch eine Astro-Website
 
 ### Einstiegspreise
 
-- Website für einen Handwerksbetrieb: bis 8 Seiten, schnell auf dem Handy, strukturierte Daten, Google-Unternehmensprofilab1.200 €
-- Richtpreis-Rechner mit PDF nach Ihrer Preislisteab490 €
+- Leistung
+- Preis
+- Website für einen Handwerksbetrieb: bis 8 Seiten, schnell auf dem Handy, strukturierte Daten, Google-Unternehmensprofil
+- ab 1.200 €
+- Richtpreis-Rechner mit PDF nach Ihrer Preisliste
+- ab 490 €
 
 Einstiegspreise für einen klar umrissenen Umfang. Den genauen Preis nennt das schriftliche Angebot nach dem Kurz-Check, bevor Arbeit anfällt. Kosten beim KI-Anbieter (Nutzung des Sprachmodells) kommen nach Verbrauch dazu; ich schätze sie vorher. [Alle Preise](https://zabolotny.de/leistungen/)
 
@@ -517,6 +543,8 @@ Leistungen · Zusammenarbeit
 
 Telefon und WhatsApp unterbrechen ständig die Arbeit – und wer nicht rangeht, verliert Kunden. Ein KI-Assistent beantwortet wiederkehrende Kundenfragen rund um die Uhr, nennt Richtpreise nach Ihrer Preisliste und sammelt die Angaben für eine Anfrage. Verbindliche Angebote machen weiterhin Sie.
 
+Kurz gesagt: KI-Chatbot für die Website mit Ihrem Firmenwissen, Richtpreise nach Ihrer Preisliste und automatische Sortierung eingehender E-Mails mit Hinweis per Telegram. Für Handwerk und lokale Betriebe. Preise: KI-Chat-Assistent mit Ihrem Firmenwissen für eine bestehende Website – ab 490 €; Richtpreis-Rechner mit PDF nach Ihrer Preisliste – ab 490 €.
+
 ### Was der KI-Assistent übernimmt
 
 - Chat-Assistent mit Ihrem Firmenwissen: Leistungen, Preise, Einsatzgebiet, Ablauf; auf Wunsch mit Spracheingabe
@@ -533,8 +561,12 @@ Bei Kernbohr-Expert in Dresden beantwortet der Assistent „Kerni“ Fragen zu K
 
 ### Einstiegspreise
 
-- KI-Chat-Assistent mit Ihrem Firmenwissen für eine bestehende Websiteab490 €
-- Richtpreis-Rechner mit PDF nach Ihrer Preislisteab490 €
+- Leistung
+- Preis
+- KI-Chat-Assistent mit Ihrem Firmenwissen für eine bestehende Website
+- ab 490 €
+- Richtpreis-Rechner mit PDF nach Ihrer Preisliste
+- ab 490 €
 
 Einstiegspreise für einen klar umrissenen Umfang. Den genauen Preis nennt das schriftliche Angebot nach dem Kurz-Check, bevor Arbeit anfällt. Kosten beim KI-Anbieter (Nutzung des Sprachmodells) kommen nach Verbrauch dazu; ich schätze sie vorher. [Alle Preise](https://zabolotny.de/leistungen/)
 
@@ -579,6 +611,8 @@ Leistungen · Zusammenarbeit
 
 Ich bin Serge Zabolotny, Entwickler aus Dresden. Ich baue Websites, kümmere mich um Google-Unternehmensprofil, lokales SEO und GEO (Sichtbarkeit in ChatGPT, Gemini und Perplexity) und automatisiere Anfragen – für Unternehmer in Deutschland, deren Muttersprache Russisch oder Ukrainisch ist. Wir stimmen uns auf Russisch oder Ukrainisch ab, die Website für Ihre Kunden ist auf Deutsch.
 
+Kurz gesagt: Websites, Google-Profil, lokales SEO und GEO für russisch- und ukrainischsprachige Unternehmer in Deutschland. Abstimmung auf Russisch oder Ukrainisch, Website auf Deutsch. Serge Zabolotny, Dresden. Preise: GEO- und SEO-Check mit schriftlichem Maßnahmenplan – ab 249 €; Website für einen Handwerksbetrieb – ab 1.200 €; KI-Chat-Assistent mit Ihrem Firmenwissen für eine bestehende Website – ab 490 €; Betreuung – ab 149 € / Monat.
+
 ### Leistungen im Überblick
 
 - Website auf Deutsch für Ihre Kunden, bei Bedarf mit Seiten auf Russisch oder Ukrainisch, mit Impressum und Datenschutzerklärung (keine Rechtsberatung)
@@ -611,10 +645,16 @@ Schriftlich per WhatsApp oder E-Mail, auf Russisch oder Ukrainisch: Jede Absprac
 
 ### Einstiegspreise
 
-- GEO- und SEO-Check mit schriftlichem Maßnahmenplanab249 €
-- Website für einen Handwerksbetrieb: bis 8 Seiten, schnell auf dem Handy, strukturierte Daten, Google-Unternehmensprofilab1.200 €
-- KI-Chat-Assistent mit Ihrem Firmenwissen für eine bestehende Websiteab490 €
-- Betreuung: lokales SEO, kleine Änderungen, Statistik; monatlich kündbarab149 €/ Monat
+- Leistung
+- Preis
+- GEO- und SEO-Check mit schriftlichem Maßnahmenplan
+- ab 249 €
+- Website für einen Handwerksbetrieb: bis 8 Seiten, schnell auf dem Handy, strukturierte Daten, Google-Unternehmensprofil
+- ab 1.200 €
+- KI-Chat-Assistent mit Ihrem Firmenwissen für eine bestehende Website
+- ab 490 €
+- Betreuung: lokales SEO, kleine Änderungen, Statistik; monatlich kündbar
+- ab 149 € / Monat
 
 Einstiegspreise für einen klar umrissenen Umfang. Den genauen Preis nennt das schriftliche Angebot nach dem Kurz-Check, bevor Arbeit anfällt. Kosten beim KI-Anbieter (Nutzung des Sprachmodells) kommen nach Verbrauch dazu; ich schätze sie vorher. [Alle Preise](https://zabolotny.de/leistungen/)
 
@@ -679,6 +719,8 @@ URL: https://zabolotny.de/ru/services/russischsprachige-betriebe/
 
 Я — Сергей Заболотный, разработчик из Дрездена. Делаю сайты, настраиваю профиль компании в Google, локальное SEO и GEO (чтобы вашу фирму называли ChatGPT, Gemini и Perplexity) и автоматизирую заявки — для предпринимателей в Германии, для которых русский язык родной. Общаемся на русском, а сайт для ваших клиентов — на немецком.
 
+Коротко: Сайты, профиль в Google, локальное SEO и GEO для русскоязычных предпринимателей в Германии. Общение на русском, сайт для клиентов — на немецком. Сергей Заболотный, Дрезден. Цены: GEO- и SEO-проверка с письменным планом мер – от 249 €; Сайт для ремесленной компании – от 1 200 €; ИИ-чат-ассистент со знаниями о вашей компании для существующего сайта – от 490 €; Поддержка – от 149 € / мес..
+
 ### Что я делаю: сайт, SEO, GEO, Google Maps
 
 - Сайт на немецком для ваших клиентов, при необходимости со страницами на русском, с Impressum и Datenschutz (без юридической консультации)
@@ -711,10 +753,16 @@ Kernbohr-Expert: клики из поиска Google за 28 дней
 
 ### Стартовые цены
 
-- GEO- и SEO-проверка с письменным планом мерот249 €
-- Сайт для ремесленной компании: до 8 страниц, быстрый на телефоне, структурированные данные, профиль Googleот1 200 €
-- ИИ-чат-ассистент со знаниями о вашей компании для существующего сайтаот490 €
-- Поддержка: локальное SEO, мелкие правки, статистика; отмена в любой месяцот149 €/ мес.
+- Услуга
+- Цена
+- GEO- и SEO-проверка с письменным планом мер
+- от 249 €
+- Сайт для ремесленной компании: до 8 страниц, быстрый на телефоне, структурированные данные, профиль Google
+- от 1 200 €
+- ИИ-чат-ассистент со знаниями о вашей компании для существующего сайта
+- от 490 €
+- Поддержка: локальное SEO, мелкие правки, статистика; отмена в любой месяц
+- от 149 € / мес.
 
 Стартовые цены для чётко очерченного объёма. Точную цену называет письменное предложение после экспресс-аудита, до начала работы. Расходы у ИИ-провайдера (использование языковой модели) добавляются по факту; я оцениваю их заранее. [Все цены](https://zabolotny.de/ru/services/)
 
@@ -911,19 +959,19 @@ Ehrlicher Hinweis: Das ist ein Pilotprojekt, und der Test stammt von einem Dritt
 
 Case Study · SaaS · Handwerk
 
-### MeisterMeld: Voice-first Berichte und Auftragsverwaltung für Handwerker
+#### MeisterMeld: Voice-first Berichte und Auftragsverwaltung für Handwerker
 
 Eine KI-gestützte Field-Service-App, mit der Handwerksbetriebe Arbeitsberichte per Sprache und Foto direkt auf der Baustelle erstellen – statt abends Zettel abzutippen.
 
 Case Study · Gesundheit · Ratgeber
 
-### PflegeOasis: Pflegegrad-Rechner, Widerspruch-Generator und KI-Content mit menschlichem Review
+#### PflegeOasis: Pflegegrad-Rechner, Widerspruch-Generator und KI-Content mit menschlichem Review
 
 Ein kostenloses Portal, das Angehörigen hilft, sich im deutschen Pflegesystem zurechtzufinden – mit Rechnern, Checklisten und über 200 Ratgeber-Artikeln.
 
 GEO · Lokales SEO · Praxis
 
-### GEO-Audit eines Handwerksbetriebs: sieben Fehler und was wir geändert haben
+#### GEO-Audit eines Handwerksbetriebs: sieben Fehler und was wir geändert haben
 
 Eine neue Website bringt Besucher, aber KI-Suchen empfehlen einen Betrieb erst, wenn Angaben stimmig und überprüfbar sind. Am Beispiel von Kernbohr-Expert in Dresden zeige ich, was ein Audit am 04.12.2026 gefunden hat.
 
@@ -991,25 +1039,25 @@ MeisterMeld ist das Projekt mit dem größten Aufwand in meinem Portfolio, weil 
 
 Case Study · Gesundheit · Ratgeber
 
-### PflegeOasis: Pflegegrad-Rechner, Widerspruch-Generator und KI-Content mit menschlichem Review
+#### PflegeOasis: Pflegegrad-Rechner, Widerspruch-Generator und KI-Content mit menschlichem Review
 
 Ein kostenloses Portal, das Angehörigen hilft, sich im deutschen Pflegesystem zurechtzufinden – mit Rechnern, Checklisten und über 200 Ratgeber-Artikeln.
 
 DevOps · CI/CD · Next.js
 
-### CI/CD für Next.js 15 auf dem VPS: GitHub Actions, PM2-Reload und Caddy
+#### CI/CD für Next.js 15 auf dem VPS: GitHub Actions, PM2-Reload und Caddy
 
 Manuelle Deployments waren langsam und fehleranfällig. Heute reicht ein git push – ohne Ausfallzeit und ohne PaaS.
 
 Case Study · Website-Modernisierung · Handwerk
 
-### Kernbohr-Expert Dresden: von der Preisfrage zur Anfrage
+#### Kernbohr-Expert Dresden: von der Preisfrage zur Anfrage
 
 Für einen Dresdner Kernbohr-Betrieb entstanden eine schnelle Website, ein Richtpreis-Rechner, der KI-Assistent Kerni und eine automatische Sortierung der E-Mails.
 
 KI · LLM · Content-Pipeline
 
-### KI-Content mit Human-in-the-Loop: 200+ Ratgeber-Artikel mit LLM-Entwürfen
+#### KI-Content mit Human-in-the-Loop: 200+ Ratgeber-Artikel mit LLM-Entwürfen
 
 Bei Pflegerecht sind KI-Fehler nicht akzeptabel. So nutze ich ein Sprachmodell als Schreibhilfe, ohne ihm die Verantwortung zu geben.
 
@@ -1074,25 +1122,25 @@ Hinweis: PflegeOasis liefert Orientierung, keine Rechtsberatung. Diese Seite bes
 
 Case Study · SaaS · Handwerk
 
-### MeisterMeld: Voice-first Berichte und Auftragsverwaltung für Handwerker
+#### MeisterMeld: Voice-first Berichte und Auftragsverwaltung für Handwerker
 
 Eine KI-gestützte Field-Service-App, mit der Handwerksbetriebe Arbeitsberichte per Sprache und Foto direkt auf der Baustelle erstellen – statt abends Zettel abzutippen.
 
 DevOps · CI/CD · Next.js
 
-### CI/CD für Next.js 15 auf dem VPS: GitHub Actions, PM2-Reload und Caddy
+#### CI/CD für Next.js 15 auf dem VPS: GitHub Actions, PM2-Reload und Caddy
 
 Manuelle Deployments waren langsam und fehleranfällig. Heute reicht ein git push – ohne Ausfallzeit und ohne PaaS.
 
 KI · LLM · Content-Pipeline
 
-### KI-Content mit Human-in-the-Loop: 200+ Ratgeber-Artikel mit LLM-Entwürfen
+#### KI-Content mit Human-in-the-Loop: 200+ Ratgeber-Artikel mit LLM-Entwürfen
 
 Bei Pflegerecht sind KI-Fehler nicht akzeptabel. So nutze ich ein Sprachmodell als Schreibhilfe, ohne ihm die Verantwortung zu geben.
 
 Case Study · Website-Modernisierung · Handwerk
 
-### Kernbohr-Expert Dresden: von der Preisfrage zur Anfrage
+#### Kernbohr-Expert Dresden: von der Preisfrage zur Anfrage
 
 Für einen Dresdner Kernbohr-Betrieb entstanden eine schnelle Website, ein Richtpreis-Rechner, der KI-Assistent Kerni und eine automatische Sortierung der E-Mails.
 
@@ -1477,19 +1525,19 @@ Sie möchten wissen, wie Ihr Betrieb dasteht? Der [kostenlose Kurz-Check](https:
 
 KI · LLM · Content-Pipeline
 
-### KI-Content mit Human-in-the-Loop: 200+ Ratgeber-Artikel mit LLM-Entwürfen
+#### KI-Content mit Human-in-the-Loop: 200+ Ratgeber-Artikel mit LLM-Entwürfen
 
 Bei Pflegerecht sind KI-Fehler nicht akzeptabel. So nutze ich ein Sprachmodell als Schreibhilfe, ohne ihm die Verantwortung zu geben.
 
 KI · Produktivität · Rechner
 
-### Wie viel Routinearbeit spart KI? Ein Rechner auf Basis von Studien
+#### Wie viel Routinearbeit spart KI? Ein Rechner auf Basis von Studien
 
 Die Studien zeigen sehr unterschiedliche Zahlen – von knapp 3 % bis über 40 %. Statt einer einzigen Zahl gibt der Rechner drei Szenarien aus, jeweils mit Quelle, in Stunden und Euro für Ihr Team.
 
 Case Study · Website-Modernisierung · Handwerk
 
-### Kernbohr-Expert Dresden: von der Preisfrage zur Anfrage
+#### Kernbohr-Expert Dresden: von der Preisfrage zur Anfrage
 
 Für einen Dresdner Kernbohr-Betrieb entstanden eine schnelle Website, ein Richtpreis-Rechner, der KI-Assistent Kerni und eine automatische Sortierung der E-Mails.
 
