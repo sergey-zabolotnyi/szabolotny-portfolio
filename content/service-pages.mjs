@@ -305,10 +305,10 @@ export const SERVICE_PAGES = [
     ),
     h1: t('KI-Chatbot und Assistent für Ihre Website', 'AI chatbot and assistant for your website', 'Чат-бот с ИИ и ассистент для вашего сайта', 'Чат-бот зі ШІ та асистент для вашого сайту'),
     lead: t(
-      'Ein KI-Assistent beantwortet wiederkehrende Kundenfragen rund um die Uhr, nennt Richtpreise nach Ihrer Preisliste und sammelt die Angaben für eine Anfrage. Verbindliche Angebote machen weiterhin Sie.',
-      'An AI assistant answers recurring customer questions around the clock, gives indicative prices from your price list and collects the details for an enquiry. Binding quotes still come from you.',
-      'ИИ-ассистент круглосуточно отвечает на повторяющиеся вопросы клиентов, называет ориентировочные цены по вашему прайсу и собирает данные для заявки. Обязывающие предложения по-прежнему делаете вы.',
-      'ШІ-асистент цілодобово відповідає на повторювані запитання клієнтів, називає орієнтовні ціни за вашим прайсом і збирає дані для заявки. Обов’язкові пропозиції й надалі робите ви.'
+      'Telefon und WhatsApp unterbrechen ständig die Arbeit – und wer nicht rangeht, verliert Kunden. Ein KI-Assistent beantwortet wiederkehrende Kundenfragen rund um die Uhr, nennt Richtpreise nach Ihrer Preisliste und sammelt die Angaben für eine Anfrage. Verbindliche Angebote machen weiterhin Sie.',
+      'Calls and WhatsApp messages keep interrupting the work – and missed calls mean lost customers. An AI assistant answers recurring customer questions around the clock, gives indicative prices from your price list and collects the details for an enquiry. Binding quotes still come from you.',
+      'Звонки и сообщения в WhatsApp постоянно отрывают от работы, а пропущенный звонок — это потерянный клиент. ИИ-ассистент круглосуточно отвечает на повторяющиеся вопросы клиентов, называет ориентировочные цены по вашему прайсу и собирает данные для заявки. Обязывающие предложения по-прежнему делаете вы.',
+      'Дзвінки та повідомлення у WhatsApp постійно відривають від роботи, а пропущений дзвінок — це втрачений клієнт. ШІ-асистент цілодобово відповідає на повторювані запитання клієнтів, називає орієнтовні ціни за вашим прайсом і збирає дані для заявки. Обов’язкові пропозиції й надалі робите ви.'
     ),
     body: [
       H('Was der KI-Assistent übernimmt', 'What the AI assistant handles', 'Что умеет ИИ-ассистент', 'Що вміє ШІ-асистент'),
