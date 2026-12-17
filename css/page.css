@@ -321,19 +321,24 @@ table.prices td:last-child { color: var(--sun); font-weight: 700; }
 .sp-links a { padding: 9px 16px; border-radius: 999px; background: var(--bg); text-decoration: none; font-weight: 600; font-size: .93rem; transition: background .2s, color .2s; }
 .sp-links a:hover, .sp-links a:focus-visible { background: var(--sun); color: #fff; }
 
-.price-tiles { list-style: none; margin: 22px 0 18px; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 14px; }
-.price-tiles li { margin: 0; display: flex; flex-direction: column; justify-content: space-between; gap: 18px; padding: 20px 20px 18px; border-radius: 16px; background: var(--white); box-shadow: 0 0 0 1px var(--border); position: relative; overflow: hidden; transition: transform .2s, box-shadow .2s; }
-.price-tiles li::before { content: ""; position: absolute; left: 0; top: 0; right: 0; height: 4px; background: linear-gradient(90deg, var(--sun), var(--mint)); }
-.price-tiles li:hover { transform: translateY(-3px); box-shadow: 0 0 0 1px var(--sun), 0 18px 30px -22px #a94a1c88; }
-.pt-label { color: var(--fg); font-size: .93rem; line-height: 1.4; }
-.pt-price { display: flex; align-items: baseline; flex-wrap: wrap; gap: 6px; }
+table.price-tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 14px; margin: 22px 0 18px; width: 100%; border: 0; box-shadow: none; }
+.price-tiles thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.price-tiles tbody { display: contents; }
+.price-tiles tr { display: flex; flex-direction: column; justify-content: space-between; gap: 18px; padding: 20px 20px 18px; border-radius: 16px; background: var(--white); box-shadow: 0 0 0 1px var(--border); position: relative; overflow: hidden; transition: transform .2s, box-shadow .2s; }
+.price-tiles tr::before { content: ""; position: absolute; left: 0; top: 0; right: 0; height: 4px; background: linear-gradient(90deg, var(--sun), var(--mint)); }
+.price-tiles tr:hover { transform: translateY(-3px); box-shadow: 0 0 0 1px var(--sun), 0 18px 30px -22px #a94a1c88; }
+.price-tiles td { display: block; padding: 0; border: 0; background: none !important; text-align: left !important; white-space: normal !important; font-weight: inherit !important; color: inherit !important; }
+.pt-label { color: var(--fg) !important; font-size: .93rem; line-height: 1.4; }
+.pt-price { display: flex !important; align-items: baseline; flex-wrap: wrap; gap: 6px; }
 .pt-price small { color: var(--muted); font-size: .85rem; }
 .pt-price strong { font: 800 2rem/1 var(--head); color: var(--sun); letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
-.price-tiles .free { background: var(--band); box-shadow: none; }
-.price-tiles .free::before { background: var(--mint); }
-.price-tiles .free .pt-label { color: #d3e0e3; }
-.price-tiles .free strong { color: var(--mint); font-size: 1.7rem; }
-.price-tiles .month { background: #f7f1ea; }
+.price-tiles tr.free { background: var(--band); box-shadow: none; }
+.price-tiles tr.free::before { background: var(--mint); }
+.price-tiles tr.free .pt-label { color: #d3e0e3 !important; }
+.price-tiles tr.free strong { color: var(--mint); font-size: 1.7rem; }
+.price-tiles tr.month { background: #f7f1ea; }
+.answer { margin: 4px 0 30px; padding: 18px 20px; border-radius: 14px; background: var(--white); box-shadow: 0 0 0 1px var(--border); border-left: 4px solid var(--sun); font-size: 1rem; }
+.answer strong { color: var(--sun); }
 
 .mini-tiles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; margin-top: 24px; }
 .mini-tiles article { padding: 26px; border-radius: 20px; background: var(--white); box-shadow: 0 0 0 1px var(--border); }
@@ -351,11 +356,11 @@ table.prices td:last-child { color: var(--sun); font-weight: 700; }
   .sp-vis .phone { width: min(190px, 60%); }
   .mini-tiles { grid-template-columns: 1fr; }
 }
-@media (prefers-reduced-motion: reduce) { .price-tiles li, .sp-links a { transition: none; } .price-tiles li:hover { transform: none; } }
+@media (prefers-reduced-motion: reduce) { .price-tiles tr, .sp-links a { transition: none; } .price-tiles tr:hover { transform: none; } }
 @media (max-width: 560px) {
-  .price-tiles { grid-template-columns: 1fr 1fr; gap: 10px; }
-  .price-tiles li { padding: 16px 14px 14px; gap: 12px; }
-  .price-tiles .free { grid-column: 1 / -1; }
+  .price-tiles { grid-template-columns: 1fr 1fr !important; gap: 10px !important; }
+  .price-tiles tr { padding: 16px 14px 14px; gap: 12px; }
+  .price-tiles tr.free { grid-column: 1 / -1; }
   .pt-label { font-size: .84rem; }
   .pt-price strong { font-size: 1.55rem; }
 }

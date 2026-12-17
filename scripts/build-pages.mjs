@@ -249,7 +249,7 @@ const breadcrumbLd = (items) => ({
 const tagsHtml = (tags) => `<ul class="tags">${tags.map((t) => `<li>${esc(t)}</li>`).join('')}</ul>`;
 const card = (href, kicker, h, p) => `  <a class="card" href="${href}">
     <p class="kicker">${esc(kicker)}</p>
-    <h2>${esc(h)}</h2>
+    <h3>${esc(h)}</h3>
     <p>${esc(p)}</p>
   </a>`;
 
@@ -538,14 +538,20 @@ ${cases}
 }
 
 // ---------- services page ----------
-const priceTiles = (rows, lang) => `<ul class="price-tiles">
+const PT_HEAD = { de: ['Leistung', 'Preis'], en: ['Service', 'Price'], ru: ['Услуга', 'Цена'], ua: ['Послуга', 'Ціна'] };
+const priceTiles = (rows, lang) => `<table class="price-tiles">
+<thead><tr><th scope="col">${PT_HEAD[lang][0]}</th><th scope="col">${PT_HEAD[lang][1]}</th></tr></thead>
+<tbody>
 ${rows.map((p) => {
   const txt = priceText(p, lang);
-  if (p.unit === 'free') return `<li class="free"><span class="pt-label">${esc(tr(p.label, lang))}</span><span class="pt-price"><strong>${esc(txt)}</strong></span></li>`;
+  if (p.unit === 'free') return `<tr class="free"><td class="pt-label">${esc(tr(p.label, lang))}</td><td class="pt-price"><strong>${esc(txt)}</strong></td></tr>`;
   const m = txt.match(/^(\S+)\s(.*?)(\s\/\s.*)?$/);
-  return `<li${p.unit === 'month' ? ' class="month"' : ''}><span class="pt-label">${esc(tr(p.label, lang))}</span><span class="pt-price"><small>${esc(m[1])}</small><strong>${esc(m[2])}</strong>${m[3] ? `<small>${esc(m[3].trim())}</small>` : ''}</span></li>`;
+  return `<tr${p.unit === 'month' ? ' class="month"' : ''}><td class="pt-label">${esc(tr(p.label, lang))}</td><td class="pt-price"><small>${esc(m[1])}</small> <strong>${esc(m[2])}</strong>${m[3] ? ` <small>${esc(m[3].trim())}</small>` : ''}</td></tr>`;
 }).join('\n')}
-</ul>`;
+</tbody>
+</table>`;
+const ANSWER = { de: 'Kurz gesagt', en: 'In short', ru: 'Коротко', ua: 'Коротко' };
+const PRICE_WORD = { de: 'Preise', en: 'Prices', ru: 'Цены', ua: 'Ціни' };
 const offersLd = (rows, lang) => rows.filter((p) => p.amount > 0).map((p) => ({
   '@type': 'Offer', name: tr(p.label, lang), priceCurrency: 'EUR',
   priceSpecification: p.unit === 'month'
@@ -660,6 +666,7 @@ function servicePage(sp, lang) {
 <p class="kicker">${esc(tr(S.kicker, lang))}</p>
 <h1>${esc(tr(sp.h1, lang))}</h1>
 <p class="lead">${esc(tr(sp.lead, lang))}</p>
+<p class="answer"><strong>${ANSWER[lang]}:</strong> ${esc(tr(sp.description, lang))} ${PRICE_WORD[lang]}: ${rows.map((p) => `${esc(tr(p.label, lang)).replace(/:.*$/, '')} – ${esc(priceText(p, lang))}`).join('; ')}.</p>
 ${renderBody(sp.body, lang)}
 <h2>${tr(S.pricesH, lang)}</h2>
 ${priceTiles(rows, lang)}
