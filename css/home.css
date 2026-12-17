@@ -250,4 +250,19 @@ header nav .nav-cta{display:none}
 @media(prefers-reduced-motion:reduce){.faq summary:after,.faq details{transition:none}}
 .caps li{display:flex;flex-direction:column}.caps h4{font-size:1.12rem;line-height:1.3;margin-bottom:0}
 .cap-k{font-size:.7rem!important;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--mint)!important;margin-bottom:6px}
-.cap-a{margin-top:16px;padding-top:14px;border-top:1px solid #ffffff1f;color:#8fb3ba!important}
+.cap-a{margin-top:16px;padding-top:14px;border-top:1px solid #ffffff1f;color:#8fb3ba!important}@media(max-width:900px){
+.aud-list li{grid-template-columns:44px minmax(0,1fr);column-gap:14px;row-gap:0;align-items:center}
+.aud-body{display:contents}
+.aud-ico{grid-column:1;grid-row:1}
+.aud-ex{grid-column:2;grid-row:1;margin:0}
+.aud-body h3{grid-column:1/-1;margin:14px 0 6px}
+.aud-pain{grid-column:1/-1}
+.aud-fmt{grid-column:1/-1;margin-top:14px}
+}
+@media(max-width:900px){
+.offer{gap:14px}
+.o-main{order:1}.o-main h3{margin-bottom:8px}
+.o-price{order:2;flex-direction:row;flex-wrap:wrap;align-items:baseline;gap:4px 8px}
+.o-from{min-height:0}.o-price strong{font-size:1.75rem;margin:0}
+.o-list{order:3}
+}
