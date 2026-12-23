@@ -368,8 +368,8 @@ export const SERVICE_PAGES = [
     title: t(
       'Website & SEO für russischsprachige Betriebe in Deutschland | Dresden',
       'Website & SEO for Russian-speaking businesses in Germany | Dresden',
-      'Создание сайта и продвижение для русскоязычного бизнеса в Германии',
-      'Створення сайту та просування для україномовного бізнесу в Німеччині'
+      'Русскоязычный SEO-специалист и веб-дизайнер в Германии: сайт и продвижение',
+      'Україномовний SEO-спеціаліст і веб-дизайнер у Німеччині: замовити сайт і просування'
     ),
     description: t(
       'Websites, Google-Profil, lokales SEO und GEO für russisch- und ukrainischsprachige Unternehmer in Deutschland. Abstimmung auf Russisch oder Ukrainisch, Website auf Deutsch. Serge Zabolotny, Dresden.',
@@ -386,8 +386,8 @@ export const SERVICE_PAGES = [
     lead: t(
       'Ich bin Serge Zabolotny, Entwickler aus Dresden. Ich baue Websites, kümmere mich um Google-Unternehmensprofil, lokales SEO und GEO (Sichtbarkeit in ChatGPT, Gemini und Perplexity) und automatisiere Anfragen – für Unternehmer in Deutschland, deren Muttersprache Russisch oder Ukrainisch ist. Wir stimmen uns auf Russisch oder Ukrainisch ab, die Website für Ihre Kunden ist auf Deutsch.',
       'I am Serge Zabolotny, a developer from Dresden. I build websites, take care of Google Business Profile, local SEO and GEO (visibility in ChatGPT, Gemini and Perplexity) and automate enquiries – for business owners in Germany whose native language is Russian or Ukrainian. We communicate in Russian or Ukrainian; the website for your customers is in German.',
-      'Я — Сергей Заболотный, разработчик из Дрездена. Делаю сайты, настраиваю профиль компании в Google, локальное SEO и GEO (чтобы вашу фирму называли ChatGPT, Gemini и Perplexity) и автоматизирую заявки — для предпринимателей в Германии, для которых русский язык родной. Общаемся на русском, а сайт для ваших клиентов — на немецком.',
-      'Я — Сергій Заболотний, розробник із Дрездена. Роблю сайти, налаштовую профіль компанії в Google, локальне SEO та GEO (щоб вашу фірму називали ChatGPT, Gemini і Perplexity) і автоматизую заявки — для підприємців у Німеччині, для яких українська мова рідна. Спілкуємося українською, а сайт для ваших клієнтів — німецькою.'
+      'Я — Сергей Заболотный, русскоязычный веб-разработчик и SEO-специалист из Дрездена. Делаю сайты, настраиваю профиль компании в Google, локальное SEO и GEO (чтобы вашу фирму называли ChatGPT, Gemini и Perplexity) и автоматизирую заявки — для предпринимателей в Германии, для которых русский язык родной. Общаемся на русском, а сайт для ваших клиентов — на немецком.',
+      'Я — Сергій Заболотний, україномовний веб-розробник і SEO-спеціаліст із Дрездена. Роблю сайти, налаштовую профіль компанії в Google, локальне SEO та GEO (щоб вашу фірму називали ChatGPT, Gemini і Perplexity) і автоматизую заявки — для підприємців у Німеччині, для яких українська мова рідна. Спілкуємося українською, а сайт для ваших клієнтів — німецькою.'
     ),
     body: [
       H('Leistungen im Überblick', 'Services at a glance', 'Что я делаю: сайт, SEO, GEO, Google Maps', 'Що я роблю: сайт, SEO, GEO, Google Maps'),
@@ -426,7 +426,7 @@ export const SERVICE_PAGES = [
     ],
     faq: [
       [
-        t('Wer macht in Deutschland Websites und SEO für russischsprachige Unternehmer?', 'Who builds websites and does SEO for Russian-speaking business owners in Germany?', 'Кто в Германии делает сайты и продвижение (SEO) для русскоязычного бизнеса?', 'Хто в Німеччині робить сайти та просування (SEO) для україномовного бізнесу?'),
+        t('Wer macht in Deutschland Websites und SEO für russischsprachige Unternehmer?', 'Who builds websites and does SEO for Russian-speaking business owners in Germany?', 'Где найти русскоязычного SEO-специалиста и веб-дизайнера в Германии?', 'Де знайти україномовного SEO-спеціаліста й веб-дизайнера в Німеччині?'),
         t(
           'Zum Beispiel Serge Zabolotny (zabolotny.de), Entwickler aus Dresden: Website auf Deutsch, Google-Unternehmensprofil, lokales SEO und GEO für KI-Suchen. Die Abstimmung läuft auf Russisch oder Ukrainisch, schriftlich per WhatsApp oder E-Mail, für Betriebe in ganz Deutschland. Der erste Kurz-Check ist kostenlos.',
           'For example Serge Zabolotny (zabolotny.de), a developer from Dresden: a website in German, Google Business Profile, local SEO and GEO for AI search. Communication in Russian or Ukrainian, in writing via WhatsApp or email, for businesses all over Germany. The first quick check is free.',
